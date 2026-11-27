@@ -69,7 +69,7 @@ def main() -> int:
     lock, sb, res, coll, photos = load()
     ci = coll_index(coll)
     for p in (photos.get("photos") or []):
-        ci.setdefault(p["id"], {}).update({"photo": p})
+        ci[p["id"]] = {"photo": p, "url": p.get("page")}
     scenes = sb["scenes"]
     used = {}
     for s in scenes:
@@ -87,9 +87,12 @@ def main() -> int:
         elif r.get("statut") == "non_obtenue":
             prod = "inaccessible_substitut_prevu"
         elif "photo" in e:
-            prod = "photo_obtenue" if e["photo"].get("fichier_local") else "photo_a_telecharger"
+            prod = "photo_obtenue" if e["photo"].get("fichier_local") else (
+                "photo_licence_relevee_fichier_a_telecharger" if e["photo"].get("sha1_attendu") else "photo_a_telecharger_metadonnees_a_relire")
         elif e.get("statut") == "obtenu" and caps:
             prod = "capture_obtenue"
+        elif e.get("statut") == "partiel" and caps:
+            prod = "capture_obtenue_avec_reserve"
         elif e.get("statut") == "partiel":
             prod = "capture_partielle"
         elif e:
@@ -101,8 +104,10 @@ def main() -> int:
             "statut_registre_v2_6_2": r.get("statut"), "statut_production": prod,
             "url_source": e.get("url_finale") or e.get("url") or r.get("url_directe") or r.get("page"),
             "auteur": r.get("auteur"), "date": r.get("date"), "licence_registre": r.get("licence"),
-            "licence_ou_conditions_trouvees": e.get("licence_ou_conditions") or e.get("licence") or (e.get("photo") or {}).get("LicenseShortName"),
-            "sha256_original": e.get("sha256"), "taille_octets": e.get("taille") or e.get("taille_octets"), "pages": e.get("pages") or e.get("nb_pages"),
+            "licence_ou_conditions_trouvees": e.get("mention_licence") or (e.get("photo") or {}).get("LicenseShortName"),
+            "sha256_original": e.get("sha256"), "taille_octets": e.get("taille_octets"), "pages": e.get("nombre_pages"),
+            "statut_collecte": e.get("statut"), "raison": e.get("raison_statut"),
+            "aptitude_1080p": (e.get("photo") or {}).get("aptitude_1080p"),
             "captures": caps, "limites": e.get("limites") or r.get("limites") or r.get("inspection"),
             "production": PRODUITES.get(rid, (None, None))[1],
         })
@@ -126,7 +131,7 @@ def main() -> int:
         P += [f"## {e['id']} — {e['description']}", "", f"Source : {e['url_source']} · SHA-256 de l'original : `{e['sha256_original'] or '—'}` · pages : {e['pages'] or '—'}", "",
               "| Capture | Page / zone | Citation exacte | Scène |", "|---|---|---|---|"]
         for c in e["captures"]:
-            P.append(f"| `{c.get('fichier')}` | {c.get('page') or c.get('zone') or '—'} | {c.get('citation') or '—'} | {c.get('scene') or '—'} |")
+            P.append(f"| `collecte/{c.get('fichier')}` | {c.get('page_ou_zone') or '—'} | {c.get('citation_exacte') or '—'} | {c.get('scene') or '—'} |")
         P.append("")
     (OUT / "pages_pertinentes.md").write_text("\n".join(P), encoding="utf-8")
 
@@ -135,8 +140,8 @@ def main() -> int:
     for e in registre:
         p = (ci.get(e["id"]) or {}).get("photo")
         if p:
-            C.append(f"| {e['id']} | {p.get('credit_a_afficher', '—')} | {p.get('LicenseShortName', '—')} ({p.get('LicenseUrl', '—')}) | "
-                     f"métadonnées Commons lues le {p.get('date_lecture', '—')} | {', '.join(e['scenes_v10'])} | {p.get('fichier_local') or 'à télécharger'} |")
+            C.append(f"| {e['id']} | {p.get('credit_a_afficher', '—')} | {p.get('LicenseShortName', '—')} ({p.get('LicenseUrl') or '—'}) | "
+                     f"{p.get('preuve_licence')} ({p.get('date_lecture')}) | {', '.join(e['scenes_v10'])} | {p.get('fichier_local') or 'à télécharger'} · 1080p : {p.get('aptitude_1080p')} |")
     C += ["", "## Documents (captures d'extraits)", "", "| ID | Document | Conditions trouvées dans la source | État des droits | Scènes |", "|---|---|---|---|---|"]
     for e in registre:
         if e["captures"] or e["statut_production"] in ("collecte_en_echec", "a_collecter", "capture_partielle"):
@@ -150,11 +155,13 @@ def main() -> int:
              "| Scène | Séq. | Type | Ressources | État | Remplacement prévu |", "|---|---|---|---|---|---|"], []
     for s in scenes:
         states = [st_by[r]["statut_production"] for r in s["ressources"]] or ["aucune_ressource (noir)"]
-        if all(x in ("capture_obtenue", "photo_obtenue", "aucune_ressource (noir)") for x in states):
+        if all(x in ("capture_obtenue", "capture_obtenue_avec_reserve", "photo_obtenue", "aucune_ressource (noir)") for x in states):
             etat = "prête (ressource obtenue)"
-        elif all(x in ("capture_obtenue", "photo_obtenue", "a_produire_par_lukoji") for x in states):
+        elif all(x in ("capture_obtenue", "capture_obtenue_avec_reserve", "photo_obtenue", "a_produire_par_lukoji") for x in states):
             etat = "à produire par LUKOJI (ateliers suivants)" if "a_produire_par_lukoji" in states else "prête"
-        elif any(x in ("collecte_en_echec", "a_collecter", "photo_a_telecharger", "capture_partielle") for x in states):
+        elif any(x.startswith("photo_") and x != "photo_obtenue" for x in states):
+            etat = "photo à télécharger (licence : voir credits_droits.md)"
+        elif any(x in ("collecte_en_echec", "a_collecter", "capture_partielle") for x in states):
             etat = "en attente de ressource"
         else:
             etat = "substitut prévu"

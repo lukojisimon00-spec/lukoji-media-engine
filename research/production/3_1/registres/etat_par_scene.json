@@ -22,9 +22,9 @@
    "R26"
   ],
   "etats": [
-   "a_collecter"
+   "capture_obtenue"
   ],
-  "etat": "en attente de ressource",
+  "etat": "prête (ressource obtenue)",
   "remplacement": "Typographie seule : « ENVOI PAR UNE COMPAGNIE DE BUS OU DE MATATU — FINACCESS 2006 »."
  },
  {
@@ -100,9 +100,9 @@
    "R12"
   ],
   "etats": [
-   "a_collecter"
+   "capture_obtenue"
   ],
-  "etat": "en attente de ressource",
+  "etat": "prête (ressource obtenue)",
   "remplacement": "Typographie : nom du ministère + phrase source."
  },
  {
@@ -126,9 +126,9 @@
    "R29"
   ],
   "etats": [
-   "a_collecter"
+   "capture_obtenue_avec_reserve"
   ],
-  "etat": "en attente de ressource",
+  "etat": "prête (ressource obtenue)",
   "remplacement": "Typographie : référence complète de l'article."
  },
  {
@@ -139,9 +139,9 @@
    "R12"
   ],
   "etats": [
-   "a_collecter"
+   "capture_obtenue"
   ],
-  "etat": "en attente de ressource",
+  "etat": "prête (ressource obtenue)",
   "remplacement": "Typographie : nom, fonction, date et éditeur."
  },
  {
@@ -191,9 +191,9 @@
    "R12"
   ],
   "etats": [
-   "a_collecter"
+   "capture_obtenue"
   ],
-  "etat": "en attente de ressource",
+  "etat": "prête (ressource obtenue)",
   "remplacement": "Typographie de la citation, original anglais dessous."
  },
  {
@@ -217,9 +217,9 @@
    "R04"
   ],
   "etats": [
-   "a_collecter"
+   "photo_licence_relevee_fichier_a_telecharger"
   ],
-  "etat": "en attente de ressource",
+  "etat": "photo à télécharger (licence : voir credits_droits.md)",
   "remplacement": "Typographie « LA RÉPONSE : DES COMMERÇANTS » sur noir."
  },
  {
@@ -269,9 +269,9 @@
    "R04"
   ],
   "etats": [
-   "a_collecter"
+   "photo_licence_relevee_fichier_a_telecharger"
   ],
-  "etat": "en attente de ressource",
+  "etat": "photo à télécharger (licence : voir credits_droits.md)",
   "remplacement": "R02."
  },
  {
@@ -308,9 +308,9 @@
    "R06"
   ],
   "etats": [
-   "a_collecter"
+   "photo_licence_relevee_fichier_a_telecharger"
   ],
-  "etat": "en attente de ressource",
+  "etat": "photo à télécharger (licence : voir credits_droits.md)",
   "remplacement": "R07 (qualité faible) ou typographie « BANQUE CENTRALE DU KENYA »."
  },
  {
@@ -321,9 +321,9 @@
    "R06"
   ],
   "etats": [
-   "a_collecter"
+   "photo_licence_relevee_fichier_a_telecharger"
   ],
-  "etat": "en attente de ressource",
+  "etat": "photo à télécharger (licence : voir credits_droits.md)",
   "remplacement": "—"
  },
  {
@@ -386,9 +386,9 @@
    "R24"
   ],
   "etats": [
-   "a_collecter"
+   "capture_obtenue"
   ],
-  "etat": "en attente de ressource",
+  "etat": "prête (ressource obtenue)",
   "remplacement": "—"
  },
  {
@@ -401,9 +401,9 @@
   ],
   "etats": [
    "a_produire_par_lukoji",
-   "a_collecter"
+   "capture_obtenue"
   ],
-  "etat": "en attente de ressource",
+  "etat": "à produire par LUKOJI (ateliers suivants)",
   "remplacement": "—"
  },
  {
@@ -516,9 +516,9 @@
    "R06"
   ],
   "etats": [
-   "a_collecter"
+   "photo_licence_relevee_fichier_a_telecharger"
   ],
-  "etat": "en attente de ressource",
+  "etat": "photo à télécharger (licence : voir credits_droits.md)",
   "remplacement": "R07 (qualité faible) ou flèche graphique seule."
  },
  {
@@ -531,9 +531,9 @@
   ],
   "etats": [
    "a_produire_par_lukoji",
-   "a_collecter"
+   "capture_obtenue_avec_reserve"
   ],
-  "etat": "en attente de ressource",
+  "etat": "à produire par LUKOJI (ateliers suivants)",
   "remplacement": "—"
  },
  {
@@ -544,9 +544,9 @@
    "R30"
   ],
   "etats": [
-   "a_collecter"
+   "capture_obtenue"
   ],
-  "etat": "en attente de ressource",
+  "etat": "prête (ressource obtenue)",
   "remplacement": "Typographie : titre et date de l'article."
  },
  {
@@ -572,9 +572,9 @@
   ],
   "etats": [
    "a_produire_par_lukoji",
-   "a_collecter"
+   "capture_obtenue"
   ],
-  "etat": "en attente de ressource",
+  "etat": "à produire par LUKOJI (ateliers suivants)",
   "remplacement": "—"
  },
  {
@@ -613,9 +613,9 @@
   ],
   "etats": [
    "a_produire_par_lukoji",
-   "a_collecter"
+   "photo_licence_relevee_fichier_a_telecharger"
   ],
-  "etat": "en attente de ressource",
+  "etat": "photo à télécharger (licence : voir credits_droits.md)",
   "remplacement": "Les trois mots « TÉLÉPHONE · SMS · BOUTIQUES » en typographie."
  },
  {
@@ -652,9 +652,9 @@
    "R11"
   ],
   "etats": [
-   "a_collecter"
+   "photo_a_telecharger_metadonnees_a_relire"
   ],
-  "etat": "en attente de ressource",
+  "etat": "photo à télécharger (licence : voir credits_droits.md)",
   "remplacement": "Plan tourné par LUKOJI à Kinshasa (préférable) ; à défaut, la question sur noir."
  }
 ]

@@ -1,0 +1,81 @@
+{
+ "atelier": "3.1",
+ "photos": [
+  {
+   "id": "R04",
+   "fichier_commons": "File:M-Pesa Kenyan Kiosk.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:M-Pesa_Kenyan_Kiosk.JPG",
+   "url_original": "https://upload.wikimedia.org/wikipedia/commons/b/bc/M-Pesa_Kenyan_Kiosk.JPG",
+   "sha1_attendu": "38e09f6ac5ef7143e24c2b14c9bc1bfb037fa518",
+   "taille_octets": 1641482,
+   "dimensions_px": [
+    2272,
+    1704
+   ],
+   "mime": "image/jpeg",
+   "auteur": "Realt0n12",
+   "credit_source": "Own work",
+   "LicenseShortName": "CC BY-SA 3.0",
+   "LicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "UsageTerms": "Creative Commons Attribution-Share Alike 3.0",
+   "AttributionRequired": "true",
+   "date_prise_de_vue": "2005-01-10",
+   "date_televersement_ou_modif": "2012-07-16 13:25:08",
+   "description": "Safaricom",
+   "date_lecture": "2026-11-27T16:54:00Z",
+   "preuve_licence": "métadonnées Commons (extmetadata) lues via l'API en.wikipedia.org pendant l'atelier 3.1",
+   "credit_a_afficher": "Photo : Realt0n12 / Wikimedia Commons · CC BY-SA 3.0",
+   "fichier_local": null,
+   "statut_fichier": "a_telecharger (HTTP 429 depuis l'environnement de l'agent ; script telecharger_photos.sh fourni, contrôle SHA-1)",
+   "aptitude_1080p": "OK (≥ 1920 px de large après recadrage modéré)"
+  },
+  {
+   "id": "R06",
+   "fichier_commons": "File:Central Bank of Kenya (1743419355).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Central_Bank_of_Kenya_(1743419355).jpg",
+   "url_original": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Central_Bank_of_Kenya_%281743419355%29.jpg",
+   "sha1_attendu": "4681f2eae47053f73a4050d1ce90d4f22c49154f",
+   "taille_octets": 210784,
+   "dimensions_px": [
+    336,
+    504
+   ],
+   "mime": "image/jpeg",
+   "auteur": "DEMOSH from Nairobi, Kenya",
+   "credit_source": "Central Bank of Kenya",
+   "LicenseShortName": "CC BY 2.0",
+   "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "UsageTerms": "Creative Commons Attribution 2.0",
+   "AttributionRequired": "true",
+   "date_prise_de_vue": "2007-03-07 12:40",
+   "date_televersement_ou_modif": "2015-07-18 12:17:10",
+   "description": "Building of the Central Bank of Kenya in 2007",
+   "date_lecture": "2026-11-27T16:54:00Z",
+   "preuve_licence": "métadonnées Commons (extmetadata) lues via l'API en.wikipedia.org pendant l'atelier 3.1",
+   "credit_a_afficher": "Photo : DEMOSH from Nairobi, Kenya / Wikimedia Commons · CC BY 2.0",
+   "fichier_local": null,
+   "statut_fichier": "a_telecharger (HTTP 429 depuis l'environnement de l'agent ; script telecharger_photos.sh fourni, contrôle SHA-1)",
+   "aptitude_1080p": "INSUFFISANTE pour un plein cadre 1080p (336×504 px) : à utiliser en encadré ou en format réduit"
+  },
+  {
+   "id": "R11",
+   "fichier_commons": "File:2013 Boulevard du 30 Juin Kinshasa 8756682965.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2013_Boulevard_du_30_Juin_Kinshasa_8756682965.jpg",
+   "url_original": "https://upload.wikimedia.org/wikipedia/commons/8/81/2013_Boulevard_du_30_Juin_Kinshasa_8756682965.jpg",
+   "sha1_attendu": null,
+   "taille_octets": null,
+   "dimensions_px": null,
+   "auteur": "Antoine Moens de Hase",
+   "LicenseShortName": "CC BY 2.0",
+   "LicenseUrl": null,
+   "date_prise_de_vue": "2013-02-03",
+   "description": "Boulevard du 30 Juin, Kinshasa",
+   "date_lecture": "2026-11-27 (phase 2, session de vérification)",
+   "preuve_licence": "métadonnées Commons relevées en phase 2 (session de vérification) ; NON relues en atelier 3.1 (HTTP 429)",
+   "credit_a_afficher": "Photo : Antoine Moens de Hase / Wikimedia Commons · CC BY 2.0 (à reconfirmer)",
+   "fichier_local": null,
+   "statut_fichier": "a_telecharger ; métadonnées à relire (HTTP 429 en 3.1)",
+   "aptitude_1080p": "inconnue (dimensions non relevées)"
+  }
+ ]
+}

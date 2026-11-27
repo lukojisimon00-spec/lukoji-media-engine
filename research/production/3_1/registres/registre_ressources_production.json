@@ -18,6 +18,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": "Image de 2025 : mention « IMAGE D'ILLUSTRATION — NAIROBI, 2025 ».",
    "production": null
@@ -36,6 +39,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": "Photo de 2016 (neuf ans après le lancement) : datée à l'écran ; enseignes de marques visibles (contexte documentaire, pas de mise en valeur).",
    "production": null
@@ -54,6 +60,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": "Photo de 2026 : datée à l'écran.",
    "production": null
@@ -67,15 +76,18 @@
     "SC-47"
    ],
    "statut_registre_v2_6_2": "contenu_inspecte",
-   "statut_production": "a_collecter",
-   "url_source": "https://upload.wikimedia.org/wikipedia/commons/b/bc/M-Pesa_Kenyan_Kiosk.JPG",
+   "statut_production": "photo_licence_relevee_fichier_a_telecharger",
+   "url_source": "https://commons.wikimedia.org/wiki/File:M-Pesa_Kenyan_Kiosk.JPG",
    "auteur": "Realt0n12",
    "date": "2005-01-10 (date des métadonnées NON FIABLE : antérieure au lancement de M-Pesa ; probablement l'horloge de l'appareil)",
    "licence_registre": "CC BY-SA 3.0",
-   "licence_ou_conditions_trouvees": null,
+   "licence_ou_conditions_trouvees": "CC BY-SA 3.0",
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": "OK (≥ 1920 px de large après recadrage modéré)",
    "captures": [],
    "limites": "Légende « KENYA — DATE INCONNUE » ; ne pas afficher 2005.",
    "production": null
@@ -94,6 +106,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": "Pays non précisé dans les métadonnées.",
    "production": null
@@ -107,15 +122,18 @@
     "SC-40"
    ],
    "statut_registre_v2_6_2": "contenu_inspecte",
-   "statut_production": "a_collecter",
-   "url_source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Central_Bank_of_Kenya_%281743419355%29.jpg",
+   "statut_production": "photo_licence_relevee_fichier_a_telecharger",
+   "url_source": "https://commons.wikimedia.org/wiki/File:Central_Bank_of_Kenya_(1743419355).jpg",
    "auteur": "DEMOSH from Nairobi, Kenya",
    "date": "2007-03-07",
    "licence_registre": "CC BY 2.0",
-   "licence_ou_conditions_trouvees": null,
+   "licence_ou_conditions_trouvees": "CC BY 2.0",
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": "INSUFFISANTE pour un plein cadre 1080p (336×504 px) : à utiliser en encadré ou en format réduit",
    "captures": [],
    "limites": "Photo prise la semaine du lancement (mars 2007) : coïncidence de date, aucun lien avec M-Pesa à suggérer.",
    "production": null
@@ -134,6 +152,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": "Inspecté (vignette 500 px) : enseigne de la Banque centrale derrière une grille ; image floue et compressée, qualité probablement INSUFFISANTE pour la HD : remplacement uniquement.",
    "production": null
@@ -152,6 +173,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": null,
    "production": null
@@ -170,6 +194,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": null,
    "production": null
@@ -188,6 +215,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": null,
    "production": null
@@ -199,15 +229,18 @@
     "SC-50"
    ],
    "statut_registre_v2_6_2": "contenu_inspecte",
-   "statut_production": "a_collecter",
-   "url_source": "https://upload.wikimedia.org/wikipedia/commons/8/81/2013_Boulevard_du_30_Juin_Kinshasa_8756682965.jpg",
+   "statut_production": "photo_a_telecharger_metadonnees_a_relire",
+   "url_source": "https://commons.wikimedia.org/wiki/File:2013_Boulevard_du_30_Juin_Kinshasa_8756682965.jpg",
    "auteur": "Antoine Moens de Hase",
    "date": "2013-02-03",
    "licence_registre": "CC BY 2.0",
-   "licence_ou_conditions_trouvees": null,
+   "licence_ou_conditions_trouvees": "CC BY 2.0",
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": "inconnue (dimensions non relevées)",
    "captures": [],
    "limites": "Aucun argent mobile visible d'après la description : « IMAGE D'ILLUSTRATION — KINSHASA, 2013 ». Un plan tourné par LUKOJI à Kinshasa serait préférable.",
    "production": null
@@ -221,16 +254,90 @@
     "SC-15"
    ],
    "statut_registre_v2_6_2": "a_capturer",
-   "statut_production": "a_collecter",
+   "statut_production": "capture_obtenue",
    "url_source": "https://www.vodafone.com/news/newsroom/digital-society/m-pesa-created",
    "auteur": "Vodafone (Michael Joseph)",
    "date": "2017-03",
    "licence_registre": "droits réservés — citation courte (droit de citation), légendée",
-   "licence_ou_conditions_trouvees": null,
-   "sha256_original": null,
-   "taille_octets": null,
+   "licence_ou_conditions_trouvees": "pied de page : « © 2026 Vodafone Group » + lien « Terms and Conditions » ; aucune licence de réutilisation trouvée dans la page.",
+   "sha256_original": "98b02f63d8f05188976382dda8a5a75f78c8caa2db1f1fcfe5333acf0504aa48",
+   "taille_octets": 198260,
    "pages": null,
-   "captures": [],
+   "statut_collecte": "obtenu",
+   "raison": null,
+   "aptitude_1080p": null,
+   "captures": [
+    {
+     "fichier": "captures/R12_SC-11_entete-date-titre.png",
+     "page_ou_zone": "en-tête (span date + rubrique + h1)",
+     "citation_exacte": "06 MAR 2017 DIGITAL SOCIETY M-Pesa: creating the leading mobile money service",
+     "scene": "SC-11",
+     "dimensions_px": [
+      1216,
+      398
+     ]
+    },
+    {
+     "fichier": "captures/R12_SC-11_chapeau-signature-Michael-Joseph.png",
+     "page_ou_zone": "chapeau (texte d'introduction en italique)",
+     "citation_exacte": "On the 10<sup>th</sup> anniversary of M-Pesa, Michael Joseph, Vodafone Group’s Director of Mobile Money, reflects on the technical development",
+     "scene": "SC-11",
+     "dimensions_px": [
+      1560,
+      254
+     ]
+    },
+    {
+     "fichier": "captures/R12_SC-11_note-auteur-Michael-Joseph.png",
+     "page_ou_zone": "note biographique en fin d'article",
+     "citation_exacte": "Michael Joseph is Vodafone Group’s Director of Mobile Money and is responsible for leading the strategic growth and development of M-Pesa.",
+     "scene": "SC-11",
+     "dimensions_px": [
+      1936,
+      192
+     ]
+    },
+    {
+     "fichier": "captures/R12_SC-08_subvention-DFID.png",
+     "page_ou_zone": "article, 2e paragraphe (p)",
+     "citation_exacte": "Vodafone became aware of the opportunity to get a grant from the Department for International Development in the UK – which was looking for companies interested in developing services to help the unbanked.",
+     "scene": "SC-08",
+     "dimensions_px": [
+      1936,
+      248
+     ]
+    },
+    {
+     "fichier": "captures/R12_SC-15_reingenierie-prets.png",
+     "page_ou_zone": "article, paragraphe (p)",
+     "citation_exacte": "So we took a chance, and re-engineered the loans system to focus squarely on transmitting money from one phone to another.",
+     "scene": "SC-15",
+     "dimensions_px": [
+      1936,
+      360
+     ]
+    },
+    {
+     "fichier": "captures/R12_SC-21_mom-and-pop-stores.png",
+     "page_ou_zone": "article, paragraphe (p) « But the biggest challenge… »",
+     "citation_exacte": "worked incredibly hard to train and nurture our network of agents, many of whom were ‘mom and pop’ stores more used to selling goods than receiving and handling cash",
+     "scene": "SC-21",
+     "dimensions_px": [
+      1936,
+      360
+     ]
+    },
+    {
+     "fichier": "captures/R12_SC-01_bus-driver.png",
+     "page_ou_zone": "article, paragraphe (p) « In Kenya, and other parts of Africa… »",
+     "citation_exacte": "In order to send money to their relatives, people would travel for days to get home or give the money to a bus driver.",
+     "scene": "SC-01 (référence)",
+     "dimensions_px": [
+      1936,
+      304
+     ]
+    }
+   ],
    "limites": null,
    "production": null
   },
@@ -248,6 +355,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": null,
    "production": null
@@ -262,10 +372,13 @@
    "auteur": "Revue de la régulation (OpenEdition)",
    "date": "non datée",
    "licence_registre": "à vérifier sur la page (OpenEdition publie souvent sous licence ouverte ; non vérifié)",
-   "licence_ou_conditions_trouvees": null,
-   "sha256_original": null,
-   "taille_octets": null,
+   "licence_ou_conditions_trouvees": "non applicable",
+   "sha256_original": "78fc2a04a3cf5f507b9e2f600ae33352e0b2e5b35789cb8b9abfa2b3a0ded30f",
+   "taille_octets": 5281,
    "pages": null,
+   "statut_collecte": "echec",
+   "raison": "ÉCHEC (200, page anti-robots Anubis : « Ce site utilise Anubis, un outil qui filtre les robots nuisibles. Votre accès a été refusé. ») — tentative Playwright unique ; la requête curl d'empreinte a renvoyé la même page de refus. Aucun contournement.",
+   "aptitude_1080p": null,
    "captures": [],
    "limites": null,
    "production": null
@@ -286,6 +399,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": "Pages bloquées par Cloudflare depuis les environnements de l'agent (HTTP 403, 27/11/2026). Capture manuelle possible par l'éditeur dans un navigateur.",
    "production": null
@@ -304,6 +420,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": "Aucun fichier daté identifié.",
    "production": null
@@ -322,6 +441,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": "Aucune image connue.",
    "production": null
@@ -340,6 +462,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": "Site centralbank.go.ke hors réseau autorisé ; communiqué non recherché directement.",
    "production": null
@@ -358,6 +483,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": "Aucun fichier trouvé ; tournage LUKOJI possible.",
    "production": null
@@ -385,6 +513,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": "Site non consulté depuis l'agent ; licence domaine public de Natural Earth connue mais à confirmer au téléchargement.",
    "production": "Fonds de carte Natural Earth (domaine public, à télécharger et reconfirmer en atelier de motion design)"
@@ -425,6 +556,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": null,
    "production": "Gabarits graphiques et typographiques LUKOJI (polices OFL déjà dans brand/fonts)"
@@ -451,6 +585,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": null,
    "production": "Dessins au trait LUKOJI et inserts de reconstitution à tourner"
@@ -469,6 +606,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": "Aucun son sélectionné à ce stade.",
    "production": null
@@ -480,16 +620,50 @@
     "SC-30"
    ],
    "statut_registre_v2_6_2": "a_capturer",
-   "statut_production": "a_collecter",
-   "url_source": "https://www.vodafone.com/news/empowering-people/mpesa-marks-15-years",
+   "statut_production": "capture_obtenue",
+   "url_source": "https://www.vodafone.com/news/newsroom/people/mpesa-marks-15-years",
    "auteur": "Vodafone",
    "date": "2022-03",
    "licence_registre": "droits réservés — citation courte",
-   "licence_ou_conditions_trouvees": null,
-   "sha256_original": null,
-   "taille_octets": null,
+   "licence_ou_conditions_trouvees": "pied de page : « © 2026 Vodafone Group » + lien « Terms and Conditions » ; aucune licence de réutilisation trouvée.",
+   "sha256_original": "fa23300e5b46715d6f2b353fc70413f210e4400c57d43243ea51d58902ea60c9",
+   "taille_octets": 196712,
    "pages": null,
-   "captures": [],
+   "statut_collecte": "obtenu",
+   "raison": null,
+   "aptitude_1080p": null,
+   "captures": [
+    {
+     "fichier": "captures/R24_SC-30_entete-date.png",
+     "page_ou_zone": "en-tête (date + rubrique + h1)",
+     "citation_exacte": "07 MAR 2022 PEOPLE M-Pesa – Africa’s leading fintech platform – marks 15 years of transforming lives",
+     "scene": "SC-30",
+     "dimensions_px": [
+      1216,
+      502
+     ]
+    },
+    {
+     "fichier": "captures/R24_SC-07_SC-30_DFID-51-millions-7-pays.png",
+     "page_ou_zone": "puce de résumé (li) en tête d'article",
+     "citation_exacte": "originally as an idea part-funded by the UK Department for International Development in partnership with Vodafone, … and now has 51 million customers across seven countries",
+     "scene": "SC-07, SC-30",
+     "dimensions_px": [
+      1888,
+      248
+     ]
+    },
+    {
+     "fichier": "captures/R24_SC-29_600000-agents-pays.png",
+     "page_ou_zone": "article, 1er paragraphe (p)",
+     "citation_exacte": "The service is provided by 600,000 agents across Kenya, Tanzania, Mozambique, the Democratic Republic of Congo, Lesotho, Ghana and Egypt.",
+     "scene": "SC-29",
+     "dimensions_px": [
+      1936,
+      416
+     ]
+    }
+   ],
    "limites": null,
    "production": null
   },
@@ -507,6 +681,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": null,
    "production": null
@@ -518,16 +695,40 @@
     "SC-02"
    ],
    "statut_registre_v2_6_2": "a_capturer",
-   "statut_production": "a_collecter",
+   "statut_production": "capture_obtenue",
    "url_source": "https://www.centralbank.go.ke/uploads/financial_inclusion/410963334_FinAccess%20%20Household%202006%20Key%20Results%20Report.pdf",
    "auteur": "FSD Kenya / Financial Access Partnership",
    "date": "2007-10",
    "licence_registre": "droits réservés — citation courte d'un document (titre, ligne ou tableau), légendée ; droits à confirmer avant diffusion",
-   "licence_ou_conditions_trouvees": null,
-   "sha256_original": null,
-   "taille_octets": null,
-   "pages": null,
-   "captures": [],
+   "licence_ou_conditions_trouvees": "aucune mention de licence trouvée ; seule une clause de non-responsabilité (p. 2) : « Every effort has been made to provide accurate and complete information. However, the members of the Financial Access partnership, FSD Kenya, its Trustees and partner development agencies make no claims, promises or guarantees… »",
+   "sha256_original": "ece71d437d4f5d8f0a295501a64f44d6fcd7260cb76303c8b0a2469da26e2710",
+   "taille_octets": 438295,
+   "pages": 44,
+   "statut_collecte": "obtenu",
+   "raison": null,
+   "aptitude_1080p": null,
+   "captures": [
+    {
+     "fichier": "captures/R26_SC-02_tableau-8-5-bus-matatu.png",
+     "page_ou_zone": "PDF p. 29 — Table 8.5 (en-tête + lignes)",
+     "citation_exacte": "Through a bus or matatu company 21.6 6.7 29.4 13.0",
+     "scene": "SC-02",
+     "dimensions_px": [
+      1623,
+      411
+     ]
+    },
+    {
+     "fichier": "captures/R26_ref_page-titre-72dpi.png",
+     "page_ou_zone": "PDF p. 1 — page de titre entière, vignette 72 dpi",
+     "citation_exacte": "FINANCIAL ACCESS IN KENYA RESULTS OF THE 2006 NATIONAL SURVEY OCTOBER 2007",
+     "scene": "référence",
+     "dimensions_px": [
+      596,
+      842
+     ]
+    }
+   ],
    "limites": "Page lue par la session de vérification du 27/11/2026 ; capture non encore réalisée.",
    "production": null
   },
@@ -538,16 +739,50 @@
     "SC-31"
    ],
    "statut_registre_v2_6_2": "a_capturer",
-   "statut_production": "a_collecter",
+   "statut_production": "capture_obtenue",
    "url_source": "https://www.centralbank.go.ke/uploads/financial_inclusion/1275230559_2019%20FinAcces%20Report%20(web).pdf",
    "auteur": "Banque centrale du Kenya / KNBS / FSD Kenya",
    "date": "2019-04",
    "licence_registre": "droits réservés — citation courte d'un document (titre, ligne ou tableau), légendée ; droits à confirmer avant diffusion",
-   "licence_ou_conditions_trouvees": null,
-   "sha256_original": null,
-   "taille_octets": null,
-   "pages": null,
-   "captures": [],
+   "licence_ou_conditions_trouvees": "PDF p. 2 : « © finacess, 2019 » (graphie du document) ; pas de licence d'utilisation explicite. Clause : « CBK, KNBS, FSD Kenya make no claims, promises or guarantees about the accuracy… »",
+   "sha256_original": "aebf6c724f0a00ba224dba9fd2ae07bbe09b7551ef92068162bd6ea7a11257fe",
+   "taille_octets": 4353831,
+   "pages": 76,
+   "statut_collecte": "obtenu",
+   "raison": null,
+   "aptitude_1080p": null,
+   "captures": [
+    {
+     "fichier": "captures/R27_SC-31_couverture-72dpi.png",
+     "page_ou_zone": "PDF p. 1 — couverture entière, vignette 72 dpi",
+     "citation_exacte": "2019 FinAccess Household Survey … APRIL 2019",
+     "scene": "SC-31",
+     "dimensions_px": [
+      596,
+      842
+     ]
+    },
+    {
+     "fichier": "captures/R27_SC-31_inclusion-82-9-pourcent.png",
+     "page_ou_zone": "PDF p. 7 (avant-propos), colonne gauche",
+     "citation_exacte": "Formal financial inclusion has risen to 82.9 percent, up from 26.7 percent in 2006, while complete exclusion has narrowed to 11.0 percent from 41.3 percent in 2006.",
+     "scene": "SC-31",
+     "dimensions_px": [
+      747,
+      247
+     ]
+    },
+    {
+     "fichier": "captures/R27_SC-06_tableau-2-1-mobile-money.png",
+     "page_ou_zone": "PDF p. 17 — Table 2.1 (partie supérieure, catégories Formal)",
+     "citation_exacte": "Table 2.1: Classification of the Access to Finance … Formal (non-prudential) … Mobile Money",
+     "scene": "SC-06",
+     "dimensions_px": [
+      1623,
+      1221
+     ]
+    }
+   ],
    "limites": "Page lue par la session de vérification du 27/11/2026 ; capture non encore réalisée.",
    "production": null
   },
@@ -565,6 +800,9 @@
    "sha256_original": null,
    "taille_octets": null,
    "pages": null,
+   "statut_collecte": null,
+   "raison": null,
+   "aptitude_1080p": null,
    "captures": [],
    "limites": "Page lue par la session de vérification du 27/11/2026 ; capture non encore réalisée. Lire l'article (copie FinDev) ne donne AUCUN droit de reproduire ses pages ou figures (droits AAAS) : remplacement recommandé par une visualisation originale.",
    "production": null
@@ -576,16 +814,80 @@
     "SC-10"
    ],
    "statut_registre_v2_6_2": "a_capturer",
-   "statut_production": "a_collecter",
+   "statut_production": "capture_obtenue_avec_reserve",
    "url_source": "https://files.ifi.uzh.ch/hilty/t/Literature_by_RQs/RQ%20304/2007_Hughes_Lonie_M-PESA-%20Mobile%20Money%20for%20the%20Unbanked%20Turning%20Cellphones%20into%2024-Hour%20Tellers%20in%20Kenya.pdf",
    "auteur": "MIT Press / Hughes & Lonie",
    "date": "2007",
    "licence_registre": "droits réservés — citation courte d'un document (titre, ligne ou tableau), légendée ; droits à confirmer avant diffusion",
-   "licence_ou_conditions_trouvees": null,
-   "sha256_original": null,
-   "taille_octets": null,
-   "pages": null,
-   "captures": [],
+   "licence_ou_conditions_trouvees": "p. 63 (PDF p. 1) : « © 2007 Nick Hughes and Susie Lonie » ; aucune licence d'utilisation trouvée. Copie hébergée par un tiers (Université de Zurich, ifi.uzh.ch), pas par l'éditeur.",
+   "sha256_original": "e58cba223ca008dede497e67ee44a2d424b1cc84ae204bfc2a26ebac533caec5",
+   "taille_octets": 889574,
+   "pages": 19,
+   "statut_collecte": "partiel",
+   "raison": "PDF et passages obtenus ; page éditeur MIT non atteinte (DOI relevé mais non vérifié).",
+   "aptitude_1080p": null,
+   "captures": [
+    {
+     "fichier": "captures/R29_SC-10_page-titre-titre-auteurs.png",
+     "page_ou_zone": "p. 63 (PDF p. 1) — auteurs et titre",
+     "citation_exacte": "Nick Hughes and Susie Lonie M-PESA: Mobile Money for the “Unbanked” Turning Cellphones into 24-Hour Tellers in Kenya",
+     "scene": "SC-10",
+     "dimensions_px": [
+      1125,
+      352
+     ]
+    },
+    {
+     "fichier": "captures/R29_SC-10_page-titre-copyright-revue.png",
+     "page_ou_zone": "p. 63 (PDF p. 1) — pied de page",
+     "citation_exacte": "© 2007 Nick Hughes and Susie Lonie innovations / winter & spring 2007 63",
+     "scene": "SC-10",
+     "dimensions_px": [
+      1369,
+      162
+     ]
+    },
+    {
+     "fichier": "captures/R29_SC-10_FDCF-pres-1-million.png",
+     "page_ou_zone": "p. 67 (PDF p. 5)",
+     "citation_exacte": "but we overcame some initial cynicism and were awarded funding of nearly £1 million, which was matched by Vodafone.",
+     "scene": "SC-10",
+     "dimensions_px": [
+      1125,
+      225
+     ]
+    },
+    {
+     "fichier": "captures/R29_SC-10_Thika.png",
+     "page_ou_zone": "p. 72 (PDF p. 10)",
+     "citation_exacte": "The pleasant market town of Thika, about an hour up country, was confirmed as the third location for the pilot.",
+     "scene": "SC-10",
+     "dimensions_px": [
+      1125,
+      225
+     ]
+    },
+    {
+     "fichier": "captures/R29_SC-10_pilote-11-octobre-2005.png",
+     "page_ou_zone": "p. 74 (PDF p. 12) — intertitre « Lift-off »",
+     "citation_exacte": "On 11 October, 2005, the pilot finally started. Eight agent stores were given their M-PESA phones and repeated training sessions.",
+     "scene": "SC-10",
+     "dimensions_px": [
+      1125,
+      285
+     ]
+    },
+    {
+     "fichier": "captures/R29_SC-10_autres-usages-observes.png",
+     "page_ou_zone": "p. 76 (PDF p. 14)",
+     "citation_exacte": "Aside from the standard loan repayments for which we had designed the system, we observed several other applications:",
+     "scene": "SC-10",
+     "dimensions_px": [
+      1125,
+      464
+     ]
+    }
+   ],
    "limites": "Page lue par la session de vérification du 27/11/2026 ; capture non encore réalisée.",
    "production": null
   },
@@ -596,16 +898,40 @@
     "SC-42"
    ],
    "statut_registre_v2_6_2": "a_capturer",
-   "statut_production": "a_collecter",
-   "url_source": "https://www.the-star.co.ke/news/2020-11-18-senators-reignite-push-to-split-safaricom",
+   "statut_production": "capture_obtenue",
+   "url_source": "https://www.the-star.co.ke/opinion/columnists/2020-11-18-senators-reignite-push-to-split-safaricom",
    "auteur": "The Star (Kenya)",
    "date": "2020-11-17",
    "licence_registre": "droits réservés — citation courte d'un document (titre, ligne ou tableau), légendée ; droits à confirmer avant diffusion",
-   "licence_ou_conditions_trouvees": null,
-   "sha256_original": null,
-   "taille_octets": null,
+   "licence_ou_conditions_trouvees": "pied de page : « © 2026 The Star Kenya » + lien « Terms » ; aucune licence de réutilisation trouvée.",
+   "sha256_original": "f306c04e2ea30d7cfc507825640a99ad3784a7de79838d4bd7282ebb9b2c9b2f",
+   "taille_octets": 165857,
    "pages": null,
-   "captures": [],
+   "statut_collecte": "obtenu",
+   "raison": null,
+   "aptitude_1080p": null,
+   "captures": [
+    {
+     "fichier": "captures/R30_SC-42_entete-rubrique-titre-date.png",
+     "page_ou_zone": "en-tête (rubrique, h1, chapeau, signature, time)",
+     "citation_exacte": "OPINION · COLUMNISTS Senators reignite push to split Safaricom … By The Star 17 November 2020 · 17:00 EAT",
+     "scene": "SC-42",
+     "dimensions_px": [
+      1920,
+      642
+     ]
+    },
+    {
+     "fichier": "captures/R30_SC-42_premiere-phrase.png",
+     "page_ou_zone": "1er paragraphe de l'article (p)",
+     "citation_exacte": "Safaricom should be declared dominant and split into two firms, senators have said.",
+     "scene": "SC-42",
+     "dimensions_px": [
+      1480,
+      224
+     ]
+    }
+   ],
    "limites": "Page lue par la session de vérification du 27/11/2026 ; capture non encore réalisée.",
    "production": null
   },
@@ -616,16 +942,40 @@
     "SC-41"
    ],
    "statut_registre_v2_6_2": "a_capturer",
-   "statut_production": "a_collecter",
-   "url_source": "https://www.safaricom.co.ke/",
+   "statut_production": "capture_obtenue_avec_reserve",
+   "url_source": "https://www.safaricom.co.ke/media-center-landing/press-releases/safaricoms-revenue-tops-3-billion-dollars-a-first-in-the-region-as-the-transition-to-become-a-purpose-led-technology-pays-off",
    "auteur": "Safaricom",
    "date": "2025-05-09",
    "licence_registre": "droits réservés — citation courte d'un document (titre, ligne ou tableau), légendée ; droits à confirmer avant diffusion",
-   "licence_ou_conditions_trouvees": null,
-   "sha256_original": null,
-   "taille_octets": null,
+   "licence_ou_conditions_trouvees": "aucune mention trouvée dans le HTML obtenu",
+   "sha256_original": "f7715ca5d138bd706144d7fcdecad397f75d24ff096eb7cd73ae3474d873bc0d",
+   "taille_octets": 207427,
    "pages": null,
-   "captures": [],
+   "statut_collecte": "partiel",
+   "raison": "texte et URL obtenus ; capture issue d'un rendu local (403 au navigateur), PDF 403.",
+   "aptitude_1080p": null,
+   "captures": [
+    {
+     "fichier": "captures/R31_SC-41_titre-date.png",
+     "page_ou_zone": "titre de la page (h1), rendu local",
+     "citation_exacte": "9/05/2025 - Safaricom’s Revenue Tops 3 Billion Dollars, A First in the Region, as the Transition to Become a Purpose-led Technology Pays Off",
+     "scene": "SC-41",
+     "dimensions_px": [
+      1730,
+      205
+     ]
+    },
+    {
+     "fichier": "captures/R31_SC-41_MPESA-44-2-pourcent.png",
+     "page_ou_zone": "corps du communiqué (p), rendu local",
+     "citation_exacte": "M-PESA, which turned 18 last year, grew 15.2% YoY to KES 161.1 billion, contributing 44.2% of Kenya’s service revenue.",
+     "scene": "SC-41",
+     "dimensions_px": [
+      1730,
+      320
+     ]
+    }
+   ],
    "limites": "Page lue par la session de vérification du 27/11/2026 ; capture non encore réalisée. URL exacte de la page de communiqué non relevée (site Safaricom).",
    "production": null
   },
@@ -636,16 +986,40 @@
     "SC-44"
    ],
    "statut_registre_v2_6_2": "a_capturer",
-   "statut_production": "a_collecter",
+   "statut_production": "capture_obtenue",
    "url_source": "https://www.fsdkenya.org/wp-content/uploads/2019/11/19-09-10-Regulation-Digital-credit-audit.pdf",
    "auteur": "FSD Kenya",
    "date": "2019-09",
    "licence_registre": "droits réservés — citation courte d'un document (titre, ligne ou tableau), légendée ; droits à confirmer avant diffusion",
-   "licence_ou_conditions_trouvees": null,
-   "sha256_original": null,
-   "taille_octets": null,
-   "pages": null,
-   "captures": [],
+   "licence_ou_conditions_trouvees": "aucune mention trouvée (ni ©, ni licence) dans le texte extrait du PDF",
+   "sha256_original": "08df7d1b93ad6740a46bb50fe86fb48ee6408fd46016db0c516d1d1b2afd65e5",
+   "taille_octets": 1451478,
+   "pages": 32,
+   "statut_collecte": "obtenu",
+   "raison": null,
+   "aptitude_1080p": null,
+   "captures": [
+    {
+     "fichier": "captures/R32_SC-44_couverture-72dpi.png",
+     "page_ou_zone": "PDF p. 1 — couverture entière, vignette 72 dpi",
+     "citation_exacte": "Digital credit audit report Evaluating the conduct and practice of digital lending in Kenya September 2019",
+     "scene": "SC-44",
+     "dimensions_px": [
+      596,
+      842
+     ]
+    },
+    {
+     "fichier": "captures/R32_SC-44_110-applis.png",
+     "page_ou_zone": "PDF p. 13, colonne gauche",
+     "citation_exacte": "In September 2018, the two main app stores had approximately 110 mobile apps provided by 74 unique developers listed as offering digital credit.",
+     "scene": "SC-44",
+     "dimensions_px": [
+      695,
+      180
+     ]
+    }
+   ],
    "limites": "Page lue par la session de vérification du 27/11/2026 ; capture non encore réalisée.",
    "production": null
   }
