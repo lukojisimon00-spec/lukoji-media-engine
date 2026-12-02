@@ -69,7 +69,7 @@ def test_photos_credits_et_statuts_honnetes():
         assert p["auteur"] and p["LicenseShortName"] and p["auteur"] in p["credit_a_afficher"]
         if not p["fichier_local"]:
             assert p["statut_fichier"].startswith("a_telecharger")
-    assert ph["R04"]["sha1_attendu"] and ph["R06"]["sha1_attendu"]
+    assert all(ph[i]["sha1_attendu"] for i in ("R04", "R06", "R11"))
     assert "INSUFFISANTE" in ph["R06"]["aptitude_1080p"]
     reg = {r["id"]: r for r in _load(P31 / "registres/registre_ressources_production.json")["ressources"]}
     assert all(reg[i]["statut_production"] != "photo_obtenue" for i in ph if not ph[i]["fichier_local"])

@@ -11,5 +11,5 @@ curl -fsSL -A "$UA" -o 'R06_Central_Bank_of_Kenya_1743419355.jpg' 'https://uploa
 echo '4681f2eae47053f73a4050d1ce90d4f22c49154f  R06_Central_Bank_of_Kenya_1743419355.jpg' | sha1sum -c -
 sleep 5
 curl -fsSL -A "$UA" -o 'R11_2013_Boulevard_du_30_Juin_Kinshasa_8756682965.jpg' 'https://upload.wikimedia.org/wikipedia/commons/8/81/2013_Boulevard_du_30_Juin_Kinshasa_8756682965.jpg'
-echo 'ATTENTION : R11_2013_Boulevard_du_30_Juin_Kinshasa_8756682965.jpg sans empreinte attendue (métadonnées à relire)'
+echo '85eb7308737a36f2e6ec40cb48660360f11076f1  R11_2013_Boulevard_du_30_Juin_Kinshasa_8756682965.jpg' | sha1sum -c -
 sleep 5

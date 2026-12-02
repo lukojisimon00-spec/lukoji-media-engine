@@ -8,7 +8,7 @@ Aucune licence n'est déclarée confirmée sans mention trouvée dans la source 
 |---|---|---|---|---|---|
 | R04 | Photo : Realt0n12 / Wikimedia Commons · CC BY-SA 3.0 | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) | métadonnées Commons (extmetadata) lues via l'API en.wikipedia.org pendant l'atelier 3.1 (2026-11-27T16:54:00Z) | SC-17, SC-21, SC-47 | à télécharger · 1080p : OK (≥ 1920 px de large après recadrage modéré) |
 | R06 | Photo : DEMOSH from Nairobi, Kenya / Wikimedia Commons · CC BY 2.0 | CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) | métadonnées Commons (extmetadata) lues via l'API en.wikipedia.org pendant l'atelier 3.1 (2026-11-27T16:54:00Z) | SC-24, SC-25, SC-40 | à télécharger · 1080p : INSUFFISANTE pour un plein cadre 1080p (336×504 px) : à utiliser en encadré ou en format réduit |
-| R11 | Photo : Antoine Moens de Hase / Wikimedia Commons · CC BY 2.0 (à reconfirmer) | CC BY 2.0 (—) | métadonnées Commons relevées en phase 2 (session de vérification) ; NON relues en atelier 3.1 (HTTP 429) (2026-11-27 (phase 2, session de vérification)) | SC-50 | à télécharger · 1080p : inconnue (dimensions non relevées) |
+| R11 | Photo : Antoine Moens de Hase / Wikimedia Commons · CC BY 2.0 | CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) | métadonnées Commons (extmetadata) lues via l'API en.wikipedia.org pendant l'atelier 3.1 (après limitation de débit) (2026-11-27T16:58:06Z) | SC-50 | à télécharger · 1080p : OK (≥ 1920 px de large) |
 
 ## Documents (captures d'extraits)
 

@@ -14,7 +14,7 @@ Storyboard v10 (SHA-256 `07ffc5f5daf4a6c9…`, contrôlé contre le verrou) · s
 | R08 | Cascade du parc Bluepost, Thika | — | **non_utilise_v10** | https://upload.wikimedia.org/wikipedia/commons/c/ce/Waterfall_in_Thika_town.jpg | 0 |
 | R09 | Pilier colonial britannique à Thika | — | **non_utilise_v10** | https://upload.wikimedia.org/wikipedia/commons/6/6a/Colonial_pillar_in_Thika.jpg | 0 |
 | R10 | Agent M-Pesa en Tanzanie | — | **non_utilise_v10** | https://upload.wikimedia.org/wikipedia/commons/6/64/M-Pesa_Agent_in_Tanzania_-_from_Flickr_3490240213.jpg | 0 |
-| R11 | Boulevard du 30 Juin, Kinshasa | SC-50 | **photo_a_telecharger_metadonnees_a_relire** | https://commons.wikimedia.org/wiki/File:2013_Boulevard_du_30_Juin_Kinshasa_8756682965.jpg | 0 |
+| R11 | Boulevard du 30 Juin, Kinshasa | SC-50 | **photo_licence_relevee_fichier_a_telecharger** | https://commons.wikimedia.org/wiki/File:2013_Boulevard_du_30_Juin_Kinshasa_8756682965.jpg | 0 |
 | R12 | Page Vodafone « M-Pesa: creating the leading mobile money service » (texte signé Michael Joseph) | SC-08, SC-11, SC-15 | **capture_obtenue** | https://www.vodafone.com/news/newsroom/digital-society/m-pesa-created | 7 |
 | R13 | Page MIT News « Study: Mobile-money services lift Kenyans out of poverty » | — | **non_utilise_v10** | https://news.mit.edu/2016/mobile-money-kenyans-out-poverty-1208 | 0 |
 | R14 | Page OpenEdition, Revue de la régulation, présentation de thèse | — | **non_utilise_v10** | https://journals.openedition.org/regulation/15139 | 0 |
