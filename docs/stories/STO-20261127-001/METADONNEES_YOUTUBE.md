@@ -73,4 +73,10 @@ M-Pesa, Mpesa, M-Pesa Kenya, argent mobile, mobile money, mobile money Afrique, 
 - **Crédits** : les photos et vidéos fournies affichent « SOURCE À CONFIRMER ». Il faut ajouter leurs crédits
   dans la description dès que les liens sont connus.
 - **Mention SC-50** : « IMAGES : LUKOJI · KINSHASA · 2026 », à valider.
-- **Miniature** : pas encore faite. Je peux la proposer.
+- **Miniature** : trois variantes de 1280 × 720 dans `research/production/3_5/miniature/`, produites par
+  `research/production/3_2/outils/miniature.mjs`, sans image générée par IA.
+  - **A (recommandée)** : fond clair tramé, le style de la chaîne. « M-PESA » et « DÉTOURNÉ PAR SES CLIENTS »,
+    carte du Kenya en dégradé, téléphone et SMS, drapeau du Kenya.
+  - **B** : la même composition sur fond noir.
+  - **C** : photo du kiosque avec « ILS ONT DÉTOURNÉ M-PESA ». Photo fournie par l'utilisateur, licence à
+    confirmer avant toute publication.
