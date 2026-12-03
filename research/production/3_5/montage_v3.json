@@ -1,0 +1,1088 @@
+{
+ "projet": "STO-20261127-001",
+ "version": "montage v3",
+ "base": "research/production/3_4/montage.json (timeline inchangée)",
+ "animation": "moteur_anim.js — rendu image par image, 30 i/s, aucun plan fixe",
+ "voix_off": "fichier reçu le 03/12/2026, non modifié (gain 1, aucune coupe)",
+ "effets_sonores": {
+  "origine": "synthèse numpy dans ce script (aucune banque de sons, aucun droit tiers)",
+  "niveau_crete_dbfs": -17.0,
+  "nombre_par_type": {
+   "titre": 7,
+   "drapeau": 10,
+   "surgit": 1,
+   "whoosh": 48,
+   "carte": 12,
+   "sms": 2,
+   "impact": 3,
+   "trace": 11,
+   "compteur": 9,
+   "texte": 23,
+   "impact_chiffre": 9,
+   "pop": 6,
+   "billets": 1,
+   "montee": 3,
+   "trait": 2,
+   "cascade": 2
+  },
+  "liste": [
+   {
+    "t": 0.12,
+    "effet": "titre"
+   },
+   {
+    "t": 0.7,
+    "effet": "drapeau"
+   },
+   {
+    "t": 1.0,
+    "effet": "surgit"
+   },
+   {
+    "t": 4.247,
+    "effet": "whoosh"
+   },
+   {
+    "t": 4.567,
+    "effet": "carte"
+   },
+   {
+    "t": 7.447,
+    "effet": "whoosh"
+   },
+   {
+    "t": 8.017,
+    "effet": "sms"
+   },
+   {
+    "t": 9.78,
+    "effet": "whoosh"
+   },
+   {
+    "t": 10.1,
+    "effet": "impact"
+   },
+   {
+    "t": 14.713,
+    "effet": "whoosh"
+   },
+   {
+    "t": 15.295,
+    "effet": "titre"
+   },
+   {
+    "t": 15.833,
+    "effet": "drapeau"
+   },
+   {
+    "t": 16.233,
+    "effet": "trace"
+   },
+   {
+    "t": 20.98,
+    "effet": "whoosh"
+   },
+   {
+    "t": 21.32,
+    "effet": "compteur"
+   },
+   {
+    "t": 21.67,
+    "effet": "texte"
+   },
+   {
+    "t": 22.72,
+    "effet": "impact_chiffre"
+   },
+   {
+    "t": 28.347,
+    "effet": "whoosh"
+   },
+   {
+    "t": 28.687,
+    "effet": "texte"
+   },
+   {
+    "t": 29.139,
+    "effet": "texte"
+   },
+   {
+    "t": 38.78,
+    "effet": "whoosh"
+   },
+   {
+    "t": 39.1,
+    "effet": "carte"
+   },
+   {
+    "t": 43.013,
+    "effet": "whoosh"
+   },
+   {
+    "t": 43.333,
+    "effet": "trace"
+   },
+   {
+    "t": 43.733,
+    "effet": "pop"
+   },
+   {
+    "t": 44.133,
+    "effet": "drapeau"
+   },
+   {
+    "t": 46.58,
+    "effet": "whoosh"
+   },
+   {
+    "t": 46.9,
+    "effet": "carte"
+   },
+   {
+    "t": 47.25,
+    "effet": "carte"
+   },
+   {
+    "t": 52.547,
+    "effet": "whoosh"
+   },
+   {
+    "t": 52.867,
+    "effet": "carte"
+   },
+   {
+    "t": 53.217,
+    "effet": "carte"
+   },
+   {
+    "t": 57.98,
+    "effet": "whoosh"
+   },
+   {
+    "t": 58.4,
+    "effet": "trace"
+   },
+   {
+    "t": 67.847,
+    "effet": "whoosh"
+   },
+   {
+    "t": 68.167,
+    "effet": "trace"
+   },
+   {
+    "t": 68.567,
+    "effet": "pop"
+   },
+   {
+    "t": 69.067,
+    "effet": "drapeau"
+   },
+   {
+    "t": 73.647,
+    "effet": "whoosh"
+   },
+   {
+    "t": 73.967,
+    "effet": "trace"
+   },
+   {
+    "t": 74.367,
+    "effet": "pop"
+   },
+   {
+    "t": 74.767,
+    "effet": "drapeau"
+   },
+   {
+    "t": 84.813,
+    "effet": "whoosh"
+   },
+   {
+    "t": 85.133,
+    "effet": "carte"
+   },
+   {
+    "t": 90.947,
+    "effet": "whoosh"
+   },
+   {
+    "t": 91.287,
+    "effet": "texte"
+   },
+   {
+    "t": 91.613,
+    "effet": "titre"
+   },
+   {
+    "t": 97.247,
+    "effet": "whoosh"
+   },
+   {
+    "t": 104.88,
+    "effet": "whoosh"
+   },
+   {
+    "t": 105.3,
+    "effet": "billets"
+   },
+   {
+    "t": 107.147,
+    "effet": "whoosh"
+   },
+   {
+    "t": 107.867,
+    "effet": "sms"
+   },
+   {
+    "t": 112.547,
+    "effet": "whoosh"
+   },
+   {
+    "t": 112.967,
+    "effet": "trace"
+   },
+   {
+    "t": 116.88,
+    "effet": "whoosh"
+   },
+   {
+    "t": 117.22,
+    "effet": "texte"
+   },
+   {
+    "t": 124.847,
+    "effet": "whoosh"
+   },
+   {
+    "t": 125.187,
+    "effet": "titre"
+   },
+   {
+    "t": 125.657,
+    "effet": "titre"
+   },
+   {
+    "t": 130.38,
+    "effet": "whoosh"
+   },
+   {
+    "t": 130.72,
+    "effet": "texte"
+   },
+   {
+    "t": 139.18,
+    "effet": "whoosh"
+   },
+   {
+    "t": 141.847,
+    "effet": "whoosh"
+   },
+   {
+    "t": 142.187,
+    "effet": "texte"
+   },
+   {
+    "t": 142.597,
+    "effet": "texte"
+   },
+   {
+    "t": 142.965,
+    "effet": "texte"
+   },
+   {
+    "t": 152.713,
+    "effet": "whoosh"
+   },
+   {
+    "t": 153.133,
+    "effet": "trace"
+   },
+   {
+    "t": 153.433,
+    "effet": "pop"
+   },
+   {
+    "t": 155.813,
+    "effet": "whoosh"
+   },
+   {
+    "t": 156.153,
+    "effet": "titre"
+   },
+   {
+    "t": 156.623,
+    "effet": "titre"
+   },
+   {
+    "t": 159.247,
+    "effet": "whoosh"
+   },
+   {
+    "t": 159.567,
+    "effet": "impact"
+   },
+   {
+    "t": 159.587,
+    "effet": "compteur"
+   },
+   {
+    "t": 160.917,
+    "effet": "impact_chiffre"
+   },
+   {
+    "t": 163.68,
+    "effet": "whoosh"
+   },
+   {
+    "t": 164.9,
+    "effet": "drapeau"
+   },
+   {
+    "t": 165.34,
+    "effet": "drapeau"
+   },
+   {
+    "t": 165.78,
+    "effet": "drapeau"
+   },
+   {
+    "t": 172.347,
+    "effet": "whoosh"
+   },
+   {
+    "t": 172.667,
+    "effet": "carte"
+   },
+   {
+    "t": 173.017,
+    "effet": "carte"
+   },
+   {
+    "t": 178.113,
+    "effet": "whoosh"
+   },
+   {
+    "t": 178.453,
+    "effet": "compteur"
+   },
+   {
+    "t": 178.683,
+    "effet": "montee"
+   },
+   {
+    "t": 178.803,
+    "effet": "compteur"
+   },
+   {
+    "t": 179.153,
+    "effet": "texte"
+   },
+   {
+    "t": 179.853,
+    "effet": "impact_chiffre"
+   },
+   {
+    "t": 180.203,
+    "effet": "impact_chiffre"
+   },
+   {
+    "t": 185.913,
+    "effet": "whoosh"
+   },
+   {
+    "t": 186.483,
+    "effet": "montee"
+   },
+   {
+    "t": 193.247,
+    "effet": "whoosh"
+   },
+   {
+    "t": 193.667,
+    "effet": "trace"
+   },
+   {
+    "t": 193.967,
+    "effet": "pop"
+   },
+   {
+    "t": 194.481,
+    "effet": "texte"
+   },
+   {
+    "t": 202.913,
+    "effet": "whoosh"
+   },
+   {
+    "t": 203.253,
+    "effet": "texte"
+   },
+   {
+    "t": 203.583,
+    "effet": "trait"
+   },
+   {
+    "t": 203.915,
+    "effet": "texte"
+   },
+   {
+    "t": 205.78,
+    "effet": "whoosh"
+   },
+   {
+    "t": 206.12,
+    "effet": "compteur"
+   },
+   {
+    "t": 206.25,
+    "effet": "cascade"
+   },
+   {
+    "t": 207.52,
+    "effet": "impact_chiffre"
+   },
+   {
+    "t": 214.547,
+    "effet": "whoosh"
+   },
+   {
+    "t": 215.017,
+    "effet": "cascade"
+   },
+   {
+    "t": 215.465,
+    "effet": "texte"
+   },
+   {
+    "t": 220.847,
+    "effet": "whoosh"
+   },
+   {
+    "t": 221.167,
+    "effet": "impact"
+   },
+   {
+    "t": 225.147,
+    "effet": "whoosh"
+   },
+   {
+    "t": 225.487,
+    "effet": "compteur"
+   },
+   {
+    "t": 225.837,
+    "effet": "texte"
+   },
+   {
+    "t": 226.887,
+    "effet": "impact_chiffre"
+   },
+   {
+    "t": 232.58,
+    "effet": "whoosh"
+   },
+   {
+    "t": 232.92,
+    "effet": "compteur"
+   },
+   {
+    "t": 233.0,
+    "effet": "trace"
+   },
+   {
+    "t": 233.27,
+    "effet": "compteur"
+   },
+   {
+    "t": 233.62,
+    "effet": "texte"
+   },
+   {
+    "t": 234.32,
+    "effet": "impact_chiffre"
+   },
+   {
+    "t": 234.67,
+    "effet": "impact_chiffre"
+   },
+   {
+    "t": 241.613,
+    "effet": "whoosh"
+   },
+   {
+    "t": 242.183,
+    "effet": "montee"
+   },
+   {
+    "t": 242.195,
+    "effet": "compteur"
+   },
+   {
+    "t": 242.545,
+    "effet": "texte"
+   },
+   {
+    "t": 243.595,
+    "effet": "impact_chiffre"
+   },
+   {
+    "t": 251.28,
+    "effet": "whoosh"
+   },
+   {
+    "t": 251.6,
+    "effet": "carte"
+   },
+   {
+    "t": 251.95,
+    "effet": "carte"
+   },
+   {
+    "t": 261.68,
+    "effet": "whoosh"
+   },
+   {
+    "t": 262.02,
+    "effet": "texte"
+   },
+   {
+    "t": 270.747,
+    "effet": "whoosh"
+   },
+   {
+    "t": 271.067,
+    "effet": "carte"
+   },
+   {
+    "t": 277.447,
+    "effet": "whoosh"
+   },
+   {
+    "t": 277.787,
+    "effet": "texte"
+   },
+   {
+    "t": 278.117,
+    "effet": "trait"
+   },
+   {
+    "t": 285.613,
+    "effet": "whoosh"
+   },
+   {
+    "t": 285.953,
+    "effet": "texte"
+   },
+   {
+    "t": 286.853,
+    "effet": "texte"
+   },
+   {
+    "t": 290.113,
+    "effet": "whoosh"
+   },
+   {
+    "t": 290.453,
+    "effet": "texte"
+   },
+   {
+    "t": 295.78,
+    "effet": "whoosh"
+   },
+   {
+    "t": 296.1,
+    "effet": "trace"
+   },
+   {
+    "t": 296.5,
+    "effet": "pop"
+   },
+   {
+    "t": 296.9,
+    "effet": "drapeau"
+   },
+   {
+    "t": 301.913,
+    "effet": "whoosh"
+   },
+   {
+    "t": 302.233,
+    "effet": "trace"
+   },
+   {
+    "t": 303.133,
+    "effet": "drapeau"
+   },
+   {
+    "t": 311.013,
+    "effet": "whoosh"
+   },
+   {
+    "t": 311.353,
+    "effet": "texte"
+   }
+  ]
+ },
+ "medias_licence_non_verifiee": [
+  "photo_banque_centrale.jpg",
+  "photo_boutiques_mpesa.jpg",
+  "photo_kiosque_pay_here.jpg",
+  "video_billets_portefeuille.mp4",
+  "video_mains_telephone.mp4"
+ ],
+ "duree_totale_s": 322.7,
+ "fps": 30,
+ "plans": [
+  {
+   "scene": "SC-01",
+   "sequence": "SEQ-01",
+   "debut_s": 0.0,
+   "fin_s": 4.4667,
+   "duree_s": 4.467,
+   "source": "images/chaine/SC-01.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-02",
+   "sequence": "SEQ-01",
+   "debut_s": 4.4667,
+   "fin_s": 7.6667,
+   "duree_s": 3.2,
+   "source": "images/chaine/SC-02.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-03",
+   "sequence": "SEQ-01",
+   "debut_s": 7.6667,
+   "fin_s": 10.0,
+   "duree_s": 2.333,
+   "source": "video:video_mains_telephone.mp4+calque",
+   "remplacement": "insert non tourné → vidéo fournie (mains et smartphone), mention RECONSTITUTION ; licence non vérifiée"
+  },
+  {
+   "scene": "SC-04",
+   "sequence": "SEQ-01",
+   "debut_s": 10.0,
+   "fin_s": 14.9333,
+   "duree_s": 4.933,
+   "source": "images/chaine/SC-04.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-05",
+   "sequence": "SEQ-02",
+   "debut_s": 14.9333,
+   "fin_s": 21.2,
+   "duree_s": 6.267,
+   "source": "images/chaine/SC-05.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-06",
+   "sequence": "SEQ-02",
+   "debut_s": 21.2,
+   "fin_s": 28.5667,
+   "duree_s": 7.367,
+   "source": "images/chaine/SC-06.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-07",
+   "sequence": "SEQ-02",
+   "debut_s": 28.5667,
+   "fin_s": 39.0,
+   "duree_s": 10.433,
+   "source": "images/chaine/SC-07.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-08",
+   "sequence": "SEQ-02",
+   "debut_s": 39.0,
+   "fin_s": 43.2333,
+   "duree_s": 4.233,
+   "source": "images/chaine/SC-08.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-09",
+   "sequence": "SEQ-03",
+   "debut_s": 43.2333,
+   "fin_s": 46.8,
+   "duree_s": 3.567,
+   "source": "images/chaine/SC-09.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-10",
+   "sequence": "SEQ-03",
+   "debut_s": 46.8,
+   "fin_s": 52.7667,
+   "duree_s": 5.967,
+   "source": "images/chaine/SC-10.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-11",
+   "sequence": "SEQ-03",
+   "debut_s": 52.7667,
+   "fin_s": 58.2,
+   "duree_s": 5.433,
+   "source": "images/chaine/SC-11.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-12",
+   "sequence": "SEQ-03",
+   "debut_s": 58.2,
+   "fin_s": 68.0667,
+   "duree_s": 9.867,
+   "source": "images/chaine/SC-12.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-13",
+   "sequence": "SEQ-03",
+   "debut_s": 68.0667,
+   "fin_s": 73.8667,
+   "duree_s": 5.8,
+   "source": "images/chaine/SC-13.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-14",
+   "sequence": "SEQ-04",
+   "debut_s": 73.8667,
+   "fin_s": 85.0333,
+   "duree_s": 11.167,
+   "source": "images/chaine/SC-14.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-15",
+   "sequence": "SEQ-04",
+   "debut_s": 85.0333,
+   "fin_s": 91.1667,
+   "duree_s": 6.133,
+   "source": "images/chaine/SC-15.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-16",
+   "sequence": "SEQ-04",
+   "debut_s": 91.1667,
+   "fin_s": 97.4667,
+   "duree_s": 6.3,
+   "source": "images/chaine/SC-16.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-17",
+   "sequence": "SEQ-05",
+   "debut_s": 97.4667,
+   "fin_s": 105.1,
+   "duree_s": 7.633,
+   "source": "images/chaine/SC-17.png",
+   "remplacement": "photo R04 non téléchargée → photo fournie (boutiques M-PESA) ; licence non vérifiée"
+  },
+  {
+   "scene": "SC-18",
+   "sequence": "SEQ-05",
+   "debut_s": 105.1,
+   "fin_s": 107.3667,
+   "duree_s": 2.267,
+   "source": "video:video_billets_portefeuille.mp4+calque",
+   "remplacement": "insert non tourné → vidéo fournie (billets et portefeuille), mention RECONSTITUTION ; licence non vérifiée"
+  },
+  {
+   "scene": "SC-19",
+   "sequence": "SEQ-05",
+   "debut_s": 107.3667,
+   "fin_s": 112.7667,
+   "duree_s": 5.4,
+   "source": "images/chaine/SC-19.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-20",
+   "sequence": "SEQ-05",
+   "debut_s": 112.7667,
+   "fin_s": 117.1,
+   "duree_s": 4.333,
+   "source": "images/chaine/SC-20.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-21",
+   "sequence": "SEQ-05",
+   "debut_s": 117.1,
+   "fin_s": 125.0667,
+   "duree_s": 7.967,
+   "source": "images/chaine/SC-21.png",
+   "remplacement": "photo R04 non téléchargée → photo fournie (kiosque « PAY HERE ») ; licence non vérifiée"
+  },
+  {
+   "scene": "SC-22",
+   "sequence": "SEQ-06",
+   "debut_s": 125.0667,
+   "fin_s": 130.6,
+   "duree_s": 5.533,
+   "source": "images/chaine/SC-22.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-23",
+   "sequence": "SEQ-06",
+   "debut_s": 130.6,
+   "fin_s": 139.4,
+   "duree_s": 8.8,
+   "source": "images/chaine/SC-23.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-24",
+   "sequence": "SEQ-06",
+   "debut_s": 139.4,
+   "fin_s": 142.0667,
+   "duree_s": 2.667,
+   "source": "images/chaine/SC-24.png",
+   "remplacement": "photo R06 non téléchargée → photo fournie (enseigne de la Banque centrale) ; licence non vérifiée"
+  },
+  {
+   "scene": "SC-25",
+   "sequence": "SEQ-06",
+   "debut_s": 142.0667,
+   "fin_s": 152.9333,
+   "duree_s": 10.867,
+   "source": "images/chaine/SC-25.png",
+   "remplacement": "photo R06 non téléchargée → même photo fournie, liste des conditions ; licence non vérifiée"
+  },
+  {
+   "scene": "SC-26",
+   "sequence": "SEQ-06",
+   "debut_s": 152.9333,
+   "fin_s": 156.0333,
+   "duree_s": 3.1,
+   "source": "images/chaine/SC-26.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-27",
+   "sequence": "SEQ-06",
+   "debut_s": 156.0333,
+   "fin_s": 159.4667,
+   "duree_s": 3.433,
+   "source": "images/chaine/SC-27.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-28",
+   "sequence": "SEQ-07",
+   "debut_s": 159.4667,
+   "fin_s": 163.9,
+   "duree_s": 4.433,
+   "source": "images/chaine/SC-28.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-29",
+   "sequence": "SEQ-07",
+   "debut_s": 163.9,
+   "fin_s": 172.5667,
+   "duree_s": 8.667,
+   "source": "images/chaine/SC-29.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-30",
+   "sequence": "SEQ-07",
+   "debut_s": 172.5667,
+   "fin_s": 178.3333,
+   "duree_s": 5.767,
+   "source": "images/chaine/SC-30.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-31",
+   "sequence": "SEQ-08",
+   "debut_s": 178.3333,
+   "fin_s": 186.1333,
+   "duree_s": 7.8,
+   "source": "images/chaine/SC-31.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-32",
+   "sequence": "SEQ-08",
+   "debut_s": 186.1333,
+   "fin_s": 193.4667,
+   "duree_s": 7.333,
+   "source": "images/chaine/SC-32.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-33",
+   "sequence": "SEQ-08",
+   "debut_s": 193.4667,
+   "fin_s": 203.1333,
+   "duree_s": 9.667,
+   "source": "images/chaine/SC-33.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-34",
+   "sequence": "SEQ-08",
+   "debut_s": 203.1333,
+   "fin_s": 206.0,
+   "duree_s": 2.867,
+   "source": "images/chaine/SC-34.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-35",
+   "sequence": "SEQ-08",
+   "debut_s": 206.0,
+   "fin_s": 214.7667,
+   "duree_s": 8.767,
+   "source": "images/chaine/SC-35.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-36",
+   "sequence": "SEQ-08",
+   "debut_s": 214.7667,
+   "fin_s": 221.0667,
+   "duree_s": 6.3,
+   "source": "images/chaine/SC-36.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-37",
+   "sequence": "SEQ-08",
+   "debut_s": 221.0667,
+   "fin_s": 224.9,
+   "duree_s": 3.833,
+   "source": "images/chaine/SC-37.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-38",
+   "sequence": "SEQ-09",
+   "debut_s": 224.9,
+   "fin_s": 225.3667,
+   "duree_s": 0.467,
+   "source": "images/chaine/SC-38.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-39",
+   "sequence": "SEQ-09",
+   "debut_s": 225.3667,
+   "fin_s": 232.8,
+   "duree_s": 7.433,
+   "source": "images/chaine/SC-39.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-40",
+   "sequence": "SEQ-09",
+   "debut_s": 232.8,
+   "fin_s": 241.8333,
+   "duree_s": 9.033,
+   "source": "images/chaine/SC-40.png",
+   "remplacement": "photo R06 non téléchargée → même photo fournie + flèche 23 → 10 ; licence non vérifiée"
+  },
+  {
+   "scene": "SC-41",
+   "sequence": "SEQ-09",
+   "debut_s": 241.8333,
+   "fin_s": 251.5,
+   "duree_s": 9.667,
+   "source": "images/chaine/SC-41.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-42",
+   "sequence": "SEQ-09",
+   "debut_s": 251.5,
+   "fin_s": 261.9,
+   "duree_s": 10.4,
+   "source": "images/chaine/SC-42.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-43",
+   "sequence": "SEQ-09",
+   "debut_s": 261.9,
+   "fin_s": 270.9667,
+   "duree_s": 9.067,
+   "source": "images/chaine/SC-43.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-44",
+   "sequence": "SEQ-09",
+   "debut_s": 270.9667,
+   "fin_s": 277.6667,
+   "duree_s": 6.7,
+   "source": "images/chaine/SC-44.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-45",
+   "sequence": "SEQ-10",
+   "debut_s": 277.6667,
+   "fin_s": 285.8333,
+   "duree_s": 8.167,
+   "source": "images/chaine/SC-45.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-46",
+   "sequence": "SEQ-10",
+   "debut_s": 285.8333,
+   "fin_s": 290.3333,
+   "duree_s": 4.5,
+   "source": "images/chaine/SC-46.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-47",
+   "sequence": "SEQ-10",
+   "debut_s": 290.3333,
+   "fin_s": 296.0,
+   "duree_s": 5.667,
+   "source": "images/chaine/SC-47.png",
+   "remplacement": "rappel → photo fournie (kiosque) + « TÉLÉPHONE · SMS · BOUTIQUES » ; licence non vérifiée"
+  },
+  {
+   "scene": "SC-48",
+   "sequence": "SEQ-10",
+   "debut_s": 296.0,
+   "fin_s": 302.1333,
+   "duree_s": 6.133,
+   "source": "images/chaine/SC-48.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-49",
+   "sequence": "SEQ-10",
+   "debut_s": 302.1333,
+   "fin_s": 311.2333,
+   "duree_s": 9.1,
+   "source": "images/chaine/SC-49.png",
+   "remplacement": null
+  },
+  {
+   "scene": "SC-50",
+   "sequence": "SEQ-10",
+   "debut_s": 311.2333,
+   "fin_s": 322.7,
+   "duree_s": 11.467,
+   "source": "video:SC-50_kinshasa_A.mp4+calque",
+   "remplacement": "photo R11 remplacée par le tournage LUKOJI à Kinshasa (03/12/2026)"
+  }
+ ]
+}

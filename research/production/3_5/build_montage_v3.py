@@ -335,7 +335,10 @@ def main(wav: str) -> int:
     cond_blanc = "+".join([f"between(t,{k0},{fin_totale})"] + [f"between(t,{a},{b})" for a, b in noirs])
     vf = (f"[1:v]scale=210:-1,format=rgba,colorchannelmixer=aa=0.88[ln];[2:v]scale=210:-1,format=rgba,colorchannelmixer=aa=0.88[lb];"
           f"[0:v][ln]overlay=60:42:enable='not({cond_blanc})'[a];[a][lb]overlay=60:42:enable='{cond_blanc}'[v];"
-          f"[3:a]aresample=48000,apad=pad_dur={bm.QUEUE}[vo];[4:a]aresample=48000[fx];[vo][fx]amix=inputs=2:duration=first:normalize=0[au]")
+          f"[3:a]aresample=48000,apad=pad_dur={bm.QUEUE},asplit[vo][cle];[4:a]aresample=48000[fx0];"
+          # les effets s'effacent quand la voix parle fort (la voix, elle, n'est pas traitée)
+          f"[fx0][cle]sidechaincompress=threshold=0.06:ratio=5:attack=5:release=180[fx];"
+          f"[vo][fx]amix=inputs=2:duration=first:normalize=0[au]")
     run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(TMP / "liste.txt"), "-i", str(bm.LOGO), "-i", str(bm.LOGO_BLANC),
          "-i", wav, "-i", str(sfx), "-filter_complex", vf, "-map", "[v]", "-map", "[au]",
          "-t", f"{fin_totale}", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),

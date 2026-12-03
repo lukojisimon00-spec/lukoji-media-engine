@@ -179,7 +179,11 @@
     for (const it of S.items) {
       const st = it.el.style;
       switch (it.type) {
-        case "fade": st.opacity = eOut(prog(t, it.start, it.dur)); break;
+        case "fade": {
+          if (it.op === undefined) { st.opacity = ""; it.op = parseFloat(getComputedStyle(it.el).opacity); } // opacité d'origine (filigrane, attribut SVG)
+          st.opacity = it.op * eOut(prog(t, it.start, it.dur));
+          break;
+        }
         case "mot": {
           const p = eOut(prog(t, it.start, it.dur));
           st.opacity = p;
