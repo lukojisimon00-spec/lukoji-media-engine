@@ -1,0 +1,600 @@
+{
+ "voix_off_duree_s": 320.69,
+ "storyboard_duree_s": 406.5,
+ "parole_cible_s": 393.6,
+ "mots_reconnus_alignes": 0.9,
+ "debit_mots_min": 184,
+ "sequences": [
+  {
+   "sequence": "SEQ-01",
+   "debut_s": 0.0,
+   "fin_s": 14.54,
+   "coupe_debut_s": 0.0,
+   "coupe_fin_s": 14.94,
+   "parole_cible_s": 17.2,
+   "parole_reelle_s": 14.5
+  },
+  {
+   "sequence": "SEQ-02",
+   "debut_s": 15.34,
+   "fin_s": 42.98,
+   "coupe_debut_s": 14.94,
+   "coupe_fin_s": 43.225,
+   "parole_cible_s": 32.0,
+   "parole_reelle_s": 27.6
+  },
+  {
+   "sequence": "SEQ-03",
+   "debut_s": 43.47,
+   "fin_s": 73.4,
+   "coupe_debut_s": 43.225,
+   "coupe_fin_s": 73.85,
+   "parole_cible_s": 40.8,
+   "parole_reelle_s": 29.9
+  },
+  {
+   "sequence": "SEQ-04",
+   "debut_s": 74.3,
+   "fin_s": 97.22,
+   "coupe_debut_s": 73.85,
+   "coupe_fin_s": 97.47,
+   "parole_cible_s": 27.2,
+   "parole_reelle_s": 22.9
+  },
+  {
+   "sequence": "SEQ-05",
+   "debut_s": 97.72,
+   "fin_s": 124.44,
+   "coupe_debut_s": 97.47,
+   "coupe_fin_s": 125.06,
+   "parole_cible_s": 34.0,
+   "parole_reelle_s": 26.7
+  },
+  {
+   "sequence": "SEQ-06",
+   "debut_s": 125.68,
+   "fin_s": 158.94,
+   "coupe_debut_s": 125.06,
+   "coupe_fin_s": 159.45,
+   "parole_cible_s": 42.4,
+   "parole_reelle_s": 33.3
+  },
+  {
+   "sequence": "SEQ-07",
+   "debut_s": 159.96,
+   "fin_s": 177.92,
+   "coupe_debut_s": 159.45,
+   "coupe_fin_s": 178.32,
+   "parole_cible_s": 25.6,
+   "parole_reelle_s": 18.0
+  },
+  {
+   "sequence": "SEQ-08",
+   "debut_s": 178.72,
+   "fin_s": 224.9,
+   "coupe_debut_s": 178.32,
+   "coupe_fin_s": 225.13,
+   "parole_cible_s": 58.4,
+   "parole_reelle_s": 46.2
+  },
+  {
+   "sequence": "SEQ-09",
+   "debut_s": 225.36,
+   "fin_s": 277.28,
+   "coupe_debut_s": 225.13,
+   "coupe_fin_s": 277.65,
+   "parole_cible_s": 64.8,
+   "parole_reelle_s": 51.9
+  },
+  {
+   "sequence": "SEQ-10",
+   "debut_s": 278.02,
+   "fin_s": 320.3,
+   "coupe_debut_s": 277.65,
+   "coupe_fin_s": 320.69,
+   "parole_cible_s": 51.2,
+   "parole_reelle_s": 42.3
+  }
+ ],
+ "scenes": [
+  {
+   "scene": "SC-01",
+   "sequence": "SEQ-01",
+   "muet": false,
+   "debut_s": 0.0,
+   "fin_s": 4.32,
+   "duree_storyboard": "6 s",
+   "parole_cible_s": 6.0,
+   "parole_reelle_s": 4.32
+  },
+  {
+   "scene": "SC-02",
+   "sequence": "SEQ-01",
+   "muet": false,
+   "debut_s": 4.62,
+   "fin_s": 7.46,
+   "duree_storyboard": null,
+   "parole_cible_s": 4.4,
+   "parole_reelle_s": 2.84
+  },
+  {
+   "scene": "SC-03",
+   "sequence": "SEQ-01",
+   "muet": false,
+   "debut_s": 7.9,
+   "fin_s": 9.8,
+   "duree_storyboard": null,
+   "parole_cible_s": 1.6,
+   "parole_reelle_s": 1.9
+  },
+  {
+   "scene": "SC-04",
+   "sequence": "SEQ-01",
+   "muet": false,
+   "debut_s": 10.2,
+   "fin_s": 14.54,
+   "duree_storyboard": "4 s + 1 s de noir",
+   "parole_cible_s": 5.2,
+   "parole_reelle_s": 4.34
+  },
+  {
+   "scene": "SC-05",
+   "sequence": "SEQ-02",
+   "muet": false,
+   "debut_s": 15.34,
+   "fin_s": 21.02,
+   "duree_storyboard": "6 s",
+   "parole_cible_s": 7.6,
+   "parole_reelle_s": 5.68
+  },
+  {
+   "scene": "SC-06",
+   "sequence": "SEQ-02",
+   "muet": false,
+   "debut_s": 21.38,
+   "fin_s": 28.58,
+   "duree_storyboard": "8 s",
+   "parole_cible_s": 8.8,
+   "parole_reelle_s": 7.2
+  },
+  {
+   "scene": "SC-07",
+   "sequence": "SEQ-02",
+   "muet": false,
+   "debut_s": 28.58,
+   "fin_s": 38.74,
+   "duree_storyboard": null,
+   "parole_cible_s": 12.0,
+   "parole_reelle_s": 10.16
+  },
+  {
+   "scene": "SC-08",
+   "sequence": "SEQ-02",
+   "muet": false,
+   "debut_s": 39.26,
+   "fin_s": 42.98,
+   "duree_storyboard": null,
+   "parole_cible_s": 3.6,
+   "parole_reelle_s": 3.72
+  },
+  {
+   "scene": "SC-09",
+   "sequence": "SEQ-03",
+   "muet": false,
+   "debut_s": 43.47,
+   "fin_s": 46.56,
+   "duree_storyboard": null,
+   "parole_cible_s": 3.6,
+   "parole_reelle_s": 3.09
+  },
+  {
+   "scene": "SC-10",
+   "sequence": "SEQ-03",
+   "muet": false,
+   "debut_s": 47.04,
+   "fin_s": 52.58,
+   "duree_storyboard": null,
+   "parole_cible_s": 9.6,
+   "parole_reelle_s": 5.54
+  },
+  {
+   "scene": "SC-11",
+   "sequence": "SEQ-03",
+   "muet": false,
+   "debut_s": 52.98,
+   "fin_s": 57.96,
+   "duree_storyboard": null,
+   "parole_cible_s": 7.2,
+   "parole_reelle_s": 4.98
+  },
+  {
+   "scene": "SC-12",
+   "sequence": "SEQ-03",
+   "muet": false,
+   "debut_s": 58.46,
+   "fin_s": 67.82,
+   "duree_storyboard": "11 s",
+   "parole_cible_s": 12.4,
+   "parole_reelle_s": 9.36
+  },
+  {
+   "scene": "SC-13",
+   "sequence": "SEQ-03",
+   "muet": false,
+   "debut_s": 68.32,
+   "fin_s": 73.4,
+   "duree_storyboard": "6 s",
+   "parole_cible_s": 8.0,
+   "parole_reelle_s": 5.08
+  },
+  {
+   "scene": "SC-14",
+   "sequence": "SEQ-04",
+   "muet": false,
+   "debut_s": 74.3,
+   "fin_s": 84.8,
+   "duree_storyboard": "11 s",
+   "parole_cible_s": 12.8,
+   "parole_reelle_s": 10.5
+  },
+  {
+   "scene": "SC-15",
+   "sequence": "SEQ-04",
+   "muet": false,
+   "debut_s": 85.24,
+   "fin_s": 90.82,
+   "duree_storyboard": null,
+   "parole_cible_s": 7.2,
+   "parole_reelle_s": 5.58
+  },
+  {
+   "scene": "SC-16",
+   "sequence": "SEQ-04",
+   "muet": false,
+   "debut_s": 91.52,
+   "fin_s": 97.22,
+   "duree_storyboard": "7 s",
+   "parole_cible_s": 7.2,
+   "parole_reelle_s": 5.7
+  },
+  {
+   "scene": "SC-17",
+   "sequence": "SEQ-05",
+   "muet": false,
+   "debut_s": 97.72,
+   "fin_s": 104.92,
+   "duree_storyboard": null,
+   "parole_cible_s": 9.6,
+   "parole_reelle_s": 7.2
+  },
+  {
+   "scene": "SC-18",
+   "sequence": "SEQ-05",
+   "muet": false,
+   "debut_s": 105.28,
+   "fin_s": 107.18,
+   "duree_storyboard": null,
+   "parole_cible_s": 2.8,
+   "parole_reelle_s": 1.9
+  },
+  {
+   "scene": "SC-19",
+   "sequence": "SEQ-05",
+   "muet": false,
+   "debut_s": 107.54,
+   "fin_s": 112.78,
+   "duree_storyboard": "9 s",
+   "parole_cible_s": 7.6,
+   "parole_reelle_s": 5.24
+  },
+  {
+   "scene": "SC-20",
+   "sequence": "SEQ-05",
+   "muet": false,
+   "debut_s": 112.78,
+   "fin_s": 116.74,
+   "duree_storyboard": null,
+   "parole_cible_s": 5.2,
+   "parole_reelle_s": 3.96
+  },
+  {
+   "scene": "SC-21",
+   "sequence": "SEQ-05",
+   "muet": false,
+   "debut_s": 117.48,
+   "fin_s": 124.44,
+   "duree_storyboard": null,
+   "parole_cible_s": 8.8,
+   "parole_reelle_s": 6.96
+  },
+  {
+   "scene": "SC-22",
+   "sequence": "SEQ-06",
+   "muet": false,
+   "debut_s": 125.68,
+   "fin_s": 130.32,
+   "duree_storyboard": "6 s",
+   "parole_cible_s": 7.2,
+   "parole_reelle_s": 4.64
+  },
+  {
+   "scene": "SC-23",
+   "sequence": "SEQ-06",
+   "muet": false,
+   "debut_s": 130.86,
+   "fin_s": 139.04,
+   "duree_storyboard": null,
+   "parole_cible_s": 11.6,
+   "parole_reelle_s": 8.18
+  },
+  {
+   "scene": "SC-24",
+   "sequence": "SEQ-06",
+   "muet": false,
+   "debut_s": 139.74,
+   "fin_s": 141.74,
+   "duree_storyboard": null,
+   "parole_cible_s": 3.6,
+   "parole_reelle_s": 2.0
+  },
+  {
+   "scene": "SC-25",
+   "sequence": "SEQ-06",
+   "muet": false,
+   "debut_s": 142.38,
+   "fin_s": 152.68,
+   "duree_storyboard": null,
+   "parole_cible_s": 13.2,
+   "parole_reelle_s": 10.3
+  },
+  {
+   "scene": "SC-26",
+   "sequence": "SEQ-06",
+   "muet": false,
+   "debut_s": 153.16,
+   "fin_s": 155.64,
+   "duree_storyboard": "4 s",
+   "parole_cible_s": 3.2,
+   "parole_reelle_s": 2.48
+  },
+  {
+   "scene": "SC-27",
+   "sequence": "SEQ-06",
+   "muet": false,
+   "debut_s": 156.44,
+   "fin_s": 158.94,
+   "duree_storyboard": null,
+   "parole_cible_s": 3.6,
+   "parole_reelle_s": 2.5
+  },
+  {
+   "scene": "SC-28",
+   "sequence": "SEQ-07",
+   "muet": false,
+   "debut_s": 159.96,
+   "fin_s": 163.68,
+   "duree_storyboard": null,
+   "parole_cible_s": 5.2,
+   "parole_reelle_s": 3.72
+  },
+  {
+   "scene": "SC-29",
+   "sequence": "SEQ-07",
+   "muet": false,
+   "debut_s": 164.12,
+   "fin_s": 172.16,
+   "duree_storyboard": "10 s",
+   "parole_cible_s": 11.6,
+   "parole_reelle_s": 8.04
+  },
+  {
+   "scene": "SC-30",
+   "sequence": "SEQ-07",
+   "muet": false,
+   "debut_s": 173.0,
+   "fin_s": 177.92,
+   "duree_storyboard": null,
+   "parole_cible_s": 8.8,
+   "parole_reelle_s": 4.92
+  },
+  {
+   "scene": "SC-31",
+   "sequence": "SEQ-08",
+   "muet": false,
+   "debut_s": 178.72,
+   "fin_s": 185.92,
+   "duree_storyboard": "7 s",
+   "parole_cible_s": 7.2,
+   "parole_reelle_s": 7.2
+  },
+  {
+   "scene": "SC-32",
+   "sequence": "SEQ-08",
+   "muet": false,
+   "debut_s": 186.38,
+   "fin_s": 193.24,
+   "duree_storyboard": "10 s",
+   "parole_cible_s": 11.2,
+   "parole_reelle_s": 6.86
+  },
+  {
+   "scene": "SC-33",
+   "sequence": "SEQ-08",
+   "muet": false,
+   "debut_s": 193.72,
+   "fin_s": 202.86,
+   "duree_storyboard": "12 s",
+   "parole_cible_s": 12.4,
+   "parole_reelle_s": 9.14
+  },
+  {
+   "scene": "SC-34",
+   "sequence": "SEQ-08",
+   "muet": false,
+   "debut_s": 203.42,
+   "fin_s": 205.68,
+   "duree_storyboard": null,
+   "parole_cible_s": 4.4,
+   "parole_reelle_s": 2.26
+  },
+  {
+   "scene": "SC-35",
+   "sequence": "SEQ-08",
+   "muet": false,
+   "debut_s": 206.3,
+   "fin_s": 214.52,
+   "duree_storyboard": "10 s",
+   "parole_cible_s": 9.6,
+   "parole_reelle_s": 8.22
+  },
+  {
+   "scene": "SC-36",
+   "sequence": "SEQ-08",
+   "muet": false,
+   "debut_s": 215.0,
+   "fin_s": 221.06,
+   "duree_storyboard": null,
+   "parole_cible_s": 9.2,
+   "parole_reelle_s": 6.06
+  },
+  {
+   "scene": "SC-37",
+   "sequence": "SEQ-08",
+   "muet": false,
+   "debut_s": 221.06,
+   "fin_s": 224.9,
+   "duree_storyboard": null,
+   "parole_cible_s": 4.4,
+   "parole_reelle_s": 3.84
+  },
+  {
+   "scene": "SC-38",
+   "sequence": "SEQ-09",
+   "muet": true,
+   "debut_s": null,
+   "fin_s": null,
+   "duree_storyboard": null,
+   "parole_cible_s": 0.0
+  },
+  {
+   "scene": "SC-39",
+   "sequence": "SEQ-09",
+   "muet": false,
+   "debut_s": 225.36,
+   "fin_s": 232.54,
+   "duree_storyboard": null,
+   "parole_cible_s": 8.8,
+   "parole_reelle_s": 7.18
+  },
+  {
+   "scene": "SC-40",
+   "sequence": "SEQ-09",
+   "muet": false,
+   "debut_s": 233.06,
+   "fin_s": 241.5,
+   "duree_storyboard": null,
+   "parole_cible_s": 12.4,
+   "parole_reelle_s": 8.44
+  },
+  {
+   "scene": "SC-41",
+   "sequence": "SEQ-09",
+   "muet": false,
+   "debut_s": 242.14,
+   "fin_s": 251.1,
+   "duree_storyboard": "8 s",
+   "parole_cible_s": 11.2,
+   "parole_reelle_s": 8.96
+  },
+  {
+   "scene": "SC-42",
+   "sequence": "SEQ-09",
+   "muet": false,
+   "debut_s": 251.92,
+   "fin_s": 261.73,
+   "duree_storyboard": null,
+   "parole_cible_s": 13.2,
+   "parole_reelle_s": 9.81
+  },
+  {
+   "scene": "SC-43",
+   "sequence": "SEQ-09",
+   "muet": false,
+   "debut_s": 262.1,
+   "fin_s": 270.98,
+   "duree_storyboard": null,
+   "parole_cible_s": 12.4,
+   "parole_reelle_s": 8.88
+  },
+  {
+   "scene": "SC-44",
+   "sequence": "SEQ-09",
+   "muet": false,
+   "debut_s": 270.98,
+   "fin_s": 277.28,
+   "duree_storyboard": "7 s",
+   "parole_cible_s": 6.8,
+   "parole_reelle_s": 6.3
+  },
+  {
+   "scene": "SC-45",
+   "sequence": "SEQ-10",
+   "muet": false,
+   "debut_s": 278.02,
+   "fin_s": 285.58,
+   "duree_storyboard": null,
+   "parole_cible_s": 9.6,
+   "parole_reelle_s": 7.56
+  },
+  {
+   "scene": "SC-46",
+   "sequence": "SEQ-10",
+   "muet": false,
+   "debut_s": 286.08,
+   "fin_s": 289.96,
+   "duree_storyboard": null,
+   "parole_cible_s": 5.2,
+   "parole_reelle_s": 3.88
+  },
+  {
+   "scene": "SC-47",
+   "sequence": "SEQ-10",
+   "muet": false,
+   "debut_s": 290.7,
+   "fin_s": 295.68,
+   "duree_storyboard": null,
+   "parole_cible_s": 6.0,
+   "parole_reelle_s": 4.98
+  },
+  {
+   "scene": "SC-48",
+   "sequence": "SEQ-10",
+   "muet": false,
+   "debut_s": 296.3,
+   "fin_s": 301.94,
+   "duree_storyboard": "9 s",
+   "parole_cible_s": 8.8,
+   "parole_reelle_s": 5.64
+  },
+  {
+   "scene": "SC-49",
+   "sequence": "SEQ-10",
+   "muet": false,
+   "debut_s": 302.35,
+   "fin_s": 311.02,
+   "duree_storyboard": null,
+   "parole_cible_s": 11.6,
+   "parole_reelle_s": 8.67
+  },
+  {
+   "scene": "SC-50",
+   "sequence": "SEQ-10",
+   "muet": false,
+   "debut_s": 311.44,
+   "fin_s": 320.3,
+   "duree_storyboard": null,
+   "parole_cible_s": 10.0,
+   "parole_reelle_s": 8.86
+  }
+ ]
+}

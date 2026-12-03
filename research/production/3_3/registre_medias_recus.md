@@ -1,0 +1,21 @@
+# Médias reçus le 03/12/2026 — vérification
+
+| Type | Fichier reçu | Contenu | Dimensions | Source / droits | Verdict | Plans | Motif |
+|---|---|---|---|---|---|---|---|
+| photo | 1000156207.jpg | Kiosque vert « M-PESA · PAY HERE » (agent n° 031543) | 1024×683 | inconnue (image trouvée en ligne, sans lien) | **EN ATTENTE** | SC-17, SC-21, SC-47 | Belle image, mais aucune source ni licence. Envoyer le lien de la page d'origine : si c'est une licence libre (Flickr CC, Commons), elle remplace R04. Le même kiosque figure dans une photo d'agence (image 3), d'où la prudence. |
+| photo | 1000156209.jpg | Rangée de boutiques M-PESA vertes (enseigne Equity Agent) | 1900×1243 | inconnue | **EN ATTENTE** | SC-21 | Même règle : lien de la page d'origine requis. Montre des marques tierces (Equity, Airtel) : à éviter en gros plan. |
+| photo | 1000156211.jpg | Même kiosque, avec un passant | 460×307 | photo d'agence de presse (format type Shutterstock/Rex Editorial), droits réservés | **REFUSÉE** | — | Photo d'agence payante, personne identifiable, trop petite. |
+| photo | 1000156213.jpg | Enseigne « CENTRAL BANK OF KENYA » derrière la grille | 1920×1080 | inconnue (visuel de site d'information) | **EN ATTENTE** | SC-24, SC-25, SC-40 | Meilleure définition que R06 (336×504). Utilisable seulement si la source donne une licence libre ; sinon on garde R06 en encadré. |
+| photo | 1000156214.jpg | Façade de la Banque centrale du Kenya | 259×194 | inconnue | **REFUSÉE** | — | Vignette trop petite (259×194) et sans source. |
+| photo | 1000156215.png | Façade de la Banque centrale (vue de rue) | 330×208 | capture de type Google Street View | **REFUSÉE** | — | Les images Street View ne sont pas réutilisables dans une vidéo publiée ; trop petite. |
+| photo | 1000156216.jpg | Boulevard du 30 Juin, Kinshasa (récent) | 547×365 | inconnue | **NON NÉCESSAIRE** | SC-50 | Remplacée par vos propres vidéos de Kinshasa. |
+| photo | 1000156218.jpg | Boulevard du 30 Juin, Kinshasa (ancien, 2011) | 562×407 | inconnue | **NON NÉCESSAIRE** | SC-50 | Remplacée par vos propres vidéos de Kinshasa. |
+| video | VID_20261203_074851.mp4 | Rue de Kinshasa, travelling à pied (23,5 s, 1280×720) | 1280×720 | tournage LUKOJI (vous) | **ACCEPTÉE** | SC-50 | Copiée en medias/SC-50_kinshasa_A.mp4. Passants à distance, non identifiables : conforme. 720p : léger agrandissement en 1080p. |
+| video | VID_20261203_074925.mp4 | Rue de Kinshasa, panoramique (12,5 s, 1280×720) | 1280×720 | tournage LUKOJI (vous) | **ACCEPTÉE** | SC-50 | Copiée en medias/SC-50_kinshasa_B.mp4 (plan de secours ou de complément). |
+| video | Doom_scrolling_gif…mp4 | Mains et smartphone en contre-jour | 736×414 | inconnue (Pinterest) | **REFUSÉE** | — | Source et licence inconnues ; smartphone moderne alors que le plan demande un téléphone à clavier (2007). |
+| video | Phone_on_table_animation…mp4 | Téléphone sur table + notifications, fin publicitaire « Voxlumedia » | 720×1280 | publicité d'une autre société | **REFUSÉE** | — | Contenu publicitaire d'un tiers (marque, téléphone, site) ; vertical ; textes en anglais. |
+| video | just_because_they_come_back.mp4 | iPhone, conversation iMessage en anglais | 720×1280 | inconnue (réseaux sociaux) | **REFUSÉE** | — | Source inconnue, texte personnel en anglais, smartphone moderne, vertical. |
+| video | Mad_money___Work__Recruitment.mp4 | Mains qui comptent des dollars | 640×360 | banque d'images avec filigrane visible (aperçu non payé) | **REFUSÉE** | — | Filigrane de banque d'images : aperçu non licencié ; dollars US ; 360p. |
+| video | POV__My_bank_account…mp4 | Billets (zlotys polonais) sortis d'un portefeuille | 360×640 | inconnue (réseaux sociaux) | **REFUSÉE** | — | Source inconnue, monnaie polonaise, très basse définition, vertical. |
+| video | …Video___Signing_document.mp4 | Poignée de main et signature de document | 736×414 | inconnue (Pinterest) | **REFUSÉE** | — | Hors sujet (aucun plan du storyboard) et source inconnue. |
+| audio | Generated_Audio_December_03_2026_-_7_28AM.wav | Voix off complète, générateur de voix (24 kHz, mono) | 320,7 s | générée par vous | **ACCEPTÉE** | SEQ-01 à SEQ-10 | Texte complet et dans l'ordre (contrôle par transcription locale). Débit 184 mots/min au lieu de 150 : voir le rapport. |

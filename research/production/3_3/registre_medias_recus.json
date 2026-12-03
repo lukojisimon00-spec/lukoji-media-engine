@@ -1,0 +1,175 @@
+{
+ "recu_le": "2026-12-03",
+ "medias": [
+  {
+   "type": "photo",
+   "fichier_recu": "1000156207.jpg",
+   "contenu": "Kiosque vert « M-PESA · PAY HERE » (agent n° 031543)",
+   "dimensions": "1024×683",
+   "source_ou_droits": "inconnue (image trouvée en ligne, sans lien)",
+   "verdict": "EN ATTENTE",
+   "scenes": "SC-17, SC-21, SC-47",
+   "motif": "Belle image, mais aucune source ni licence. Envoyer le lien de la page d'origine : si c'est une licence libre (Flickr CC, Commons), elle remplace R04. Le même kiosque figure dans une photo d'agence (image 3), d'où la prudence."
+  },
+  {
+   "type": "photo",
+   "fichier_recu": "1000156209.jpg",
+   "contenu": "Rangée de boutiques M-PESA vertes (enseigne Equity Agent)",
+   "dimensions": "1900×1243",
+   "source_ou_droits": "inconnue",
+   "verdict": "EN ATTENTE",
+   "scenes": "SC-21",
+   "motif": "Même règle : lien de la page d'origine requis. Montre des marques tierces (Equity, Airtel) : à éviter en gros plan."
+  },
+  {
+   "type": "photo",
+   "fichier_recu": "1000156211.jpg",
+   "contenu": "Même kiosque, avec un passant",
+   "dimensions": "460×307",
+   "source_ou_droits": "photo d'agence de presse (format type Shutterstock/Rex Editorial), droits réservés",
+   "verdict": "REFUSÉE",
+   "scenes": "—",
+   "motif": "Photo d'agence payante, personne identifiable, trop petite."
+  },
+  {
+   "type": "photo",
+   "fichier_recu": "1000156213.jpg",
+   "contenu": "Enseigne « CENTRAL BANK OF KENYA » derrière la grille",
+   "dimensions": "1920×1080",
+   "source_ou_droits": "inconnue (visuel de site d'information)",
+   "verdict": "EN ATTENTE",
+   "scenes": "SC-24, SC-25, SC-40",
+   "motif": "Meilleure définition que R06 (336×504). Utilisable seulement si la source donne une licence libre ; sinon on garde R06 en encadré."
+  },
+  {
+   "type": "photo",
+   "fichier_recu": "1000156214.jpg",
+   "contenu": "Façade de la Banque centrale du Kenya",
+   "dimensions": "259×194",
+   "source_ou_droits": "inconnue",
+   "verdict": "REFUSÉE",
+   "scenes": "—",
+   "motif": "Vignette trop petite (259×194) et sans source."
+  },
+  {
+   "type": "photo",
+   "fichier_recu": "1000156215.png",
+   "contenu": "Façade de la Banque centrale (vue de rue)",
+   "dimensions": "330×208",
+   "source_ou_droits": "capture de type Google Street View",
+   "verdict": "REFUSÉE",
+   "scenes": "—",
+   "motif": "Les images Street View ne sont pas réutilisables dans une vidéo publiée ; trop petite."
+  },
+  {
+   "type": "photo",
+   "fichier_recu": "1000156216.jpg",
+   "contenu": "Boulevard du 30 Juin, Kinshasa (récent)",
+   "dimensions": "547×365",
+   "source_ou_droits": "inconnue",
+   "verdict": "NON NÉCESSAIRE",
+   "scenes": "SC-50",
+   "motif": "Remplacée par vos propres vidéos de Kinshasa."
+  },
+  {
+   "type": "photo",
+   "fichier_recu": "1000156218.jpg",
+   "contenu": "Boulevard du 30 Juin, Kinshasa (ancien, 2011)",
+   "dimensions": "562×407",
+   "source_ou_droits": "inconnue",
+   "verdict": "NON NÉCESSAIRE",
+   "scenes": "SC-50",
+   "motif": "Remplacée par vos propres vidéos de Kinshasa."
+  },
+  {
+   "type": "video",
+   "fichier_recu": "VID_20261203_074851.mp4",
+   "contenu": "Rue de Kinshasa, travelling à pied (23,5 s, 1280×720)",
+   "dimensions": "1280×720",
+   "source_ou_droits": "tournage LUKOJI (vous)",
+   "verdict": "ACCEPTÉE",
+   "scenes": "SC-50",
+   "motif": "Copiée en medias/SC-50_kinshasa_A.mp4. Passants à distance, non identifiables : conforme. 720p : léger agrandissement en 1080p."
+  },
+  {
+   "type": "video",
+   "fichier_recu": "VID_20261203_074925.mp4",
+   "contenu": "Rue de Kinshasa, panoramique (12,5 s, 1280×720)",
+   "dimensions": "1280×720",
+   "source_ou_droits": "tournage LUKOJI (vous)",
+   "verdict": "ACCEPTÉE",
+   "scenes": "SC-50",
+   "motif": "Copiée en medias/SC-50_kinshasa_B.mp4 (plan de secours ou de complément)."
+  },
+  {
+   "type": "video",
+   "fichier_recu": "Doom_scrolling_gif…mp4",
+   "contenu": "Mains et smartphone en contre-jour",
+   "dimensions": "736×414",
+   "source_ou_droits": "inconnue (Pinterest)",
+   "verdict": "REFUSÉE",
+   "scenes": "—",
+   "motif": "Source et licence inconnues ; smartphone moderne alors que le plan demande un téléphone à clavier (2007)."
+  },
+  {
+   "type": "video",
+   "fichier_recu": "Phone_on_table_animation…mp4",
+   "contenu": "Téléphone sur table + notifications, fin publicitaire « Voxlumedia »",
+   "dimensions": "720×1280",
+   "source_ou_droits": "publicité d'une autre société",
+   "verdict": "REFUSÉE",
+   "scenes": "—",
+   "motif": "Contenu publicitaire d'un tiers (marque, téléphone, site) ; vertical ; textes en anglais."
+  },
+  {
+   "type": "video",
+   "fichier_recu": "just_because_they_come_back.mp4",
+   "contenu": "iPhone, conversation iMessage en anglais",
+   "dimensions": "720×1280",
+   "source_ou_droits": "inconnue (réseaux sociaux)",
+   "verdict": "REFUSÉE",
+   "scenes": "—",
+   "motif": "Source inconnue, texte personnel en anglais, smartphone moderne, vertical."
+  },
+  {
+   "type": "video",
+   "fichier_recu": "Mad_money___Work__Recruitment.mp4",
+   "contenu": "Mains qui comptent des dollars",
+   "dimensions": "640×360",
+   "source_ou_droits": "banque d'images avec filigrane visible (aperçu non payé)",
+   "verdict": "REFUSÉE",
+   "scenes": "—",
+   "motif": "Filigrane de banque d'images : aperçu non licencié ; dollars US ; 360p."
+  },
+  {
+   "type": "video",
+   "fichier_recu": "POV__My_bank_account…mp4",
+   "contenu": "Billets (zlotys polonais) sortis d'un portefeuille",
+   "dimensions": "360×640",
+   "source_ou_droits": "inconnue (réseaux sociaux)",
+   "verdict": "REFUSÉE",
+   "scenes": "—",
+   "motif": "Source inconnue, monnaie polonaise, très basse définition, vertical."
+  },
+  {
+   "type": "video",
+   "fichier_recu": "…Video___Signing_document.mp4",
+   "contenu": "Poignée de main et signature de document",
+   "dimensions": "736×414",
+   "source_ou_droits": "inconnue (Pinterest)",
+   "verdict": "REFUSÉE",
+   "scenes": "—",
+   "motif": "Hors sujet (aucun plan du storyboard) et source inconnue."
+  },
+  {
+   "type": "audio",
+   "fichier_recu": "Generated_Audio_December_03_2026_-_7_28AM.wav",
+   "contenu": "Voix off complète, générateur de voix (24 kHz, mono)",
+   "dimensions": "320,7 s",
+   "source_ou_droits": "générée par vous",
+   "verdict": "ACCEPTÉE",
+   "scenes": "SEQ-01 à SEQ-10",
+   "motif": "Texte complet et dans l'ordre (contrôle par transcription locale). Débit 184 mots/min au lieu de 150 : voir le rapport."
+  }
+ ]
+}
