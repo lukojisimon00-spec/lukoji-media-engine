@@ -1099,6 +1099,11 @@
    }
   ]
  },
+ "musique": {
+  "origine": "composition originale synthétisée par musique.py (aucun droit tiers)",
+  "gain_db": -19.0,
+  "style": "la mineur, 96 BPM, Am-F-C-G ; intensité calée sur les séquences ; atténuée sous la voix"
+ },
  "medias_licence_non_verifiee": [
   "photo_banque_centrale.jpg",
   "photo_boutiques_mpesa.jpg",

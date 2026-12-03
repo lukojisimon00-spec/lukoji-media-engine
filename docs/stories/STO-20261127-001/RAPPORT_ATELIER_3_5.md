@@ -63,6 +63,22 @@ qui apparaissent un par un avec flou, compteur), démo SKUVE (frappe, éléments
 - Crête des effets à −20 dBFS (baissée de 3 dB le 03/12 pour éviter l’écrêtage), sous la voix. La liste complète des effets avec leurs instants est dans
   `research/production/3_5/montage_v3.json`.
 
+## Musique de fond (demande du 03/12)
+
+- **Origine** : composition originale, synthétisée par `research/production/3_5/musique.py`. Pas de banque de
+  sons, pas de service payant, pas de droit tiers.
+- **Style** : explainer calme, la mineur, 96 BPM, grille Am – F – C – G. Instruments : nappe, basse ronde, arpège
+  « pluck », batterie légère.
+- **Intensité calée sur le récit** :
+  - SEQ-01 : nappe et arpège clairsemé ;
+  - SEQ-02 à SEQ-05 : groove léger ;
+  - SEQ-06 à SEQ-08 : plus pleine, c'est la croissance de M-Pesa ;
+  - pause muette SC-38 : silence ;
+  - SEQ-09 : groove léger ;
+  - SEQ-10 : plus calme, avec fondu final.
+- **Niveau** : environ −32 dB RMS, soit à peu près 11 dB sous la voix. Elle s'atténue encore pendant que la voix
+  parle (compression déclenchée par la voix). La voix elle-même n'est pas traitée.
+
 ## Ce qui ne change pas
 
 - **Voix off :** le fichier reçu est posé à t = 0, sans coupe, sans changement de vitesse et à gain 1.

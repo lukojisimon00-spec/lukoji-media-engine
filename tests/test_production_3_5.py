@@ -71,3 +71,10 @@ def test_textes_motion_qui_passent_sans_sous_titres():
     # plus de sous-titres dans le rendu animé
     build = (P35 / "build_montage_v3.py").read_text(encoding="utf-8")
     assert '"inserts"' in build and '"sous"' not in build
+
+
+def test_musique_de_fond_originale():
+    v3 = json.loads((P35 / "montage_v3.json").read_text(encoding="utf-8"))
+    assert "originale" in v3["musique"]["origine"] and v3["musique"]["gain_db"] <= -15
+    src = (P35 / "musique.py").read_text(encoding="utf-8")
+    assert "aucun droit tiers" in src and "BPM" in src

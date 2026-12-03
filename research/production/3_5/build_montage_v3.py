@@ -32,6 +32,9 @@ bm = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(bm)
 
 RENDER = bm.RENDER
+_sm = importlib.util.spec_from_file_location("mus", HERE / "musique.py")
+mus = importlib.util.module_from_spec(_sm)
+_sm.loader.exec_module(mus)
 FRAMES = HERE / "_frames"      # ignoré par git
 TMP = HERE / "_clips"          # ignoré par git
 OUT = HERE / "rendu"           # ignoré par git
@@ -40,6 +43,7 @@ FPS = 30
 SR = 48000
 WORKERS = 4
 INSERTS = json.loads((HERE / "textes_motion.json").read_text(encoding="utf-8"))["plans"]
+MUSIQUE_DB = -19.0             # gain appliqué à la musique (moyenne ≈ −35 dBFS avant l'atténuation sous la voix)
 SFX_DB = -20.0                 # niveau de crête des effets (dBFS) ; la voix reste à son niveau d'origine
 
 
@@ -357,6 +361,8 @@ def main(wav: str) -> int:
     evs = evenements_sonores(plans)
     sfx = TMP / "effets.wav"
     ecrire_wav(piste_sfx(evs, fin_totale), sfx)
+    # 3 bis. musique de fond originale (musique.py)
+    musique = mus.main(TMP / "musique_fond.wav", fin_totale)
 
     # 4. assemblage : logo, voix d'origine (gain 1), effets dessous
     OUT.mkdir(exist_ok=True)
@@ -368,12 +374,14 @@ def main(wav: str) -> int:
     cond_blanc = f"({cond_photo})*not(" + "+".join(f"between(t,{a},{b})" for a, b in ins_abs) + ")" if ins_abs else cond_photo
     vf = (f"[1:v]scale=210:-1,format=rgba,colorchannelmixer=aa=0.88[ln];[2:v]scale=210:-1,format=rgba,colorchannelmixer=aa=0.88[lb];"
           f"[0:v][ln]overlay=60:42:enable='not({cond_blanc})'[a];[a][lb]overlay=60:42:enable='{cond_blanc}'[v];"
-          f"[3:a]aresample=48000,apad=pad_dur={bm.QUEUE},asplit[vo][cle];[4:a]aresample=48000[fx0];"
+          f"[3:a]aresample=48000,apad=pad_dur={bm.QUEUE},asplit=3[vo][cle][cle2];[4:a]aresample=48000[fx0];"
+          # musique : bien en dessous de la voix, et elle se creuse encore quand la voix parle
+          f"[5:a]aresample=48000,volume={MUSIQUE_DB}dB[mu0];[mu0][cle2]sidechaincompress=threshold=0.03:ratio=4:attack=30:release=450[mu];"
           # les effets s'effacent quand la voix parle fort (la voix, elle, n'est pas traitée)
           f"[fx0][cle]sidechaincompress=threshold=0.06:ratio=5:attack=5:release=180[fx];"
-          f"[vo][fx]amix=inputs=2:duration=first:normalize=0[au]")
+          f"[vo][fx][mu]amix=inputs=3:duration=first:normalize=0[au]")
     run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(TMP / "liste.txt"), "-i", str(bm.LOGO), "-i", str(bm.LOGO_BLANC),
-         "-i", wav, "-i", str(sfx), "-filter_complex", vf, "-map", "[v]", "-map", "[au]",
+         "-i", wav, "-i", str(sfx), "-i", str(musique), "-filter_complex", vf, "-map", "[v]", "-map", "[au]",
          "-t", f"{fin_totale}", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
          "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(final)])
 
@@ -387,6 +395,8 @@ def main(wav: str) -> int:
         "effets_sonores": {"origine": "synthèse numpy dans ce script (aucune banque de sons, aucun droit tiers)",
                            "niveau_crete_dbfs": SFX_DB, "nombre_par_type": compte,
                            "liste": [{"t": round(t, 3), "effet": nom} for t, nom, _ in evs]},
+        "musique": {"origine": "composition originale synthétisée par musique.py (aucun droit tiers)", "gain_db": MUSIQUE_DB,
+                    "style": "la mineur, 96 BPM, Am-F-C-G ; intensité calée sur les séquences ; atténuée sous la voix"},
         "medias_licence_non_verifiee": m["medias_licence_non_verifiee"],
         "duree_totale_s": fin_totale, "fps": FPS, "plans": plans}, ensure_ascii=False, indent=1), encoding="utf-8")
     print("montage :", final, f"{fin_totale:.1f} s · {len(evs)} effets sonores")
