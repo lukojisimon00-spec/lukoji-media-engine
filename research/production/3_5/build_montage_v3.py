@@ -365,7 +365,7 @@ def main(wav: str) -> int:
     duree_outro = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(outro)]))
     liste.append(f"file '{outro.name}'")
     fin_video = round(fin_totale + duree_outro, 3)
-    (TMP / "liste.txt").write_text("\n".join(liste) + "\n")
+    (TMP / "liste.ffconcat").write_text("\n".join(liste) + "\n")
 
     # 3. effets sonores
     evs = evenements_sonores(plans)
@@ -397,7 +397,7 @@ def main(wav: str) -> int:
           # les effets s'effacent quand la voix parle fort (la voix, elle, n'est pas traitée)
           f"[fx0][cle]sidechaincompress=threshold=0.06:ratio=5:attack=5:release=180[fx];"
           f"[vo][fx][mu]amix=inputs=3:duration=first:normalize=0[au]")
-    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(TMP / "liste.txt"), "-i", str(FILIGRANE_ANIME),
+    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(TMP / "liste.ffconcat"), "-i", str(FILIGRANE_ANIME),
          "-i", wav, "-i", str(sfx), "-i", str(musique), "-filter_complex", vf, "-map", "[v]", "-map", "[au]",
          "-t", f"{fin_video}", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
          "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(final)])

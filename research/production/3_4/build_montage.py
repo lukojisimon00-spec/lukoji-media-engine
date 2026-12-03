@@ -170,7 +170,7 @@ def main(wav: str) -> int:
                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", str(f)])
         liste.append(f"file '{f.name}'")
         print(p["scene"], f"{p['debut_s']:.2f}→{p['fin_s']:.2f}", flush=True)
-    (TMP / "liste.txt").write_text("\n".join(liste) + "\n")
+    (TMP / "liste.ffconcat").write_text("\n".join(liste) + "\n")
 
     # 6. assemblage : logo (noir sur fond clair ; blanc sur la vidéo de Kinshasa), voix d'origine, fondu final
     OUT.mkdir(exist_ok=True)
@@ -180,7 +180,7 @@ def main(wav: str) -> int:
     cond_blanc = "+".join([f"between(t,{k0},{fin_totale})"] + [f"between(t,{a},{b})" for a, b in noirs])
     vf = (f"[1:v]scale=210:-1,format=rgba,colorchannelmixer=aa=0.88[ln];[2:v]scale=210:-1,format=rgba,colorchannelmixer=aa=0.88[lb];"
           f"[0:v][ln]overlay=60:42:enable='not({cond_blanc})'[a];[a][lb]overlay=60:42:enable='{cond_blanc}'[v]")
-    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(TMP / "liste.txt"), "-i", str(LOGO), "-i", str(LOGO_BLANC),
+    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(TMP / "liste.ffconcat"), "-i", str(LOGO), "-i", str(LOGO_BLANC),
          "-i", wav, "-filter_complex", vf + f";[3:a]apad=pad_dur={QUEUE}[au]", "-map", "[v]", "-map", "[au]",
          "-t", f"{fin_totale}", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
          "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(final)])
