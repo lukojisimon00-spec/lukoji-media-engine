@@ -348,17 +348,18 @@ const photo = (id, pos = "center", zoom = 1) => `<div class="k" style="left:0;to
 const voile = (dir = "90deg", a = 0.75) => `<div class="k" style="left:0;top:0;width:${W}px;height:${H}px;background:linear-gradient(${dir},rgba(11,11,11,${a}),rgba(11,11,11,${a * 0.25}) 55%,rgba(11,11,11,0))"></div>`;
 const legende = t => txtB(ML, YMAX, 1300, "src", t, "color:#F6F6F3");
 const tagClair = t => txtB(ML, YMAX - 50, 600, "tag", t, "width:auto;color:#F6F6F3;border-color:#F6F6F3");
+const bande = (y, h) => `<div class="k" style="left:0;top:${y}px;width:${W}px;height:${h}px;background:rgba(11,11,11,.72)"></div>`;
 const PHOTOS = {
   "SC-17": () => photo("SC-17", "55% 60%", 1.25) + voile("0deg", 0.6) + legende(sc("SC-17").credit_photo),
-  "SC-21": () => photo("SC-21", "center") + voile("0deg", 0.8) + txt(ML, 700, 1300, "mono34", te("SC-21", 1), "color:#FFD23F") + legende(sc("SC-21").credit_photo),
+  "SC-21": () => photo("SC-21", "center") + voile("0deg", 0.8) + bande(680, 90) + txt(ML, 702, 1500, "mono34", te("SC-21", 1), "color:#FFD23F") + legende(sc("SC-21").credit_photo),
   "SC-24": () => photo("SC-24", "center") + voile("0deg", 0.6) + legende(sc("SC-24").credit_photo),
   "SC-25": () => photo("SC-25", "70% 50%") + voile("90deg", 0.92)
-    + [0, 1, 2, 3].map(i => txt(ML, 300 + i * 100, 900, "mono44", "— " + te("SC-25", i), "color:#FFFFFF")).join("") + legende(te("SC-25", 4) + " · " + sc("SC-25").credit_photo),
+    + [0, 1, 2, 3].map(i => txt(ML, 260 + i * 135, 1000, "mono34", "— " + te("SC-25", i), "color:#FFFFFF;font-size:42px;white-space:nowrap")).join("") + legende(te("SC-25", 4) + " · " + sc("SC-25").credit_photo),
   "SC-40": () => photo("SC-40", "center", 1.15) + voile("0deg", 0.85)
     + svgLayer(`<path d="M700,560 H1180 m-30,-26 l30,26 l-30,26" fill="none" stroke="#FF8A00" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>`)
     + txt(300, 480, 360, "valeur", "23", "text-align:right;color:#FFFFFF") + txt(1230, 480, 400, "valeur", "10", "color:#FF8A00")
     + txt(0, 690, W, "lgd", te("SC-40", 0), "text-align:center;color:#FFFFFF") + legende(te("SC-40", 1) + " · " + sc("SC-40").credit_photo),
-  "SC-47": () => photo("SC-47", "20% 30%", 1.35) + voile("0deg", 0.6) + txt(0, 440, W, "titre", "TÉLÉPHONE · SMS · BOUTIQUES", "text-align:center;color:#FFFFFF")
+  "SC-47": () => photo("SC-47", "20% 30%", 1.35) + voile("0deg", 0.6) + bande(400, 200) + txt(0, 440, W, "titre", "TÉLÉPHONE · SMS · BOUTIQUES", "text-align:center;color:#FFFFFF")
     + legende(sc("SC-47").credit_photo),
 };
 for (const [id, f] of Object.entries(PHOTOS)) { const avant = P[id]; P[id] = () => (sc(id).photo ? f() : avant()); }
