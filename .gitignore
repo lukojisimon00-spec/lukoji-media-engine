@@ -12,3 +12,6 @@ research/production/3_4/images/
 research/production/3_5/_frames/
 research/production/3_5/_clips/
 research/production/3_5/rendu/
+research/production/shorts/*/_frames/
+research/production/shorts/*/_clips/
+research/production/shorts/*/rendu/

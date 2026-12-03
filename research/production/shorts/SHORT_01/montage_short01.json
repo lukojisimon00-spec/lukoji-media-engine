@@ -1,0 +1,55 @@
+{
+  "projet": "SHORT_01",
+  "titre_de_travail": "Votre concurrent vend moins bien que vous",
+  "format": "1080x1920, 30 i/s",
+  "duree_voix_s": 45.08,
+  "duree_animation_s": 45.5,
+  "duree_totale_s": 51.0,
+  "voix_off": "posée telle quelle à t = 0 (ni coupe, ni vitesse, ni gain)",
+  "animation": "anim_short01.js, rendu image par image",
+  "marque": {
+    "filigrane": "brand/animations/filigrane_anime_fond_vert_720x240.mp4",
+    "fonds_sombres_filigrane_blanc": [
+      [
+        0.0,
+        5.58
+      ],
+      [
+        30.55,
+        41.15
+      ]
+    ],
+    "carte_finale": "brand/animations/intro_slogan_vertical_1080x1920.mp4"
+  },
+  "effets_sonores": {
+    "nombre": 77,
+    "par_type": {
+      "titre": 4,
+      "sortie": 8,
+      "surgit": 3,
+      "pop": 13,
+      "ding": 2,
+      "whoosh": 11,
+      "impact": 3,
+      "passage": 3,
+      "trace": 5,
+      "tic": 1,
+      "carte": 2,
+      "compteur": 2,
+      "cascade": 3,
+      "montee": 3,
+      "impact_chiffre": 2,
+      "clic": 2,
+      "billets": 1,
+      "sms": 2,
+      "logo": 4,
+      "frappe": 2,
+      "trait": 1
+    },
+    "crete_dbfs": -20.0
+  },
+  "musique": {
+    "origine": "research/production/3_5/musique.py (synthèse originale)",
+    "gain_db": -16.0
+  }
+}

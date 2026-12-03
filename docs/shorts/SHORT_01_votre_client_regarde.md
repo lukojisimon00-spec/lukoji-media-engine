@@ -43,3 +43,39 @@ Environ 128 mots, soit 40 à 42 s au débit de la voix du pilote.
 - **Chiffres** : aucune statistique inventée. Ce sont des conseils, présentés comme tels.
 - **Marques** : aucun logo de plateforme ; les pictogrammes sont génériques et dessinés au trait.
 - **Contact** : le canal exact (WhatsApp, lien en bio ou site) reste à confirmer pour la fin.
+
+## Montage (03/12/2026)
+
+- **Voix off reçue** : 45,08 s, posée telle quelle (ni coupe, ni vitesse, ni gain). Calage mot à mot par
+  transcription locale (faster-whisper « small »).
+- **Vidéo** : 1080 × 1920, 30 i/s, 51,0 s, dont 45,5 s d'animation et 5,5 s de carte verticale
+  « INNOVER · CRÉER · IMPACTER ».
+- **Logo** : filigrane animé LUKOJI en haut à gauche, blanc sur les fonds sombres et noir sur les fonds clairs.
+  Le logo revient aussi dans l'appel à l'action, puis dans la carte finale.
+- **Références de l'utilisateur, adaptées à la charte** (orange, encre, Archivo Black et IBM Plex Mono) :
+  - mots qui sortent du flou ;
+  - fond sombre avec lueur ;
+  - barre de recherche qui se tape puis s'efface ;
+  - cartes produits inclinées en 3D ;
+  - compteur avec barre de progression ;
+  - coche avec confettis ;
+  - curseur qui clique un bouton (« ACHETER » → « ✓ ACHETÉ », « ÉCRIVEZ-NOUS EN PRIVÉ » → « ✓ MESSAGE ENVOYÉ »).
+- **Images de l'utilisateur** :
+  - 7 photos de produits : fil qui défile, éventail « votre produit en action », fiche produit ;
+  - logos WhatsApp, Facebook, TikTok, YouTube et Instagram, qui apparaissent sur le mot prononcé. Instagram arrive à
+    la fin de la série, puisque la voix ne le cite pas.
+- **Son** :
+  - 74 effets synthétisés, calés sur les animations (notification sur WhatsApp et sur « message envoyé », clic,
+    frappe au clavier, compteur…) ;
+  - musique originale ;
+  - niveau intégré −18,5 LUFS, crête à −0,6 dBFS.
+- **Fichiers** :
+  - `research/production/shorts/SHORT_01/anim_short01.js` ;
+  - `rendre_images.mjs` ;
+  - `build_short01.py` ;
+  - `montage_short01.json` ;
+  - test : `tests/test_short_01.py`.
+- **Avant publication** :
+  - droits des photos produits : certaines sont des visuels de marques (La Roche-Posay, realme, Vaseline) ou des
+    maquettes d'autres graphistes ;
+  - autorisation explicite de l'utilisateur.
