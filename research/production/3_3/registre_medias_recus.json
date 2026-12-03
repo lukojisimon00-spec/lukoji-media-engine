@@ -7,9 +7,10 @@
    "contenu": "Kiosque vert « M-PESA · PAY HERE » (agent n° 031543)",
    "dimensions": "1024×683",
    "source_ou_droits": "inconnue (image trouvée en ligne, sans lien)",
-   "verdict": "EN ATTENTE",
+   "verdict": "UTILISÉE SUR DÉCISION DE L'UTILISATEUR (LICENCE NON VÉRIFIÉE)",
    "scenes": "SC-17, SC-21, SC-47",
-   "motif": "Belle image, mais aucune source ni licence. Envoyer le lien de la page d'origine : si c'est une licence libre (Flickr CC, Commons), elle remplace R04. Le même kiosque figure dans une photo d'agence (image 3), d'où la prudence."
+   "motif": "Belle image, mais aucune source ni licence. Envoyer le lien de la page d'origine : si c'est une licence libre (Flickr CC, Commons), elle remplace R04. Le même kiosque figure dans une photo d'agence (image 3), d'où la prudence. — 03/12/2026 : l'utilisateur demande de mettre ses photos et vidéos dans le montage ; crédit à l'écran « SOURCE À CONFIRMER AVANT PUBLICATION ».",
+   "fichier_projet": "photo_kiosque_pay_here.jpg"
   },
   {
    "type": "photo",
@@ -17,9 +18,10 @@
    "contenu": "Rangée de boutiques M-PESA vertes (enseigne Equity Agent)",
    "dimensions": "1900×1243",
    "source_ou_droits": "inconnue",
-   "verdict": "EN ATTENTE",
+   "verdict": "UTILISÉE SUR DÉCISION DE L'UTILISATEUR (LICENCE NON VÉRIFIÉE)",
    "scenes": "SC-21",
-   "motif": "Même règle : lien de la page d'origine requis. Montre des marques tierces (Equity, Airtel) : à éviter en gros plan."
+   "motif": "Même règle : lien de la page d'origine requis. Montre des marques tierces (Equity, Airtel) : à éviter en gros plan. — 03/12/2026 : l'utilisateur demande de mettre ses photos et vidéos dans le montage ; crédit à l'écran « SOURCE À CONFIRMER AVANT PUBLICATION ».",
+   "fichier_projet": "photo_boutiques_mpesa.jpg"
   },
   {
    "type": "photo",
@@ -37,9 +39,10 @@
    "contenu": "Enseigne « CENTRAL BANK OF KENYA » derrière la grille",
    "dimensions": "1920×1080",
    "source_ou_droits": "inconnue (visuel de site d'information)",
-   "verdict": "EN ATTENTE",
+   "verdict": "UTILISÉE SUR DÉCISION DE L'UTILISATEUR (LICENCE NON VÉRIFIÉE)",
    "scenes": "SC-24, SC-25, SC-40",
-   "motif": "Meilleure définition que R06 (336×504). Utilisable seulement si la source donne une licence libre ; sinon on garde R06 en encadré."
+   "motif": "Meilleure définition que R06 (336×504). Utilisable seulement si la source donne une licence libre ; sinon on garde R06 en encadré. — 03/12/2026 : l'utilisateur demande de mettre ses photos et vidéos dans le montage ; crédit à l'écran « SOURCE À CONFIRMER AVANT PUBLICATION ».",
+   "fichier_projet": "photo_banque_centrale.jpg"
   },
   {
    "type": "photo",
@@ -107,9 +110,10 @@
    "contenu": "Mains et smartphone en contre-jour",
    "dimensions": "736×414",
    "source_ou_droits": "inconnue (Pinterest)",
-   "verdict": "REFUSÉE",
+   "verdict": "UTILISÉE SUR DÉCISION DE L'UTILISATEUR (LICENCE NON VÉRIFIÉE)",
    "scenes": "—",
-   "motif": "Source et licence inconnues ; smartphone moderne alors que le plan demande un téléphone à clavier (2007)."
+   "motif": "Source et licence inconnues ; smartphone moderne alors que le plan demande un téléphone à clavier (2007). — 03/12/2026 : l'utilisateur demande de mettre ses photos et vidéos dans le montage ; crédit à l'écran « SOURCE À CONFIRMER AVANT PUBLICATION ».",
+   "fichier_projet": "video_mains_telephone.mp4"
   },
   {
    "type": "video",
@@ -147,9 +151,10 @@
    "contenu": "Billets (zlotys polonais) sortis d'un portefeuille",
    "dimensions": "360×640",
    "source_ou_droits": "inconnue (réseaux sociaux)",
-   "verdict": "REFUSÉE",
+   "verdict": "UTILISÉE SUR DÉCISION DE L'UTILISATEUR (LICENCE NON VÉRIFIÉE)",
    "scenes": "—",
-   "motif": "Source inconnue, monnaie polonaise, très basse définition, vertical."
+   "motif": "Source inconnue, monnaie polonaise, très basse définition, vertical. — 03/12/2026 : l'utilisateur demande de mettre ses photos et vidéos dans le montage ; crédit à l'écran « SOURCE À CONFIRMER AVANT PUBLICATION ».",
+   "fichier_projet": "video_billets_portefeuille.mp4"
   },
   {
    "type": "video",
@@ -171,5 +176,6 @@
    "scenes": "SEQ-01 à SEQ-10",
    "motif": "Texte complet et dans l'ordre (contrôle par transcription locale). Débit 184 mots/min au lieu de 150 : voir le rapport."
   }
- ]
+ ],
+ "decision_utilisateur": "03/12/2026 : « Mettre mes photos/vidéos » (choix explicite après avertissement sur les licences)"
 }

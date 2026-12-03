@@ -16,8 +16,11 @@ const require = createRequire(import.meta.url);
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const P32 = path.resolve(HERE, "..");
 const ROOT = path.resolve(P32, "../../..");
-const SPEC = JSON.parse(fs.readFileSync(path.join(P32, "plans_spec.json"), "utf8"));
-const OUT = path.join(P32, "plans");
+// Variables d'environnement (montage, atelier 3.4) : SPEC (fichier de spec), OUT (dossier de sortie), LOGO=0 (logo posé au montage).
+const SPEC = JSON.parse(fs.readFileSync(process.env.SPEC || path.join(P32, "plans_spec.json"), "utf8"));
+const OUT = process.env.OUT || path.join(P32, "plans");
+const AVEC_LOGO = process.env.LOGO !== "0";
+const SORTIE_CTRL = process.env.OUT ? path.join(OUT, "rendu_controle.json") : path.join(P32, "rendu_controle.json");
 fs.mkdirSync(OUT, { recursive: true });
 
 // ---------- charte ----------
@@ -303,6 +306,69 @@ P["SC-49"] = () => {
   return svgLayer(svg) + txt(c[0] - 220, c[1] - 40, 440, "lbl noir-t", te("SC-49", 0), "text-align:center") + source(te("SC-49", 1));
 };
 
+// ---------- plans documentaires et plans de remplacement (montage, atelier 3.4) ----------
+// Captures d'extraits (atelier 3.1) présentées comme des documents : carte claire, filet orange, source dessous.
+const cap = (id, i) => path.join(ROOT, sc(id).captures[i]);
+function docImg(f, x, y, w, h) {
+  return `<div class="k" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;display:flex;align-items:center;justify-content:center">`
+    + `<img src="file://${f}" style="max-width:100%;max-height:100%;background:#fff;box-shadow:0 18px 50px rgba(0,0,0,.35);border-left:10px solid ${C.orange}"></div>`;
+}
+P["SC-02"] = () => docImg(cap("SC-02", 0), 160, 300, 1600, 420) + source(te("SC-02", 0));
+P["SC-08"] = () => docImg(cap("SC-08", 0), 140, 330, 1640, 300)
+  + txt(140, 700, 1500, "mono34", "« UNE SUBVENTION DU DFID… POUR AIDER LES PERSONNES SANS COMPTE »") + source(te("SC-08", 0));
+P["SC-10"] = () => docImg(cap("SC-10", 0), 260, 220, 1400, 430) + docImg(cap("SC-10", 1), 260, 690, 1400, 120) + source(te("SC-10", 0));
+P["SC-11"] = () => docImg(cap("SC-11", 0), 160, 200, 1000, 330) + docImg(cap("SC-11", 1), 160, 580, 1600, 240) + source(te("SC-11", 0));
+P["SC-15"] = () => docImg(cap("SC-15", 0), 140, 200, 1640, 380) + txt(140, 640, 1640, "citation", te("SC-15", 0), "text-align:center")
+  + source(te("SC-15", 1));
+P["SC-21"] = () => svgLayer(kiosque(1380, 470, 0.9)) + docImg(cap("SC-21", 0), 120, 260, 1000, 300)
+  + txt(120, 620, 1000, "mono34 orange-t", te("SC-21", 1)) + mention("ILLUSTRATION");
+P["SC-30"] = () => docImg(cap("SC-30", 0), 160, 170, 1000, 400) + docImg(cap("SC-30", 1), 160, 620, 1600, 200) + source(te("SC-30", 0));
+P["SC-42"] = () => txt(0, 330, W, "filigrane-mot", "BANQUE ?", "text-align:center") + docImg(cap("SC-42", 0), 160, 170, 1600, 520)
+  + docImg(cap("SC-42", 1), 160, 720, 1600, 130) + source(te("SC-42", 0) + " · " + te("SC-42", 1));
+// Plans de remplacement prévus par le storyboard (photos Commons non téléchargées, inserts non tournés)
+P["SC-03"] = () => svgLayer(telephone(960, 520, 1.6, `<g transform="translate(0,-15) scale(.42)">${bulleSms(0, 0, 1).replace(/<g transform="translate\(0,0\) scale\(1\)">/, "<g>")}</g>`))
+  + mention("ILLUSTRATION");
+P["SC-18"] = () => svgLayer(billets(820, 560, 1.4) + `<path d="M620,700 H1300" stroke="${C.casse}" stroke-width="4" stroke-linecap="round"/>` + telephone(1180, 560, 0.9))
+  + mention("ILLUSTRATION");
+P["SC-17"] = () => txt(0, 430, W, "titre", "LA RÉPONSE : DES COMMERÇANTS", "text-align:center");
+P["SC-24"] = () => txt(0, 400, W, "titre", "BANQUE CENTRALE DU KENYA", "text-align:center")
+  + `<div class="k" style="left:${W / 2 - 60}px;top:540px;width:120px;height:6px;background:${C.orange}"></div>` + txt(0, 580, W, "sous", "7 MARS 2007", "text-align:center");
+P["SC-25"] = () => txt(220, 230, 1200, "titre-m", "BANQUE CENTRALE DU KENYA · CONDITIONS")
+  + [0, 1, 2, 3].map(i => txt(260, 380 + i * 105, 1300, "mono44", "— " + te("SC-25", i))).join("") + source(te("SC-25", 4));
+P["SC-40"] = () => {
+  const s = `<path d="M700,470 H1180 m-30,-26 l30,26 l-30,26" fill="none" stroke="${C.orange}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>`;
+  return svgLayer(s) + txt(300, 390, 360, "valeur", "23", "text-align:right") + txt(1230, 390, 400, "valeur orange-t", "10")
+    + txt(0, 620, W, "lgd", te("SC-40", 0), "text-align:center") + txt(0, 700, W, "titre-m orange-t", "PROJET", "text-align:center") + source(te("SC-40", 1));
+};
+P["SC-47"] = () => txt(0, 440, W, "titre", "TÉLÉPHONE · SMS · BOUTIQUES", "text-align:center");
+P["SC-38"] = () => `<div class="voile" style="background:#0B0B0B"></div>`;
+// Photos fournies par l'utilisateur (atelier 3.4, version 2) : plein cadre recadré, voile pour la lisibilité du texte.
+const photo = (id, pos = "center", zoom = 1) => `<div class="k" style="left:0;top:0;width:${W}px;height:${H}px;overflow:hidden">`
+  + `<img src="file://${path.join(ROOT, sc(id).photo)}" style="width:100%;height:100%;object-fit:cover;object-position:${pos};transform:scale(${zoom});transform-origin:${pos}"></div>`;
+const voile = (dir = "90deg", a = 0.75) => `<div class="k" style="left:0;top:0;width:${W}px;height:${H}px;background:linear-gradient(${dir},rgba(11,11,11,${a}),rgba(11,11,11,${a * 0.25}) 55%,rgba(11,11,11,0))"></div>`;
+const legende = t => txtB(ML, YMAX, 1300, "src", t, "color:#F6F6F3");
+const tagClair = t => txtB(ML, YMAX - 50, 600, "tag", t, "width:auto;color:#F6F6F3;border-color:#F6F6F3");
+const PHOTOS = {
+  "SC-17": () => photo("SC-17", "55% 60%", 1.25) + voile("0deg", 0.6) + legende(sc("SC-17").credit_photo),
+  "SC-21": () => photo("SC-21", "center") + voile("0deg", 0.8) + txt(ML, 700, 1300, "mono34", te("SC-21", 1), "color:#FFD23F") + legende(sc("SC-21").credit_photo),
+  "SC-24": () => photo("SC-24", "center") + voile("0deg", 0.6) + legende(sc("SC-24").credit_photo),
+  "SC-25": () => photo("SC-25", "70% 50%") + voile("90deg", 0.92)
+    + [0, 1, 2, 3].map(i => txt(ML, 300 + i * 100, 900, "mono44", "— " + te("SC-25", i), "color:#FFFFFF")).join("") + legende(te("SC-25", 4) + " · " + sc("SC-25").credit_photo),
+  "SC-40": () => photo("SC-40", "center", 1.15) + voile("0deg", 0.85)
+    + svgLayer(`<path d="M700,560 H1180 m-30,-26 l30,26 l-30,26" fill="none" stroke="#FF8A00" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>`)
+    + txt(300, 480, 360, "valeur", "23", "text-align:right;color:#FFFFFF") + txt(1230, 480, 400, "valeur", "10", "color:#FF8A00")
+    + txt(0, 690, W, "lgd", te("SC-40", 0), "text-align:center;color:#FFFFFF") + legende(te("SC-40", 1) + " · " + sc("SC-40").credit_photo),
+  "SC-47": () => photo("SC-47", "20% 30%", 1.35) + voile("0deg", 0.6) + txt(0, 440, W, "titre", "TÉLÉPHONE · SMS · BOUTIQUES", "text-align:center;color:#FFFFFF")
+    + legende(sc("SC-47").credit_photo),
+};
+for (const [id, f] of Object.entries(PHOTOS)) { const avant = P[id]; P[id] = () => (sc(id).photo ? f() : avant()); }
+// Calques transparents posés sur une vidéo (SC-03, SC-18 : reconstitutions ; SC-50 : Kinshasa)
+for (const id of ["SC-03", "SC-18"]) { const avant = P[id]; P[id] = () => (sc(id).video ? `<style>html,body{background:transparent!important}</style>` + tagClair("RECONSTITUTION") : avant()); }
+// SC-50 : calque transparent posé sur la vidéo de Kinshasa (tournage LUKOJI)
+P["SC-50"] = () => `<style>html,body{background:transparent!important}</style>`
+  + `<div class="k" style="left:0;top:0;width:${W}px;height:${H}px;background:linear-gradient(0deg,rgba(0,0,0,.55),rgba(0,0,0,.05) 60%)"></div>`
+  + txt(ML, 640, 1400, "titre-m", te("SC-50", 0), "color:#FFFFFF;font-size:72px") + txtB(ML, YMAX, 1300, "src", sc("SC-50").mention_tournage, "color:#BDBDBD");
+
 // ---------- page ----------
 const font = (fam, f, wgt) => `@font-face{font-family:'${fam}';src:url('file://${path.join(ROOT, "brand/fonts", f)}');font-weight:${wgt}}`;
 const css = () => `${font("Archivo Black", "ArchivoBlack-Regular.ttf", 400)}${font("Plex", "IBMPlexMono-Regular.ttf", 400)}${font("Plex", "IBMPlexMono-Medium.ttf", 500)}${font("Plex", "IBMPlexMono-SemiBold.ttf", 600)}
@@ -337,7 +403,7 @@ fs.mkdirSync(path.join(OUT, theme), { recursive: true });
 for (const s of SPEC.scenes) {
   const f = P[s.id];
   if (!f) throw new Error(`gabarit manquant : ${s.id}`);
-  const logo = `<img class="logo" src="file://${path.join(ROOT, "brand/originals", C.logo)}">`;
+  const logo = AVEC_LOGO ? `<img class="logo" src="file://${path.join(ROOT, "brand/originals", C.logo)}">` : "";
   await ouvrir(`<!doctype html><html><head><meta charset="utf-8"><style>${css()}</style></head><body>${f()}${logo}</body></html>`);
   await page.evaluate(() => document.fonts.ready);
   const boxes = await page.$$eval(".k", els => els.map(e => { const r = e.getBoundingClientRect(); const t = e.textContent; return { t, x: r.x, y: r.y, w: r.width, h: r.height }; }));
@@ -350,7 +416,7 @@ for (const s of SPEC.scenes) {
     if (inter(b, RESERVE)) pb.push(`réserve bas droit : ${b.t || "élément"}`);
     if (b.x < ML - 1 || b.x + b.w > W - MR + 1 || b.y < MT - 1 || b.y + b.h > YMAX + 1) pb.push(`hors zone sûre : ${b.t || "élément"}`);
   });
-  await page.screenshot({ path: path.join(OUT, theme, `${s.id}.png`) });
+  await page.screenshot({ path: path.join(OUT, theme, `${s.id}.png`), omitBackground: s.id === "SC-50" || !!s.video });
   controle.push({ theme, scene: s.id, fichier: `plans/${theme}/${s.id}.png`, problemes: pb });
   console.log(theme, s.id, pb.length ? "⚠ " + pb.join(" | ") : "ok");
 }
@@ -363,9 +429,9 @@ await ouvrir(`<!doctype html><html><head><meta charset="utf-8"><style>${font("Pl
 body{margin:0;background:#1a1a1a;display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:8px;width:1920px;box-sizing:border-box}
 figure{margin:0} img{width:100%;display:block;outline:1px solid #333} figcaption{font:500 16px 'Plex';color:#BDBDBD;padding:3px 0}</style></head><body>${vign}</body></html>`);
 await page.evaluate(() => document.fonts.ready);
-await page.screenshot({ path: path.join(P32, `planche_contact_${theme}.png`), fullPage: true });
+await page.screenshot({ path: path.join(process.env.OUT ? OUT : P32, `planche_contact_${theme}.png`), fullPage: true });
 }
 await browser.close();
 fs.rmSync(TMP, { recursive: true, force: true });
-fs.writeFileSync(path.join(P32, "rendu_controle.json"), JSON.stringify(controle, null, 1));
+fs.writeFileSync(SORTIE_CTRL, JSON.stringify(controle, null, 1));
 console.log(`${controle.length} plans rendus · ${controle.filter(c => c.problemes.length).length} avec alerte de cadrage`);

@@ -26,8 +26,12 @@ def test_voix_off_decoupee_et_calee_sur_les_50_plans():
 def test_registre_medias_aucun_media_sans_licence_accepte():
     reg = json.loads((P33 / "registre_medias_recus.json").read_text(encoding="utf-8"))["medias"]
     for m in reg:
-        assert m["verdict"] in ("ACCEPTÉE", "REFUSÉE", "EN ATTENTE", "NON NÉCESSAIRE")
+        assert m["verdict"] in ("ACCEPTÉE", "REFUSÉE", "EN ATTENTE", "NON NÉCESSAIRE", "UTILISÉE SUR DÉCISION DE L'UTILISATEUR (LICENCE NON VÉRIFIÉE)")
         if m["verdict"] == "ACCEPTÉE":
             assert "vous" in m["source_ou_droits"], m["fichier_recu"]
     fichiers = {p.name for p in (P33 / "medias").iterdir()}
-    assert fichiers == {"SC-50_kinshasa_A.mp4", "SC-50_kinshasa_B.mp4"}
+    assert {"SC-50_kinshasa_A.mp4", "SC-50_kinshasa_B.mp4"} <= fichiers
+    # les autres médias copiés sont ceux que l'utilisateur a demandé d'utiliser : ils doivent être tracés comme non vérifiés
+    autres = fichiers - {"SC-50_kinshasa_A.mp4", "SC-50_kinshasa_B.mp4"}
+    utilises = {m.get("fichier_projet") for m in reg if m.get("fichier_projet")}
+    assert autres <= utilises, autres - utilises
