@@ -39,7 +39,7 @@ VERSION = "v3"
 FPS = 30
 SR = 48000
 WORKERS = 4
-SFX_DB = -17.0                 # niveau de crête des effets (dBFS) ; la voix reste à son niveau d'origine
+SFX_DB = -20.0                 # niveau de crête des effets (dBFS) ; la voix reste à son niveau d'origine
 
 
 def run(cmd, **kw):

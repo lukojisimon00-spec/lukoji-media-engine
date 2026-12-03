@@ -6,7 +6,7 @@
  "voix_off": "fichier reçu le 03/12/2026, non modifié (gain 1, aucune coupe)",
  "effets_sonores": {
   "origine": "synthèse numpy dans ce script (aucune banque de sons, aucun droit tiers)",
-  "niveau_crete_dbfs": -17.0,
+  "niveau_crete_dbfs": -20.0,
   "nombre_par_type": {
    "titre": 7,
    "drapeau": 10,

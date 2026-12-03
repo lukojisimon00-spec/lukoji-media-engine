@@ -39,7 +39,7 @@ qui apparaissent un par un avec flou, compteur), démo SKUVE (frappe, éléments
   - billets sur SC-18 ;
   - impact grave sur SC-04, SC-28 et SC-37.
 - Au plus 3 effets d'animation par plan, pour ne pas saturer l'écoute.
-- Crête des effets à −17 dBFS, sous la voix. La liste complète des effets avec leurs instants est dans
+- Crête des effets à −20 dBFS (baissée de 3 dB le 03/12 pour éviter l’écrêtage), sous la voix. La liste complète des effets avec leurs instants est dans
   `research/production/3_5/montage_v3.json`.
 
 ## Ce qui ne change pas
