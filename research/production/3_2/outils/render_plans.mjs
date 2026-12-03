@@ -408,11 +408,18 @@ const css = () => `${font("Archivo Black", "ArchivoBlack-Regular.ttf", 400)}${fo
 .tag{font:600 22px/1 'Plex';color:${C.g1};border:2px solid ${C.g3};padding:8px 12px;letter-spacing:3px}
 .filigrane-mot{font:400 300px/1 'Archivo Black';color:${C.blanc};opacity:.06} .jaune{color:${C.chiffre}} .jaune-t{color:${C.chiffre}} .orange-t{color:${C.orange}} .noir-t{color:${ENCRE}}
 .doc{border:2px solid ${C.g3}}
-#sous{position:absolute;left:0;top:0;width:${W}px;height:${H}px;pointer-events:none}
-.sous-carte{position:absolute;left:50%;bottom:52px;display:none;align-items:center;gap:0;background:#FFFFFF;border-radius:14px;padding:12px 22px;
-  box-shadow:0 12px 34px rgba(0,0,0,.28);font:400 44px/1.15 'Archivo Black';color:#0B0B0B;white-space:nowrap}
-.sous-mot{display:inline-block;padding:2px 9px;margin:0 1px;border-radius:8px}
-.sous-mot.actif{background:linear-gradient(135deg,#FFD23F,#FF5A00);color:#0B0B0B} .voile{position:absolute;inset:0;background:${C.noir}}`;
+#inserts{position:absolute;left:0;top:0;width:${W}px;height:${H}px}
+.insert{position:absolute;inset:0;display:none;align-items:center;justify-content:center;overflow:hidden;
+  background:radial-gradient(circle,#D9D9D4 1.6px,transparent 1.8px) 0 0/28px 28px,#F6F6F3}
+.insert-orange{background:linear-gradient(135deg,#FFD23F,#FF5A00)}
+.ins-txt{position:absolute;left:0;width:${W}px;top:50%;margin-top:-.6em;text-align:center;font:400 150px/1.2 'Archivo Black';color:#0B0B0B;white-space:nowrap;letter-spacing:2px}
+.ins-txt span{display:inline-block}
+.insert-orange .ins-txt span{clip-path:inset(-20% -5% 0 -5%)}
+.ins-echo{color:transparent;-webkit-text-stroke:3px #FF8A00;opacity:.55}
+.ins-curseur{display:inline-block;width:.09em;height:.9em;margin-left:.08em;vertical-align:-.08em;background:#FF5A00}
+.ins-barre{position:absolute;left:50%;top:calc(50% + 140px);width:160px;height:10px;background:#FF5A00;transform-origin:center}
+.insert-orange .ins-barre{background:#0B0B0B}
+.voile{position:absolute;inset:0;background:${C.noir}}`;
 
 const { chromium } = require("playwright");
 const browser = await chromium.launch();
@@ -431,12 +438,12 @@ const GARDER = ANIM && process.env.SCENES ? new Set(process.env.SCENES.split(","
 async function animer(s) {
   const e = ANIM[s.id];
   if (e === undefined || s.id === "SC-38") return;
-  const duree = typeof e === "number" ? e : e.duree, sous = typeof e === "number" ? [] : e.sous || [];
+  const duree = typeof e === "number" ? e : e.duree, inserts = typeof e === "number" ? [] : e.inserts || [];
   const dir = path.join(process.env.FRAMES, s.id);
   fs.rmSync(dir, { recursive: true, force: true });
   fs.mkdirSync(dir, { recursive: true });
   await page.addScriptTag({ content: MOTEUR });
-  await page.evaluate(([d, so]) => LK.init(d, so), [duree, sous]);
+  await page.evaluate(([d, ins]) => LK.init(d, ins), [duree, inserts]);
   const n = Math.max(1, Math.round(duree * FPS_ANIM));
   const alpha = s.id === "SC-50" || !!s.video;
   for (let i = 0; i < n; i++) {

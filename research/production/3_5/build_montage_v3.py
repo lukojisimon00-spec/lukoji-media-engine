@@ -39,6 +39,7 @@ VERSION = "v3"
 FPS = 30
 SR = 48000
 WORKERS = 4
+INSERTS = json.loads((HERE / "textes_motion.json").read_text(encoding="utf-8"))["plans"]
 SFX_DB = -20.0                 # niveau de crête des effets (dBFS) ; la voix reste à son niveau d'origine
 
 
@@ -166,6 +167,17 @@ def compteur(d):
     return out
 
 
+def frappe(d):
+    """touches de clavier, une par lettre"""
+    out = np.zeros(int((d + 0.1) * SR))
+    n = int(0.03 * SR)
+    for t in np.linspace(0, d, max(2, int(d / 0.06))):
+        s = _passe_bande(rng.standard_normal(n), 1500, 7000) * _env(n, 0.0005, 0.006)
+        i = int(t * SR)
+        out[i: i + n] += s[: len(out) - i]
+    return out
+
+
 def cascade(d=0.5):
     out = np.zeros(int(d * SR))
     for k in range(9):
@@ -193,6 +205,7 @@ SONS = {
     "pop": (lambda: pop(900, 0.06), -9), "trace": (lambda: swish(0.45), -8), "surgit": (lambda: thump(), -4),
     "impact_chiffre": (lambda: ding(1760, 0.5), -9), "cascade": (lambda: cascade(), -8), "montee": (lambda: montee(), -9),
     "carte": (lambda: papier(), -7), "trait": (lambda: swish(0.3), -11), "drapeau": (lambda: drapeau_son(), -6),
+    "passage": (lambda: whoosh(0.35, montant=True), -4), "sortie": (lambda: whoosh(0.3, montant=False), -7),
     "sms": (lambda: sms(), -1), "billets": (lambda: billets(), -2), "impact": (lambda: impact(), 0),
 }
 # effets propres au récit (placés sur le plan, au décalage indiqué)
@@ -209,6 +222,15 @@ def evenements_sonores(plans):
             evs.append((t0 - 0.22, "whoosh", None))
         for dt, nom in SPECIAUX.get(sc, []):
             evs.append((t0 + dt, nom, None))
+        ins = INSERTS.get(sc, [])
+        for x in ins:
+            evs.append((x["debut_s"] - 0.05, "passage", None))
+            if x["style"] == "frappe":
+                evs.append((x["debut_s"] + 0.2, "frappe", min(0.9, 0.06 * len(x["texte"]))))
+            elif x["style"] in ("orange", "chute"):
+                evs.append((x["debut_s"] + 0.3, "titre", None))
+            evs.append((x["fin_s"] - 0.3, "sortie", None))
+        dans_insert = lambda t: any(x["debut_s"] - 0.2 <= t0 + t <= x["fin_s"] for x in ins)
         f = FRAMES / sc / "evenements.json"
         if not f.exists():
             continue
@@ -220,7 +242,7 @@ def evenements_sonores(plans):
             elif e["type"] == "impact":
                 evs.append((t0 + e["t"], "impact_chiffre", None))
         # autres : au plus 3 par plan, espacés d'au moins 0,3 s, par priorité, sans doubler un effet spécial
-        autres = [e for e in brut if e["type"] in PRIORITE and e["t"] < p["duree_s"] - 0.3]
+        autres = [e for e in brut if e["type"] in PRIORITE and e["t"] < p["duree_s"] - 0.3 and not dans_insert(e["t"])]
         autres.sort(key=lambda e: (PRIORITE.index(e["type"]), e["t"]))
         gardes = []
         for e in autres:
@@ -238,6 +260,8 @@ def piste_sfx(evs, duree):
     for t, nom, arg in evs:
         if nom == "compteur":
             s = norm(compteur(arg), SFX_DB - 12)
+        elif nom == "frappe":
+            s = norm(frappe(arg), SFX_DB - 6)
         else:
             if nom not in cache:
                 f, rel = SONS[nom]
@@ -277,14 +301,13 @@ def main(wav: str) -> int:
     # 1. rendu animé, en parallèle
     FRAMES.mkdir(exist_ok=True)
     durees = {p["scene"]: p["duree_s"] for p in plans}
-    # textes de la voix off (sous_titres.py), en temps relatif au début de chaque plan
-    st = json.loads((HERE / "sous_titres.json").read_text(encoding="utf-8"))["plans"]
+    # textes en motion design qui passent (textes_motion.py), en temps relatif au début de chaque plan
     anim = {}
     for p in plans:
         t0 = p["debut_s"]
-        anim[p["scene"]] = {"duree": p["duree_s"], "sous": [
-            {"debut": round(ph["debut_s"] - t0, 3), "fin": round(ph["fin_s"] - t0, 3),
-             "mots": [{"t": round(m["t"] - t0, 3), "texte": m["texte"]} for m in ph["mots"]]} for ph in st.get(p["scene"], [])]}
+        anim[p["scene"]] = {"duree": p["duree_s"], "inserts": [
+            {"debut": round(x["debut_s"] - t0, 3), "fin": round(x["fin_s"] - t0, 3), "texte": x["texte"], "style": x["style"]}
+            for x in INSERTS.get(p["scene"], [])]}
     (FRAMES / "durees.json").write_text(json.dumps(anim, ensure_ascii=False))
     a_rendre = [p["scene"] for p in plans if p["scene"] != "SC-38"]
     if os.environ.get("SANS_RENDU") != "1":
@@ -340,7 +363,9 @@ def main(wav: str) -> int:
     final = OUT / f"MPESA_montage_{VERSION}.mp4"
     k0 = next(p["debut_s"] for p in plans if p["scene"] == "SC-50")
     noirs = [(p["debut_s"], p["fin_s"]) for p in plans if p["scene"] in ("SC-38", *bm.PHOTOS, *bm.VIDEOS)]
-    cond_blanc = "+".join([f"between(t,{k0},{fin_totale})"] + [f"between(t,{a},{b})" for a, b in noirs])
+    cond_photo = "+".join([f"between(t,{k0},{fin_totale})"] + [f"between(t,{a},{b})" for a, b in noirs])
+    ins_abs = [(x["debut_s"], x["fin_s"]) for v in INSERTS.values() for x in v]
+    cond_blanc = f"({cond_photo})*not(" + "+".join(f"between(t,{a},{b})" for a, b in ins_abs) + ")" if ins_abs else cond_photo
     vf = (f"[1:v]scale=210:-1,format=rgba,colorchannelmixer=aa=0.88[ln];[2:v]scale=210:-1,format=rgba,colorchannelmixer=aa=0.88[lb];"
           f"[0:v][ln]overlay=60:42:enable='not({cond_blanc})'[a];[a][lb]overlay=60:42:enable='{cond_blanc}'[v];"
           f"[3:a]aresample=48000,apad=pad_dur={bm.QUEUE},asplit[vo][cle];[4:a]aresample=48000[fx0];"

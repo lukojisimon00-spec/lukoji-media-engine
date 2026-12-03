@@ -52,3 +52,22 @@ def test_textes_voix_off_synchronises():
     tout = " ".join(m["texte"] for v in st.values() for ph in v for m in ph["mots"])
     for n in ("26,7 %", "51 millions", "600 000"):
         assert n in tout
+
+
+def test_textes_motion_qui_passent_sans_sous_titres():
+    ins = json.loads((P35 / "textes_motion.json").read_text(encoding="utf-8"))["plans"]
+    plans = {p["scene"]: p for p in json.loads((ROOT / "research/production/3_4/montage.json").read_text(encoding="utf-8"))["plans"]}
+    n = 0
+    for sc, liste in ins.items():
+        p = plans[sc]
+        fin_prec = p["debut_s"]
+        for x in liste:
+            assert x["debut_s"] - fin_prec >= 1.49          # l'image du plan se voit avant chaque texte
+            assert 1.5 <= x["fin_s"] - x["debut_s"] <= 2.5 and x["fin_s"] <= p["fin_s"]
+            assert x["style"] in ("frappe", "passage", "orange", "chute")
+            fin_prec = x["fin_s"]
+            n += 1
+    assert n >= 40 and "SC-50" not in ins
+    # plus de sous-titres dans le rendu animé
+    build = (P35 / "build_montage_v3.py").read_text(encoding="utf-8")
+    assert '"inserts"' in build and '"sous"' not in build

@@ -25,17 +25,26 @@ images […] et intégrer des effets sonores qui collent directement au montage.
 Références suivies : vidéos explicatives YouTube (arcs, cartes qui apparaissent), publicité LangEase (mots
 qui apparaissent un par un avec flou, compteur), démo SKUVE (frappe, éléments qui flottent).
 
-## Textes de la voix off et cadrage toutes les 3 s (demande du 03/12)
+## Textes en motion design qui passent (demandes du 03/12)
 
-- **Textes qui déroulent** : les mots de la voix off s'affichent au moment où ils sont prononcés, sur une carte
-  blanche en bas de l'image. La carte s'agrandit mot par mot (montée, flou → net) et le mot en cours est surligné
-  en jaune-orange.
-  - Le texte est celui du script verrouillé, avec les chiffres écrits en chiffres. Il est calé mot à mot sur la
-    voix reçue (`research/production/3_5/sous_titres.py` → `sous_titres.json`).
-  - Les mots sont regroupés en phrases d'une ligne (6 mots ou 34 caractères au plus, coupure sur la ponctuation
-    et les pauses).
-- **Aucune image figée** : la caméra change de cadrage toutes les 3 s (zoom et décalage glissés en douceur), en
-  plus des animations propres à chaque plan.
+- **Pas de sous-titres** (retirés à la demande de l'utilisateur). À la place, quand la voix prononce un mot clé
+  (M-Pesa, Vodafone, Safaricom, Kenya, un chiffre, « agents », « boutiques », « téléphone »…), ce mot passe en grand
+  à l'écran pendant 1,6 à 2,4 s, puis l'image du plan revient. À défaut de mot clé, le texte est un mot plein du
+  moment (au moins 7 lettres).
+- **Quatre styles en alternance** :
+  - frappe au clavier avec curseur orange ;
+  - mot qui traverse l'écran avec deux échos en contour ;
+  - révélation lettre par lettre sur fond dégradé orange ;
+  - lettres qui tombent en rebond.
+  - Entrée et sortie en volet, avec un son de passage et des touches de clavier pour la frappe.
+- **Règles de placement** :
+  - au moins 1,6 s d'image en début de plan et 2 s entre deux textes ;
+  - le plan final (vidéo de Kinshasa) est laissé tel quel ;
+  - 43 textes en tout (`research/production/3_5/textes_motion.py` → `textes_motion.json`).
+- **Calage** : les instants viennent de l'alignement mot à mot de la voix sur le script verrouillé (`sous_titres.py`,
+  qui ne sert plus qu'au calage).
+- **Aucune image figée** : la caméra change de cadrage toutes les 3 s (zoom et décalage glissés en douceur).
+- **Logo** : il passe en noir pendant les textes animés, qui ont un fond clair ou orange.
 
 ## Effets sonores
 

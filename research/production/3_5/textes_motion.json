@@ -1,0 +1,329 @@
+{
+ "regle": "mot clé prononcé (sinon mot plein du moment) -> texte animé ~2 s ; ≥ 1,6 s d'image en début de plan, ≥ 2 s entre deux textes",
+ "plans": {
+  "SC-01": [
+   {
+    "debut_s": 1.993,
+    "fin_s": 3.593,
+    "texte": "KENYA",
+    "style": "frappe"
+   }
+  ],
+  "SC-05": [
+   {
+    "debut_s": 16.62,
+    "fin_s": 18.22,
+    "texte": "DISTANCE",
+    "style": "passage"
+   }
+  ],
+  "SC-06": [
+   {
+    "debut_s": 24.34,
+    "fin_s": 25.94,
+    "texte": "ADULTES",
+    "style": "orange"
+   }
+  ],
+  "SC-07": [
+   {
+    "debut_s": 31.7,
+    "fin_s": 33.3,
+    "texte": "MINISTÈRE",
+    "style": "chute"
+   },
+   {
+    "debut_s": 36.84,
+    "fin_s": 38.44,
+    "texte": "SERVICES",
+    "style": "frappe"
+   }
+  ],
+  "SC-10": [
+   {
+    "debut_s": 50.6,
+    "fin_s": 52.2,
+    "texte": "2007",
+    "style": "passage"
+   }
+  ],
+  "SC-11": [
+   {
+    "debut_s": 55.64,
+    "fin_s": 57.24,
+    "texte": "SAFARICOM",
+    "style": "orange"
+   }
+  ],
+  "SC-12": [
+   {
+    "debut_s": 65.24,
+    "fin_s": 66.84,
+    "texte": "PRÊTS",
+    "style": "chute"
+   }
+  ],
+  "SC-13": [
+   {
+    "debut_s": 70.14,
+    "fin_s": 71.74,
+    "texte": "2005",
+    "style": "frappe"
+   }
+  ],
+  "SC-14": [
+   {
+    "debut_s": 77.14,
+    "fin_s": 79.02,
+    "texte": "MICHAEL JOSEPH",
+    "style": "passage"
+   },
+   {
+    "debut_s": 81.6,
+    "fin_s": 83.2,
+    "texte": "CENTAINES",
+    "style": "orange"
+   }
+  ],
+  "SC-16": [
+   {
+    "debut_s": 94.72,
+    "fin_s": 96.32,
+    "texte": "ENVOYER",
+    "style": "chute"
+   }
+  ],
+  "SC-17": [
+   {
+    "debut_s": 101.04,
+    "fin_s": 102.64,
+    "texte": "TÉLÉPHONE",
+    "style": "frappe"
+   }
+  ],
+  "SC-19": [
+   {
+    "debut_s": 109.42,
+    "fin_s": 111.02,
+    "texte": "MONNAIE",
+    "style": "passage"
+   }
+  ],
+  "SC-20": [
+   {
+    "debut_s": 115.06,
+    "fin_s": 116.66,
+    "texte": "BILLETS",
+    "style": "orange"
+   }
+  ],
+  "SC-21": [
+   {
+    "debut_s": 119.92,
+    "fin_s": 121.52,
+    "texte": "BOUTIQUES",
+    "style": "chute"
+   }
+  ],
+  "SC-23": [
+   {
+    "debut_s": 134.72,
+    "fin_s": 136.32,
+    "texte": "INCURSION",
+    "style": "frappe"
+   }
+  ],
+  "SC-25": [
+   {
+    "debut_s": 145.34,
+    "fin_s": 146.94,
+    "texte": "CONDITIONS",
+    "style": "passage"
+   },
+   {
+    "debut_s": 150.0,
+    "fin_s": 151.6,
+    "texte": "AGENTS",
+    "style": "orange"
+   }
+  ],
+  "SC-28": [
+   {
+    "debut_s": 160.995,
+    "fin_s": 162.665,
+    "texte": "1,2 MILLION",
+    "style": "chute"
+   }
+  ],
+  "SC-29": [
+   {
+    "debut_s": 166.275,
+    "fin_s": 167.945,
+    "texte": "51 MILLIONS",
+    "style": "frappe"
+   }
+  ],
+  "SC-30": [
+   {
+    "debut_s": 175.34,
+    "fin_s": 176.94,
+    "texte": "CLIENTS",
+    "style": "passage"
+   }
+  ],
+  "SC-31": [
+   {
+    "debut_s": 179.97,
+    "fin_s": 181.57,
+    "texte": "FINACCESS",
+    "style": "orange"
+   },
+   {
+    "debut_s": 183.6,
+    "fin_s": 185.2,
+    "texte": "ADULTES",
+    "style": "chute"
+   }
+  ],
+  "SC-32": [
+   {
+    "debut_s": 188.48,
+    "fin_s": 190.08,
+    "texte": "FINANCE",
+    "style": "frappe"
+   }
+  ],
+  "SC-33": [
+   {
+    "debut_s": 195.56,
+    "fin_s": 197.3,
+    "texte": "TAVNEET SURI",
+    "style": "passage"
+   },
+   {
+    "debut_s": 200.56,
+    "fin_s": 202.16,
+    "texte": "FONCTION",
+    "style": "orange"
+   }
+  ],
+  "SC-35": [
+   {
+    "debut_s": 207.78,
+    "fin_s": 209.38,
+    "texte": "M-PESA",
+    "style": "chute"
+   },
+   {
+    "debut_s": 211.92,
+    "fin_s": 213.52,
+    "texte": "PAUVRETÉ",
+    "style": "frappe"
+   }
+  ],
+  "SC-39": [
+   {
+    "debut_s": 227.58,
+    "fin_s": 229.18,
+    "texte": "USAGERS",
+    "style": "passage"
+   }
+  ],
+  "SC-40": [
+   {
+    "debut_s": 235.24,
+    "fin_s": 236.84,
+    "texte": "RÉPONSE",
+    "style": "orange"
+   },
+   {
+    "debut_s": 239.04,
+    "fin_s": 240.78,
+    "texte": "10 SHILLINGS",
+    "style": "chute"
+   }
+  ],
+  "SC-41": [
+   {
+    "debut_s": 243.44,
+    "fin_s": 245.04,
+    "texte": "M-PESA",
+    "style": "frappe"
+   },
+   {
+    "debut_s": 248.649,
+    "fin_s": 250.249,
+    "texte": "44,2 %",
+    "style": "passage"
+   }
+  ],
+  "SC-42": [
+   {
+    "debut_s": 254.6,
+    "fin_s": 256.2,
+    "texte": "2020",
+    "style": "orange"
+   },
+   {
+    "debut_s": 258.12,
+    "fin_s": 259.72,
+    "texte": "DOMINANTE",
+    "style": "chute"
+   }
+  ],
+  "SC-43": [
+   {
+    "debut_s": 265.86,
+    "fin_s": 267.53,
+    "texte": "DÉMOCRATISÉ",
+    "style": "frappe"
+   }
+  ],
+  "SC-44": [
+   {
+    "debut_s": 273.56,
+    "fin_s": 275.16,
+    "texte": "KENYA",
+    "style": "passage"
+   }
+  ],
+  "SC-45": [
+   {
+    "debut_s": 279.22,
+    "fin_s": 280.82,
+    "texte": "RECHERCHE",
+    "style": "orange"
+   }
+  ],
+  "SC-47": [
+   {
+    "debut_s": 292.48,
+    "fin_s": 294.08,
+    "texte": "TÉLÉPHONE",
+    "style": "chute"
+   }
+  ],
+  "SC-48": [
+   {
+    "debut_s": 299.64,
+    "fin_s": 301.24,
+    "texte": "REGARDÉ",
+    "style": "frappe"
+   }
+  ],
+  "SC-49": [
+   {
+    "debut_s": 303.78,
+    "fin_s": 306.18,
+    "texte": "RÉPUBLIQUE DÉMOCRATIQUE DU CONGO",
+    "style": "passage"
+   },
+   {
+    "debut_s": 309.01,
+    "fin_s": 310.61,
+    "texte": "KÉNYANE",
+    "style": "orange"
+   }
+  ]
+ }
+}

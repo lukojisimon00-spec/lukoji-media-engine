@@ -22,26 +22,46 @@
     return dec ? ent + "," + s[1] : ent;
   }
 
-  function init(duree, sous) {
+  // ---- textes en motion design qui passent (mots clés de la voix off, ~2 s chacun, par-dessus l'image du plan)
+  function creerInsert(x) {
+    const el = document.createElement("div");
+    el.className = "insert insert-" + x.style;
+    const lettres = [...x.texte];
+    const taille = Math.round(Math.min(230, 1550 / (0.66 * Math.max(4, lettres.length))));
+    const ligne = document.createElement("div");
+    ligne.className = "ins-txt";
+    ligne.style.fontSize = taille + "px";
+    const spans = lettres.map(c => { const sp = document.createElement("span"); sp.textContent = c === " " ? "\u00a0" : c; ligne.appendChild(sp); return sp; });
+    const it = { el, ligne, spans, debut: x.debut, fin: x.fin, style: x.style, echos: [] };
+    if (x.style === "passage") {
+      for (let i = 0; i < 2; i++) {
+        const e = ligne.cloneNode(true);
+        e.className = "ins-txt ins-echo";
+        el.appendChild(e);
+        it.echos.push(e);
+      }
+    }
+    el.appendChild(ligne);
+    if (x.style === "frappe") { const c = document.createElement("span"); c.className = "ins-curseur"; ligne.appendChild(c); it.curseur = c; }
+    const barre = document.createElement("div");
+    barre.className = "ins-barre";
+    el.appendChild(barre);
+    it.barre = barre;
+    return it;
+  }
+
+  function init(duree, inserts) {
     S.duree = duree;
-    S.sous = [];
-    if (sous && sous.length) {
-      // textes de la voix off (sous-titres animés) : une carte blanche par phrase, mot courant surligné
+    S.inserts = [];
+    if (inserts && inserts.length) {
       const zone = document.createElement("div");
-      zone.id = "sous";
+      zone.id = "inserts";
       document.body.insertBefore(zone, document.getElementById("scene").nextSibling);
-      for (const ph of sous) {
-        const carte = document.createElement("div");
-        carte.className = "sous-carte";
-        const mots = ph.mots.map((m, i) => {
-          const sp = document.createElement("span");
-          sp.className = "sous-mot";
-          sp.textContent = m.texte;
-          carte.appendChild(sp);
-          return { el: sp, t: m.t, f: i + 1 < ph.mots.length ? ph.mots[i + 1].t : ph.fin };
-        });
-        zone.appendChild(carte);
-        S.sous.push({ el: carte, debut: ph.debut, fin: ph.fin, mots });
+      for (const x of inserts) {
+        const it = creerInsert(x);
+        zone.appendChild(it.el);
+        S.inserts.push(it);
+        // (les sons des textes animés sont placés par build_montage_v3.py, d'après textes_motion.json)
       }
     }
     const scene = document.getElementById("scene");
@@ -203,27 +223,45 @@
     const derive = 0.006 * Math.sin(t * 0.7);
     return [a[0] + (b[0] - a[0]) * p + derive, a[1] + (b[1] - a[1]) * p, a[2] + (b[2] - a[2]) * p];
   }
+  function renderInsert(x, t) {
+    const st = x.el.style;
+    if (t < x.debut || t >= x.fin) { st.display = "none"; return; }
+    st.display = "flex";
+    const a = t - x.debut, D = x.fin - x.debut;
+    const pin = eOut(clamp(a / 0.3)), pout = eInOut(clamp((t - (x.fin - 0.28)) / 0.28));
+    // panneau : volet qui entre par la gauche et sort par la droite (cercle pour le fond orange)
+    st.clipPath = x.style === "orange"
+      ? `circle(${pin * 120 * (1 - pout)}% at 50% 50%)`
+      : `inset(0 ${(1 - pin) * 100}% 0 ${pout * 100}%)`;
+    const n = x.spans.length;
+    if (x.style === "frappe") {
+      const tf = Math.min(0.9, 0.06 * n), k = Math.floor(clamp((a - 0.2) / tf) * n + (a > 0.2 ? 1 : 0));
+      x.spans.forEach((sp, i) => { sp.style.display = i < k ? "inline-block" : "none"; });
+      x.curseur.style.opacity = (Math.floor(a * 4) % 2 === 0 || a < 0.2 + tf) ? 1 : 0;
+      x.ligne.style.transform = `scale(${1 + 0.04 * a / D})`;
+    } else if (x.style === "passage") {
+      // le mot traverse l'écran : arrive vite, ralentit au centre, repart ; deux échos en contour derrière
+      const u = a / D, pos = (v) => 1100 * Math.sign(v - 0.5) * Math.pow(Math.abs(v - 0.5) * 2, 3);
+      x.ligne.style.transform = `translateX(${pos(u)}px)`;
+      x.echos.forEach((e, i) => { e.style.transform = `translateX(${pos(clamp(u - 0.07 * (i + 1))) - 0}px) translateY(${(i + 1) * (i % 2 ? -1 : 1) * 0}px)`; e.style.top = `calc(50% + ${(i === 0 ? -1 : 1) * 0.95}em)`; });
+    } else if (x.style === "orange") {
+      x.spans.forEach((sp, i) => { const q = eOut(clamp((a - 0.15 - i * 0.025) / 0.35)); sp.style.transform = `translateY(${(1 - q) * 110}%)`; sp.style.opacity = q > 0 ? 1 : 0; });
+      x.ligne.style.transform = `scale(${1.08 - 0.08 * eOut(clamp(a / 0.8)) + 0.03 * a / D})`;
+    } else if (x.style === "chute") {
+      x.spans.forEach((sp, i) => {
+        const q = clamp((a - 0.12 - i * 0.045) / 0.45);
+        sp.style.transform = q <= 0 ? "translateY(-600px)" : `translateY(${(1 - eBack(q)) * -260}px) rotate(${(1 - eOut(q)) * (i % 2 ? 25 : -25)}deg)`;
+        sp.style.opacity = q > 0 ? 1 : 0;
+      });
+    }
+    if (x.style === "passage") x.barre.style.display = "none";
+    x.barre.style.top = `calc(50% + ${parseFloat(x.ligne.style.fontSize) * 0.62 + 24}px)`;
+    x.barre.style.transform = `translateX(-50%) scaleX(${eOut(clamp((a - 0.35) / 0.5))})`;
+  }
+
   function render(t) {
     const D = S.duree;
-    for (const ph of S.sous) {
-      const st = ph.el.style;
-      const vis = t >= ph.debut && t < ph.fin;
-      st.display = vis ? "inline-flex" : "none";
-      if (!vis) continue;
-      const pe = eOut(prog(t, ph.debut, 0.22)), ps = clamp((ph.fin - t) / 0.15);
-      st.opacity = Math.min(pe, ps);
-      st.transform = `translateX(-50%) translateY(${(1 - pe) * 24}px) scale(${0.96 + 0.04 * pe})`;
-      for (const m of ph.mots) {
-        const q = eOut(prog(t, m.t - 0.04, 0.2));
-        const ms = m.el.style;
-        ms.display = t >= m.t - 0.04 ? "inline-block" : "none"; // la carte grandit au fil des mots
-        ms.opacity = q;
-        ms.transform = `translateY(${(1 - q) * 14}px) scale(${0.9 + 0.1 * eBack(prog(t, m.t - 0.04, 0.28))})`;
-        ms.filter = q < 1 ? `blur(${(1 - q) * 6}px)` : "none";
-        const actif = t >= m.t - 0.04 && t < m.f;
-        m.el.classList.toggle("actif", actif);
-      }
-    }
+    for (const x of S.inserts) renderInsert(x, t);
     for (const it of S.items) {
       const st = it.el.style;
       switch (it.type) {
