@@ -161,7 +161,7 @@ anchors = ["top_left", "top_right", "bottom_left", "bottom_right"]
 [watermark.layouts.horizontal]
 lockup_width = 240        # px, sur une largeur de 1920
 symbole_height = 110
-anchors = ["top_right", "top_left"]   # bas exclu : contrôles du lecteur, filigrane de chaîne, écran de fin
+anchors = ["top_left", "top_right"]   # haut gauche = position de la chaîne YouTube LUKOJI (vidéo Masiyiwa) ; bas exclu : contrôles du lecteur, écran de fin
 
 # ---------------------------------------------------------------------------
 # Signature de fin

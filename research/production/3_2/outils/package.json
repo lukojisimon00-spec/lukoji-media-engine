@@ -1,0 +1,11 @@
+{
+  "name": "lukoji-atelier-3-2",
+  "private": true,
+  "description": "Outils de rendu des plans graphiques (atelier 3.2) — données de carte Natural Earth via world-atlas (domaine public).",
+  "type": "module",
+  "dependencies": {
+    "d3-geo": "3.1.0",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  }
+}

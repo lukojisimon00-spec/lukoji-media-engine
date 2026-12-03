@@ -1,0 +1,769 @@
+{
+ "projet": "STO-20261127-001",
+ "storyboard": 10,
+ "storyboard_sha256": "07ffc5f5daf4a6c9bbf004cae7d11b07285e516a1bd43b237d015bb5a6744d10",
+ "format": "PNG 1920×1080, image-clé (état final du plan)",
+ "themes": [
+  "chaine",
+  "sombre"
+ ],
+ "outils": "Node + d3-geo 3.1.0 + topojson-client 3.1.0 + world-atlas 2.0.2 (Natural Earth 1:50m) + Playwright/Chromium",
+ "plans": [
+  {
+   "scene": "SC-01",
+   "sequence": "SEQ-01",
+   "type_visuel": "illustration",
+   "texte_ecran": [
+    "KENYA",
+    "SOURCE DU RÉCIT : VODAFONE (2017)"
+   ],
+   "mouvement_a_animer": "l'autocar avance le long du tracé pendant toute la phrase (mouvement unique, lent)",
+   "note_fabrication": "Autocar au trait sans marque ni personne ; destination non nommée (ouest du pays, choix graphique).",
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-01.png",
+     "sha256": "8f303b61fee9e8cf6438cccaa33a8248daf8c73c54fc2b419204666b9f6f4db9",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-01.png",
+     "sha256": "7754ab1376ec17c385377aa77b317a370c8da904b3b9676bfc7a6f6516baea55",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-04",
+   "sequence": "SEQ-01",
+   "type_visuel": "typographie_animee",
+   "texte_ecran": [
+    "M-PESA",
+    "QUAND LES CLIENTS ONT CHANGÉ LE PRODUIT"
+   ],
+   "mouvement_a_animer": "apparition lettre à lettre (12 images), sans rebond",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-04.png",
+     "sha256": "8c2f209169772f54c84c8c0eb9b26aae79581d7bf275397b77a00c8e7ca00d0d",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-04.png",
+     "sha256": "944e521f1b11867c1597191e5f2ead0aa873d8daa0777bfb023a4c7f875bf640",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-05",
+   "sequence": "SEQ-02",
+   "type_visuel": "carte",
+   "texte_ecran": [
+    "KENYA",
+    "NAIROBI",
+    "2006"
+   ],
+   "mouvement_a_animer": "fondu d'entrée de la carte (8 images)",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-05.png",
+     "sha256": "7a26f114db564701b7138df779d6ed4e995728d9ed7bcf0aef095bf9aae88f7b",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-05.png",
+     "sha256": "604140daeba83e4e70ba9aff0cea010c203d33225317c427368769aaab871c69",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-06",
+   "sequence": "SEQ-02",
+   "type_visuel": "graphique",
+   "texte_ecran": [
+    "26,7 %",
+    "ADULTES UTILISANT UN SERVICE FINANCIER FORMEL · 2006",
+    "SOURCE : FINACCESS (CBK · KNBS · FSD KENYA), SÉRIE 2019"
+   ],
+   "mouvement_a_animer": "la barre monte jusqu'à 26,7 %",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-06.png",
+     "sha256": "1ac5de2026783c14946d5fa426c45fa5ee69909b1acb1f314058d8c58843b941",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-06.png",
+     "sha256": "5d3d7d9ace24e751246700412df2e4cdcfe5eb56f2678e29936007b7690eddd2",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-07",
+   "sequence": "SEQ-02",
+   "type_visuel": "typographie_animee",
+   "texte_ecran": [
+    "MINISTÈRE BRITANNIQUE DU DÉVELOPPEMENT INTERNATIONAL (DFID)",
+    "OBJECTIF : DES SERVICES POUR LES PERSONNES SANS COMPTE"
+   ],
+   "mouvement_a_animer": "apparition ligne à ligne",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-07.png",
+     "sha256": "41a653afaeed239160f916c5ca3da82f4fa85f8e540712363806f281cd52dc1a",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-07.png",
+     "sha256": "6e1297571b26945ddfee40c1684b8cc73e432801a6001305ddadb40d8e4bac50",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-09",
+   "sequence": "SEQ-03",
+   "type_visuel": "carte",
+   "texte_ecran": [
+    "SAFARICOM · OPÉRATEUR KÉNYAN"
+   ],
+   "mouvement_a_animer": "halo bref sur Nairobi",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-09.png",
+     "sha256": "246a50f7c3932ac97d47dd00d2ebb577eb89884c94dc5346bdf7d44966641a5d",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-09.png",
+     "sha256": "831ede6b1683e2d7c62385546acdab5c72cd64dcc063e3c6624f9ddebcd1d6de",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-12",
+   "sequence": "SEQ-03",
+   "type_visuel": "animation",
+   "texte_ecran": [
+    "SELON L'ÉQUIPE PROJET ET VODAFONE"
+   ],
+   "mouvement_a_animer": "aller simple, puis trois petits retours",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-12.png",
+     "sha256": "c9f4071ec2a7979d8a9d3fff983a8f6c2dda70b5cb67da4b15bea9fb790a804a",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-12.png",
+     "sha256": "61d7c6f6dfb33577a614821dba4eef40f0ae5fd1cec5fbc9ff92245558c42a7d",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-13",
+   "sequence": "SEQ-03",
+   "type_visuel": "carte",
+   "texte_ecran": [
+    "NAIROBI",
+    "THIKA",
+    "PILOTE · OCTOBRE 2005"
+   ],
+   "mouvement_a_animer": "recadrage de carte (zoom 2D motivé : passer du pays à la région), 1,5 s",
+   "note_fabrication": "Cadrage régional Nairobi–Thika ; le trait Nairobi→Thika relie les deux lieux, il ne représente pas un trajet documenté.",
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-13.png",
+     "sha256": "c4661d786ac3bbeb92e9fb90bf682e2801172096b16d0c114c62939a0826aa9a",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-13.png",
+     "sha256": "9df6f2286dd1fb41ff11520d096aeeea1eba9fbc96b182e1a54f3c6981b96fdf",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-14",
+   "sequence": "SEQ-04",
+   "type_visuel": "carte",
+   "texte_ecran": [
+    "D'APRÈS MICHAEL JOSEPH (VODAFONE, 2017)"
+   ],
+   "mouvement_a_animer": "les fils s'étirent, accélèrent sur « coursier »",
+   "note_fabrication": "9 fils vers des points tirés au hasard (graine fixe) dans le Kenya : aucune ville ni flux réel n'est représenté.",
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-14.png",
+     "sha256": "bd81282c9d03e099c1d754403e5b4cccb7a46ae38955da87103fc044ab7a1547",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-14.png",
+     "sha256": "6767142921e7a439c09d1cfb468501f0ec8d62a19819babee02288eeb90a693d",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-16",
+   "sequence": "SEQ-04",
+   "type_visuel": "infographie",
+   "texte_ecran": [
+    "PRÊT → REMBOURSEMENT",
+    "TÉLÉPHONE → TÉLÉPHONE"
+   ],
+   "mouvement_a_animer": "réécriture du schéma (pas de morphing d'icônes)",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-16.png",
+     "sha256": "51ed1ca947e8bed9ab79174f7d46c7624f6dc62dc52926cbbda9178bf325b232",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-16.png",
+     "sha256": "e125fb1824e247ea4d27c3277a370abe52f2dd23b73b0b09cfb62c4cff2b41ab",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-19",
+   "sequence": "SEQ-05",
+   "type_visuel": "animation",
+   "texte_ecran": [],
+   "mouvement_a_animer": "le fil part de la SIM vers la droite",
+   "note_fabrication": "Le montant inscrit dans la SIM est figuré par des tirets : aucun chiffre inventé.",
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-19.png",
+     "sha256": "c8042d1b7c3e47b700ed55512f53de44159543954c4b29fbda4c15484776ee21",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-19.png",
+     "sha256": "b8ff782e5cac6d19a03cc481224a36e2e28fc17be9c530a43297951113db4ebb",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-20",
+   "sequence": "SEQ-05",
+   "type_visuel": "illustration",
+   "texte_ecran": [],
+   "mouvement_a_animer": "le fil se termine sur le comptoir dessiné",
+   "note_fabrication": "La main qui reçoit les billets n'est pas dessinée (billets posés sur le comptoir) : à compléter par l'illustrateur si souhaité.",
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-20.png",
+     "sha256": "247c7d899998a9bdf5c8a07d2d9027fdb42b69152e0901040f7b209d5a98cd45",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-20.png",
+     "sha256": "bb88a780653442b8a6b5d30dab042fe6a35e694f7167882d2285e283487ebc11",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-22",
+   "sequence": "SEQ-06",
+   "type_visuel": "typographie_animee",
+   "texte_ecran": [
+    "TÉLÉPHONE ?",
+    "BANQUE ?"
+   ],
+   "mouvement_a_animer": "les deux mots apparaissent l'un après l'autre",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-22.png",
+     "sha256": "dcf88dbf479cec5d1c090cd9beb450a87099d45a3ced218155c6991500619e7a",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-22.png",
+     "sha256": "5c50595842fda3bcd35350ff4907e88a193ba553aef5c475d4d969df42a8ad97",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-23",
+   "sequence": "SEQ-06",
+   "type_visuel": "typographie_animee",
+   "texte_ecran": [
+    "« UNE INCURSION DANS LEUR CHAMP DE COMPÉTENCE »",
+    "SOURCE : AGENCE ECOFIN"
+   ],
+   "mouvement_a_animer": "apparition ligne à ligne",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-23.png",
+     "sha256": "e320aee2396a39f3511c65c697f0fcbe9f2c6f68df135123a4e194ccd33e01c5",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-23.png",
+     "sha256": "cc2aa6fa9fec7311c60d9b4ec293e39693fb5e924963538218276af38bb7d770",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-26",
+   "sequence": "SEQ-06",
+   "type_visuel": "infographie",
+   "texte_ecran": [
+    "OCT. 2005 · PILOTE",
+    "MARS 2007 · LANCEMENT"
+   ],
+   "mouvement_a_animer": "la frise se trace de gauche à droite",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-26.png",
+     "sha256": "e6dbadcf852cbf29a179eb24cdf89798ce7a8fa5ecff95fcd9b6f6249263f521",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-26.png",
+     "sha256": "c85a9e127574f356a24201757b87cfaebba328b8ed712f128a4eaeb40d425166",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-27",
+   "sequence": "SEQ-06",
+   "type_visuel": "typographie_animee",
+   "texte_ecran": [
+    "TÉLÉPHONE ?",
+    "BANQUE ?"
+   ],
+   "mouvement_a_animer": "assombrissement lent",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-27.png",
+     "sha256": "38eac50247e140b3a46e1c44b641097359a9bd6187e779e51ead1c23183cdce5",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-27.png",
+     "sha256": "45ffca0092ae902679a4d2be4fcaced31587a98dc1ef4a7becba05e09c98211a",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-28",
+   "sequence": "SEQ-07",
+   "type_visuel": "graphique",
+   "texte_ecran": [
+    "1,2 MILLION",
+    "SOURCE : VODAFONE · CHIFFRE DE L'ENTREPRISE"
+   ],
+   "mouvement_a_animer": "compteur bref (1 s)",
+   "note_fabrication": "Sous-titre « UTILISATEURS À LA FIN DE LA PREMIÈRE ANNÉE » repris de la description du plan (absent de texte_ecran).",
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-28.png",
+     "sha256": "3e830bc352efafe4b89fb579d7700a56c9eea7d012e0c306de89959f91f300f9",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-28.png",
+     "sha256": "d429596ca2728d46db3c8599d595ef862b374525215de58a5386c60e33c25faa",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-29",
+   "sequence": "SEQ-07",
+   "type_visuel": "carte",
+   "texte_ecran": [
+    "51 MILLIONS DE CLIENTS DANS 7 PAYS · 600 000 AGENTS · 2022",
+    "SOURCE : VODAFONE · CHIFFRES DE L'ENTREPRISE",
+    "RÉPUBLIQUE DÉMOCRATIQUE DU CONGO"
+   ],
+   "mouvement_a_animer": "les pays s'allument un à un, la RDC en dernier",
+   "note_fabrication": "Pays : Kenya, Tanzanie, Mozambique, RDC, Lesotho, Ghana, Égypte (liste Vodafone 2022) ; RDC en jaune (état final).",
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-29.png",
+     "sha256": "9f9673452422a43071692af37075cb9a6610c459c9f18a065ed46ae60159665f",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-29.png",
+     "sha256": "43fe4c65a1a3a15bd630c6fc33d01793a8ec36c24f0b6d45d021bcef39c332af",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-31",
+   "sequence": "SEQ-08",
+   "type_visuel": "graphique",
+   "texte_ecran": [
+    "2006 : 26,7 %",
+    "2019 : 82,9 %",
+    "ADULTES · SERVICE FINANCIER FORMEL",
+    "SOURCE : FINACCESS 2019 (CBK · KNBS · FSD KENYA)"
+   ],
+   "mouvement_a_animer": "montée de la barre (1,5 s)",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-31.png",
+     "sha256": "931bb2e36bca6b060e6826cc0edf2d3d9dff9cb410bffba13a24a34c732a4e69",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-31.png",
+     "sha256": "9278c0c5ed4f34195b7f9233116ea09fae7500313aec24c7c2962739f066422b",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-32",
+   "sequence": "SEQ-08",
+   "type_visuel": "graphique",
+   "texte_ecran": [
+    "INCLUT L'ARGENT MOBILE (CLASSÉ FORMEL)",
+    "≠ CE QUE M-PESA A CHANGÉ"
+   ],
+   "mouvement_a_animer": "apparition des hachures puis des étiquettes",
+   "note_fabrication": "Hachures sur toute la barre : la part de l'argent mobile n'est pas chiffrée par la source, aucune proportion n'est suggérée.",
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-32.png",
+     "sha256": "a46a37cbf3b4b482d4e97d2e2d419c16152b1e9b1a3d9ae666c813ed8070dc41",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-32.png",
+     "sha256": "9245d2820d0900f0833657990ee7218e6669d7b1b1b43e58a93e95d8a98ba704",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-33",
+   "sequence": "SEQ-08",
+   "type_visuel": "infographie",
+   "texte_ecran": [
+    "TAVNEET SURI · WILLIAM JACK",
+    "PANEL DE MÉNAGES · 2008 → 2014",
+    "AGENTS DANS UN RAYON DE 1 KM"
+   ],
+   "mouvement_a_animer": "la frise se trace, puis les points apparaissent dans le cercle",
+   "note_fabrication": "Points d'agents illustratifs (6, position aléatoire à graine fixe) : pas un décompte.",
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-33.png",
+     "sha256": "0cec610776fcf81a56e3e949c21b5b0d27660f97ba359ba7f897efa2fc97f95f",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-33.png",
+     "sha256": "c598486a610ac6963a2b96dff170cb4808e8d90464152aedc126c8f9be88ad6c",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-34",
+   "sequence": "SEQ-08",
+   "type_visuel": "typographie_animee",
+   "texte_ecran": [
+    "« THE LONG-RUN POVERTY AND GENDER IMPACTS OF MOBILE MONEY »",
+    "TAVNEET SURI & WILLIAM JACK · SCIENCE · 2016"
+   ],
+   "mouvement_a_animer": "apparition ligne à ligne, puis réduction en bandeau",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-34.png",
+     "sha256": "1a6ee315f67a27fdc3799d86c12556db45db5b06981ac06d9f85e7e2b5029456",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-34.png",
+     "sha256": "bb210d694dd82a9f6c2628e272278008c82a25bce05886404366de6d783a9709",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-35",
+   "sequence": "SEQ-08",
+   "type_visuel": "graphique",
+   "texte_ecran": [
+    "AU MOINS 194 000 FOYERS (ESTIMATION)",
+    "2 % DES MÉNAGES",
+    "SOURCE : SURI & JACK, SCIENCE (2016)"
+   ],
+   "mouvement_a_animer": "deux carrés s'allument",
+   "note_fabrication": "Deux carrés sur cent allumés (2 %) ; leur position dans la grille est arbitraire.",
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-35.png",
+     "sha256": "68050faab664388150d664df6dbd3ca68ccba9af53b5bdeaff0731bde30e867f",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-35.png",
+     "sha256": "9931d996c5a5f75dbdff7507ff88209baa2f1f5d54959d56d987a24ff38ba757",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-36",
+   "sequence": "SEQ-08",
+   "type_visuel": "typographie_animee",
+   "texte_ecran": [
+    "SEUIL : 1,25 $ PAR JOUR ET PAR PERSONNE",
+    "EFFET PLUS FORT : FOYERS DIRIGÉS PAR DES FEMMES"
+   ],
+   "mouvement_a_animer": "apparition ligne à ligne",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-36.png",
+     "sha256": "7342ca7a75bedfde711f6c7030c2aa74125a830116c1e11d748ecba1506c1389",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-36.png",
+     "sha256": "6253b69c32519c37eb3d890cb929e97695305cbe1ce193a664a2d2d4d037cc22",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-37",
+   "sequence": "SEQ-08",
+   "type_visuel": "typographie_animee",
+   "texte_ecran": [
+    "ESTIMATION",
+    "≠ DÉCOMPTE"
+   ],
+   "mouvement_a_animer": "apparition sèche",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-37.png",
+     "sha256": "3659ba654e71e29f912d150615d42863debca2cd823aacbd248352c36203e38e",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-37.png",
+     "sha256": "cdbcdd3f1cfe9a37812bbf68e02e22606e762900e72ead399c2d0ac5636d1842",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-39",
+   "sequence": "SEQ-09",
+   "type_visuel": "graphique",
+   "texte_ecran": [
+    "JUSQU'À 7 % DU MONTANT · CERTAINS TRANSFERTS",
+    "SOURCE : AGENCE ECOFIN (2025)"
+   ],
+   "mouvement_a_animer": "remplissage de la jauge (1 s)",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-39.png",
+     "sha256": "6c280957de1bcf05887c058a044308d9dbab28154d2c886fab21998d3f672812",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-39.png",
+     "sha256": "102dab70d9c7bb61383031bd234c36f36b10f0bd183efd17547ee2cc82864837",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-41",
+   "sequence": "SEQ-09",
+   "type_visuel": "graphique",
+   "texte_ecran": [
+    "44,2 % DES REVENUS DE SERVICES AU KENYA",
+    "EXERCICE 2025 · SOURCE : SAFARICOM"
+   ],
+   "mouvement_a_animer": "remplissage 1 s",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-41.png",
+     "sha256": "461d6bbf93cf4f228bc689f8bc1448237f5c2ecb768601bf2487286aa75813e1",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-41.png",
+     "sha256": "15b8f7d4a9203b2cc1a2cf369e9637d8562d4346c609d02b10a799a6c60acde7",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-43",
+   "sequence": "SEQ-09",
+   "type_visuel": "typographie_animee",
+   "texte_ecran": [
+    "« DES QUESTIONS SE POSENT QUANT À LA PROTECTION DES PAUVRES »",
+    "SOURCE : AGENCE ECOFIN (2019)"
+   ],
+   "mouvement_a_animer": "apparition ligne à ligne",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-43.png",
+     "sha256": "645b186f9466fb56b2b9b9b0583ad2924ede2b248824c1f8676d3b7ade73d6a2",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-43.png",
+     "sha256": "e9e407092e2c9485fe0d6db95ce18b09ca0e1bb941e6fb9fc9be358243bd1927",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-44",
+   "sequence": "SEQ-09",
+   "type_visuel": "infographie",
+   "texte_ecran": [
+    "≈ 110 APPLICATIONS DE PRÊT · SEPTEMBRE 2018",
+    "SOURCE : FSD KENYA, DIGITAL CREDIT AUDIT REPORT (2019)"
+   ],
+   "mouvement_a_animer": "les carrés apparaissent par rangées",
+   "note_fabrication": "Couverture du rapport FSD Kenya : capture R32 de l'atelier 3.1 (citation courte, droits non confirmés).",
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-44.png",
+     "sha256": "36985c89c3cae843849a402aeab428f6898deeeb6e2f09d68be76b13a0fc65d8",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-44.png",
+     "sha256": "2cdb03fb31255d74bc4f3d118ffb84fdba5fc1d5409a1eafcc3c268be7c0193b",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-45",
+   "sequence": "SEQ-10",
+   "type_visuel": "typographie_animee",
+   "texte_ecran": [
+    "PRÉSENTATION DE THÈSE · REVUE DE LA RÉGULATION (OPENEDITION)"
+   ],
+   "mouvement_a_animer": "apparition ligne à ligne",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-45.png",
+     "sha256": "89bc8ee0fabc88f1226cdba8ef27b877e1036d336599a1bb21070b4193396648",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-45.png",
+     "sha256": "ae498b1ed89d65a0de3be43f7e077b34026ffc39aa0e37e680c68c9f31ac873d",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-46",
+   "sequence": "SEQ-10",
+   "type_visuel": "typographie_animee",
+   "texte_ecran": [
+    "« LES MONNAIES LOCALES VISENT LES CAUSES SYSTÉMIQUES DE LA PAUVRETÉ, CE QUE LES SYSTÈMES DE MONNAIE MOBILE NE FONT PAS. »",
+    "PRÉSENTATION DE THÈSE · REVUE DE LA RÉGULATION"
+   ],
+   "mouvement_a_animer": "apparition ligne à ligne",
+   "note_fabrication": null,
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-46.png",
+     "sha256": "43b5d88f8068011585d81a67ce9552c09337f72305dce01fb2c51697e43a5b35",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-46.png",
+     "sha256": "7248761c1212fcf86c6a9acd2588f0095b38ac95e92c5428302d82d8a062653a",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-48",
+   "sequence": "SEQ-10",
+   "type_visuel": "carte",
+   "texte_ecran": [
+    "SELON LE RÉCIT DE SES CONCEPTEURS"
+   ],
+   "mouvement_a_animer": "les fils se densifient lentement",
+   "note_fabrication": "46 fils vers des points aléatoires (graine fixe) : densité illustrative, pas une donnée.",
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-48.png",
+     "sha256": "b8045775f70065b704f2e0b3eebfa9f7b8ff708b93f577f6334f9d11f9078a75",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-48.png",
+     "sha256": "f305feed55ebcecfa1dd1c76ebb23285a653dd24bbd038e1b2f5f88b414914fd",
+     "alertes_cadrage": []
+    }
+   }
+  },
+  {
+   "scene": "SC-49",
+   "sequence": "SEQ-10",
+   "type_visuel": "carte",
+   "texte_ecran": [
+    "RÉPUBLIQUE DÉMOCRATIQUE DU CONGO",
+    "PRÉSENCE DE M-PESA SELON VODAFONE (2022)"
+   ],
+   "mouvement_a_animer": "glissement de carte (motivé : changement de pays)",
+   "note_fabrication": "Seule la RDC est éclairée, sans donnée comparative.",
+   "rendus": {
+    "chaine": {
+     "fichier": "plans/chaine/SC-49.png",
+     "sha256": "2134a9d3ddaafb4b850c4ae928982e5edc0ebccd7a26bbbfa2a4cee4fcd31486",
+     "alertes_cadrage": []
+    },
+    "sombre": {
+     "fichier": "plans/sombre/SC-49.png",
+     "sha256": "c8efa1ab08591746f9fc131705397352ce2686426abc12972cf83e049d79a42c",
+     "alertes_cadrage": []
+    }
+   }
+  }
+ ]
+}
