@@ -64,12 +64,22 @@ Environ 128 mots, soit 40 à 42 s au débit de la voix du pilote.
   - 7 photos de produits : fil qui défile, éventail « votre produit en action », fiche produit ;
   - logos WhatsApp, Facebook, TikTok, YouTube et Instagram, qui apparaissent sur le mot prononcé. Instagram arrive à
     la fin de la série, puisque la voix ne le cite pas.
-- **Son** :
-  - 74 effets synthétisés, calés sur les animations (notification sur WhatsApp et sur « message envoyé », clic,
-    frappe au clavier, compteur…) ;
-  - musique originale ;
-  - niveau intégré −18,5 LUFS, crête à −0,6 dBFS.
+- **Son** (revu le 03/12 sur demande : « musique captivante mais pas forte, effets qui collent au montage, comme
+  dans les références ») :
+  - musique originale rythmée : 116 BPM, mi mineur, grosse caisse, accords « pluck » qui pompent, basse, cloches.
+    Elle reste environ 10 dB sous la voix et s'efface encore un peu quand la voix parle. Elle est étouffée sur
+    l'accroche, entre sur « Pourquoi ? », fait une pause sans batterie sur la vraie question, puis revient sur
+    LUKOJI ;
+  - 101 effets synthétisés et calés sur l'image :
+    - montée et basse qui tombe sur chaque grande révélation ;
+    - glitch sur chaque mot en orange ;
+    - petit souffle au début de chaque ligne de texte ;
+    - sons synthé qui glissent sur les cartes et les logos ;
+    - clics, frappe au clavier, compteur ;
+    - tiroir-caisse sur l'achat, notification sur WhatsApp et sur « message envoyé », scintillement sur la coche ;
+  - niveau intégré −18,4 LUFS, crête à −0,5 dBFS. La voix n'est pas modifiée.
 - **Fichiers** :
+  - `research/production/shorts/son_shorts.py` (musique et effets, commun à tous les Shorts) ;
   - `research/production/shorts/SHORT_01/anim_short01.js` ;
   - `rendre_images.mjs` ;
   - `build_short01.py` ;

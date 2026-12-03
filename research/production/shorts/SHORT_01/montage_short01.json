@@ -22,34 +22,30 @@
     "carte_finale": "brand/animations/intro_slogan_vertical_1080x1920.mp4"
   },
   "effets_sonores": {
-    "nombre": 77,
+    "origine": "research/production/shorts/son_shorts.py (synthèse)",
+    "nombre": 101,
     "par_type": {
-      "titre": 4,
-      "sortie": 8,
-      "surgit": 3,
-      "pop": 13,
-      "ding": 2,
-      "whoosh": 11,
-      "impact": 3,
-      "passage": 3,
-      "trace": 5,
-      "tic": 1,
-      "carte": 2,
+      "texte": 17,
+      "glitch": 9,
+      "whoosh_court": 10,
+      "bloop": 10,
+      "caisse": 2,
+      "pop": 10,
+      "riser": 5,
+      "boom": 5,
+      "whoosh": 13,
+      "clic": 4,
+      "retour": 5,
       "compteur": 2,
-      "cascade": 3,
-      "montee": 3,
-      "impact_chiffre": 2,
-      "clic": 2,
-      "billets": 1,
-      "sms": 2,
-      "logo": 4,
-      "frappe": 2,
-      "trait": 1
+      "scintille": 4,
+      "bloop_bas": 1,
+      "notif": 2,
+      "frappe": 2
     },
-    "crete_dbfs": -20.0
+    "crete_dbfs": -12.0
   },
   "musique": {
-    "origine": "research/production/3_5/musique.py (synthèse originale)",
-    "gain_db": -16.0
+    "origine": "research/production/shorts/son_shorts.py (composition originale, 116 BPM, mi mineur)",
+    "niveau_lufs_avant_attenuation": -28.0
   }
 }

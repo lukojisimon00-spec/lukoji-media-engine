@@ -3,8 +3,8 @@
 - Animation : anim_short01.js (déterministe, calée sur la voix off), rendue image par image par rendre_images.mjs
   (4 processus Chromium en parallèle).
 - Voix off : le fichier reçu est posé tel quel à t = 0 (ni coupe, ni vitesse, ni gain).
-- Effets sonores et musique : synthétisés (mêmes générateurs que le montage M-Pesa v3, aucun droit tiers),
-  atténués sous la voix.
+- Effets sonores et musique : synthétisés par ../son_shorts.py dans le style des références (aucun droit tiers) ;
+  musique rythmée environ 10 dB sous la voix, effets denses calés sur chaque animation.
 - Marque : filigrane animé LUKOJI en haut à gauche (blanc sur fond sombre, noir sur fond clair), puis carte
   verticale « INNOVER · CRÉER · IMPACTER » à la fin.
 
@@ -17,9 +17,12 @@ from __future__ import annotations
 import importlib.util
 import json
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
+
+import wave
 
 import numpy as np
 
@@ -43,77 +46,85 @@ TMP = HERE / "_clips"
 OUT = HERE / "rendu"
 WORKERS = 4
 
-# ---------------------------------------------------------------- effets sonores, calés sur les animations
-CLIC = lambda: v3.tic(1700, 0.035) + 0.6 * v3.pop(900, 0.04)[: int(0.035 * SR)]
-v3.SONS.update({"clic": (CLIC, -5), "ding": (lambda: v3.ding(1320, 0.8), -8), "logo": (lambda: v3.drapeau_son(), -5), "tic": (lambda: v3.tic(), -10)})
-EVENEMENTS = [
+# ---------------------------------------------------------------- son (banque commune des Shorts : ../son_shorts.py)
+_ss = importlib.util.spec_from_file_location("son", HERE.parent / "son_shorts.py")
+son = importlib.util.module_from_spec(_ss)
+_ss.loader.exec_module(son)
+SFX_DB = -12.0          # crête des effets (dBFS), comme dans les références : bien audibles, sous la voix
+MUSIQUE_LUFS = -28.0    # musique ≈ 10 dB sous la voix (−18 LUFS), puis atténuée un peu plus quand la voix parle
+
+# effets placés à la main sur les animations (un riser finit exactement à l'instant donné, sur la révélation)
+EFFETS = [
     # accroche
-    (0.38, "titre"), (2.45, "sortie"), (2.55, "surgit"), (2.75, "pop"), (3.98, "ding"), (4.18, "pop"), (4.38, "pop"),
-    (4.5, "whoosh"),
+    (2.45, "whoosh_court"), (2.55, "bloop"), (2.75, "bloop"), (3.98, "caisse"), (4.18, "pop"), (4.38, "pop"),
+    (4.78, ("riser", 1.6)), (4.78, "boom"),
     # pourquoi / on le voit
-    (4.78, "impact"), (5.35, "passage"), (6.12, "titre"), (6.40, "surgit"), (6.05, "trace"), (6.88, "tic"), (7.0, "whoosh"),
+    (5.40, "whoosh"), (6.05, "whoosh_court"), (6.40, "pop"), (6.88, "clic"), (7.05, "retour"),
     # affiche barrée, fil qui défile, arrêt sur la vidéo
-    (8.5, "carte"), (8.92, "trace"), (9.25, "sortie"), (9.42, "whoosh"), (10.0, ("compteur", 2.6)), (13.28, "ding"),
-    (13.5, "surgit"), (14.22, "whoosh"),
+    (8.5, "whoosh_court"), (8.92, "glitch"), (9.25, "retour"), (9.45, "whoosh"), (10.05, ("compteur", 3.2)),
+    (13.5, "scintille"), (14.25, "whoosh"),
     # produit, visage, voix
-    (15.6, "cascade"), (15.74, "pop"), (16.2, "pop"), (16.75, "sortie"), (17.0, "trace"), (17.22, "pop"),
-    (17.95, "sortie"), (18.05, "montee"), (18.3, "pop"), (19.08, "whoosh"),
+    (15.6, "whoosh_court"), (15.72, "bloop"), (15.95, "bloop"), (16.2, "pop"), (16.75, "retour"), (17.0, "whoosh_court"),
+    (17.3, "clic"), (17.95, "whoosh_court"), (18.1, "bloop"), (19.1, "whoosh"),
     # quelques secondes, confiance, achat
-    (19.5, ("compteur", 1.5)), (21.0, "impact_chiffre"), (21.4, "carte"), (22.25, "sortie"), (22.6, "trace"),
-    (22.95, "impact_chiffre"), (23.0, "cascade"), (24.12, "whoosh"), (24.95, "clic"), (25.05, "billets"),
-    (26.42, "whoosh"),
+    (19.5, ("compteur", 1.5)), (20.7, "whoosh_court"), (21.4, "retour"), (22.25, "whoosh"),
+    (22.94, ("riser", 1.0)), (22.94, "boom"), (23.0, "scintille"), (24.15, "whoosh"), (24.35, "bloop"),
+    (24.95, "clic"), (25.0, "caisse"), (26.45, "whoosh"),
     # une fois, jour et nuit, partout
-    (27.08, "titre"), (28.3, "impact"), (28.6, "sortie"), (28.75, "trace"), (29.96, "pop"), (30.45, "montee"),
-    (30.54, "pop"), (30.98, "whoosh"), (31.28, "sms"), (31.96, "logo"), (32.9, "logo"), (33.7, "logo"), (34.1, "logo"),
-    (34.7, "whoosh"),
+    (28.3, ("riser", 1.2)), (28.3, "boom"), (28.62, "whoosh"), (28.75, "whoosh_court"), (29.96, "pop"),
+    (30.45, "bloop_bas"), (30.54, "pop"), (30.98, "whoosh"), (31.28, "notif"), (31.96, "bloop"), (32.9, "bloop"),
+    (33.7, "bloop"), (34.1, "bloop"), (34.7, "whoosh"),
     # la vraie question
-    (35.6, "passage"), (36.12, ("frappe", 1.3)), (37.45, "trait"), (37.75, ("frappe", 0.3)), (38.05, "sortie"),
-    (38.4, "impact"), (38.86, "cascade"), (39.6, "sortie"), (40.98, "whoosh"),
-    # LUKOJI, appel à l'action
-    (41.15, "titre"), (42.5, "pop"), (42.66, "pop"), (42.82, "pop"), (42.98, "pop"), (43.55, "passage"),
-    (44.3, "clic"), (44.38, "sms"), (45.45, "whoosh"), (45.6, "montee"),
+    (35.6, "whoosh_court"), (36.12, ("frappe", 1.3)), (37.45, "glitch"), (37.75, ("frappe", 0.3)), (38.05, "retour"),
+    (38.4, ("riser", 0.5)), (38.4, "boom"), (39.6, "whoosh"), (40.98, "whoosh"),
+    # LUKOJI, appel à l'action, carte finale
+    (41.15, ("riser", 0.9)), (41.15, "scintille"), (42.5, "pop"), (42.66, "pop"), (42.82, "pop"), (42.98, "pop"),
+    (43.55, "whoosh_court"), (44.3, "clic"), (44.35, "notif"), (44.45, "scintille"), (45.45, "whoosh"), (45.55, "boom"),
 ]
 
 
-def piste_sfx(duree):
-    piste = np.zeros(int((duree + 1) * SR))
-    cache = {}
-    for t, nom in EVENEMENTS:
-        if isinstance(nom, tuple):
-            genre, d = nom
-            s = v3.norm(v3.compteur(d), v3.SFX_DB - 12) if genre == "compteur" else v3.norm(v3.frappe(d), v3.SFX_DB - 6)
-        else:
-            if nom not in cache:
-                f, rel = v3.SONS[nom]
-                cache[nom] = v3.norm(f(), v3.SFX_DB + rel)
-            s = cache[nom]
-        i = max(0, int(t * SR))
-        j = min(len(piste), i + len(s))
-        piste[i:j] += s[: j - i]
-    piste = piste[: int(duree * SR)]
-    k = int(1.5 * SR)
-    piste[-k:] *= np.linspace(1, 0, k)
-    return np.tanh(piste * 1.2) / 1.2
+def evenements():
+    """effets à la main + effets tirés des textes animés : glitch sur chaque mot en dégradé, petit souffle à chaque
+    début de ligne (instants lus dans anim_short01.js, donc toujours synchrones avec l'image)"""
+    js = (HERE / "anim_short01.js").read_text(encoding="utf-8")
+    evs = list(EFFETS)
+    pris = [t for t, _ in EFFETS]
+    for m in re.finditer(r'\["[^"]+", (-?[\d.]+), "g"\]', js):
+        t = float(m.group(1))
+        if all(abs(t - x) > 0.2 for x in pris):
+            evs.append((t, "glitch"))
+            pris.append(t)
+    for m in re.finditer(r'\[\d+, \[\["[^"]+", (-?[\d.]+)', js):
+        t = max(0.0, float(m.group(1)))
+        if all(abs(t - x) > 0.25 for x in pris):
+            evs.append((t, "texte"))
+            pris.append(t)
+    return sorted(evs, key=lambda e: e[0])
 
 
-# ---------------------------------------------------------------- musique : même synthèse, intensité calée sur ce Short
-def sections(_cal, duree):
-    def niveau(t):
-        n = {"nappe": 1.0, "basse": 0.0, "arp": 0.4, "kick": 0.0, "hat": 0.0, "clap": 0.0}
-        if 4.7 <= t < 7.3:                                   # « pourquoi ? on le voit » : montée
-            n.update(basse=0.6, arp=0.6, kick=0.6)
-        if 7.3 <= t < 26.6:
-            n.update(basse=0.8, arp=0.6, kick=0.8, hat=0.6)
-        if 26.6 <= t < 34.9:
-            n.update(basse=1.0, arp=0.9, kick=1.0, hat=0.8, clap=0.6)
-        if 34.9 <= t < 41.1:                                 # la vraie question : tension, sans batterie
-            n.update(basse=0.7, arp=0.3, kick=0.0, hat=0.3, clap=0.0)
-        if t >= 41.1:
-            n.update(basse=1.0, arp=0.9, kick=1.0, hat=0.8, clap=0.6)
-        if t >= duree - 4:
-            n = {k: v * max(0.0, (duree - t) / 4) for k, v in n.items()}
-        return n
-    return niveau
+def niveau(t):
+    """intensité de chaque instrument de la musique, calée sur le Short"""
+    n = dict(pad=1.0, pluck=0.6, sub=0.3, kick=0.0, clap=0.0, hat=0.0, arp=0.0, filtre=0.25)
+    if t >= 2.5:
+        n.update(hat=0.5, filtre=0.4)
+    if 4.78 <= t < 34.9:                                  # le rythme entre sur « Pourquoi ? »
+        n.update(pad=0.7, pluck=1.0, sub=1.0, kick=1.0, clap=0.8, hat=1.0, arp=0.5, filtre=1.0)
+        if 7.3 <= t < 14.4:
+            n["arp"] = 0.0
+    if 34.9 <= t < 41.15:                                 # la vraie question : pause sans batterie
+        n.update(pad=1.0, pluck=0.6, sub=0.5, kick=0.0, clap=0.0, hat=0.3, arp=0.4, filtre=0.45)
+    if 41.15 <= t < DUREE_ANIM:                           # LUKOJI : tout revient
+        n.update(pad=0.8, pluck=1.0, sub=1.0, kick=1.0, clap=0.8, hat=1.0, arp=1.0, filtre=1.0)
+    if t >= DUREE_ANIM:                                   # carte slogan : nappe et cloches, fondu
+        n.update(pad=0.9, pluck=0.4, sub=0.4, kick=0.0, clap=0.0, hat=0.0, arp=0.6, filtre=0.6)
+    if t >= TOTAL - 3:
+        n = {k: (v * max(0.0, (TOTAL - t) / 3) if k != "filtre" else v) for k, v in n.items()}
+    return n
+
+
+def lufs(f):
+    o = subprocess.run(["ffmpeg", "-i", str(f), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+    return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", o)[-1])
 
 
 def main(wav: str) -> int:
@@ -131,10 +142,15 @@ def main(wav: str) -> int:
     if len(list(FRAMES.glob("f_*.jpg"))) < n:
         raise SystemExit("ARRÊT : images manquantes")
 
+    evs = evenements()
     sfx = TMP / "sfx.wav"
-    v3.ecrire_wav(piste_sfx(TOTAL), sfx)
-    mus.sections = sections
-    musique = mus.main(TMP / "musique.wav", TOTAL)
+    v3.ecrire_wav(son.piste_effets(evs, TOTAL, SFX_DB), sfx)
+    musique = TMP / "musique.wav"
+    x = son.musique(TOTAL, niveau)
+    with wave.open(str(musique), "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((np.clip(x.T, -1, 1) * 32767).astype("<i2").tobytes())
+    gain = MUSIQUE_LUFS - lufs(musique)
 
     final = OUT / "SHORT01_votre_concurrent.mp4"
     blanc = "+".join(f"between(t,{a},{b})" for a, b in BLANC)
@@ -145,8 +161,8 @@ def main(wav: str) -> int:
           f"[base][ln]overlay={FILI_X}:{FILI_Y}:enable='not({blanc})*lt(t,{DUREE_ANIM})'[a];"
           f"[a][lb]overlay={FILI_X}:{FILI_Y}:enable='({blanc})*lt(t,{DUREE_ANIM})'[v];"
           f"[3:a]aresample=48000,apad=whole_dur={TOTAL},asplit=3[vo][cle][cle2];[4:a]aresample=48000[fx0];"
-          f"[5:a]aresample=48000,volume={v3.MUSIQUE_DB + 3}dB[mu0];[mu0][cle2]sidechaincompress=threshold=0.03:ratio=4:attack=30:release=450[mu];"
-          f"[fx0][cle]sidechaincompress=threshold=0.06:ratio=5:attack=5:release=180[fx];"
+          f"[5:a]aresample=48000,volume={gain:.2f}dB[mu0];[mu0][cle2]sidechaincompress=threshold=0.04:ratio=2.5:attack=40:release=500[mu];"
+          f"[fx0][cle]sidechaincompress=threshold=0.1:ratio=2:attack=5:release=200[fx];"
           f"[vo][fx][mu]amix=inputs=3:duration=first:normalize=0[au]")
     v3.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", str(FRAMES / "f_%05d.jpg"), "-i", str(SLOGAN),
             "-i", str(FILIGRANE), "-i", wav, "-i", str(sfx), "-i", str(musique), "-filter_complex", vf,
@@ -154,7 +170,7 @@ def main(wav: str) -> int:
             "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(final)])
 
     compte = {}
-    for _, nom in EVENEMENTS:
+    for _, nom in evs:
         k = nom[0] if isinstance(nom, tuple) else nom
         compte[k] = compte.get(k, 0) + 1
     (HERE / "montage_short01.json").write_text(json.dumps({
@@ -164,8 +180,8 @@ def main(wav: str) -> int:
         "animation": "anim_short01.js, rendu image par image",
         "marque": {"filigrane": "brand/animations/filigrane_anime_fond_vert_720x240.mp4", "fonds_sombres_filigrane_blanc": BLANC,
                    "carte_finale": "brand/animations/intro_slogan_vertical_1080x1920.mp4"},
-        "effets_sonores": {"nombre": len(EVENEMENTS), "par_type": compte, "crete_dbfs": v3.SFX_DB},
-        "musique": {"origine": "research/production/3_5/musique.py (synthèse originale)", "gain_db": v3.MUSIQUE_DB + 3},
+        "effets_sonores": {"origine": "research/production/shorts/son_shorts.py (synthèse)", "nombre": len(evs), "par_type": compte, "crete_dbfs": SFX_DB},
+        "musique": {"origine": "research/production/shorts/son_shorts.py (composition originale, 116 BPM, mi mineur)", "niveau_lufs_avant_attenuation": MUSIQUE_LUFS},
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Short :", final, f"{TOTAL:.1f} s")
     return 0

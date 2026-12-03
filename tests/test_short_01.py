@@ -20,3 +20,13 @@ def test_medias_et_reseaux():
     for i in range(1, 8):
         assert (D / "medias" / f"produit_{i}.jpg").exists()
     assert "window.LK = function" in a
+
+
+def test_son_comme_les_references():
+    b = (D / "build_short01.py").read_text(encoding="utf-8")
+    assert "son_shorts.py" in b and "MUSIQUE_LUFS = -28.0" in b
+    import json
+    m = json.loads((D / "montage_short01.json").read_text(encoding="utf-8"))
+    assert m["effets_sonores"]["nombre"] >= 90
+    for k in ("riser", "boom", "glitch", "whoosh", "clic", "frappe"):
+        assert k in m["effets_sonores"]["par_type"]

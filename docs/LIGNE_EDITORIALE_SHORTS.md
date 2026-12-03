@@ -30,6 +30,11 @@ Faire comprendre aux entrepreneurs **pourquoi la vidéo et la communication font
   formulés comme tels. Pas de « 90 % des clients… » inventé.
 - **Charte de montage** : celle de `docs/CHARTE_MONTAGE_LUKOJI.md`, adaptée au vertical. Logo animé, textes qui
   passent, musique et effets originaux, voix off non modifiée.
+- **Son** (demande du 03/12) :
+  - musique de fond toujours présente, rythmée et captivante, mais jamais forte : environ 10 dB sous la voix ;
+  - effets sonores denses qui collent à chaque animation, comme dans les vidéos de référence (montées, basses,
+    glitchs, clics, frappe…) ;
+  - le tout synthétisé par `research/production/shorts/son_shorts.py`.
 - **Publication** : vers les 4 comptes (routage de `docs/COMPTES_SOCIAUX.md`), jamais sans autorisation explicite.
 
 ## Premier calendrier (8 vidéos courtes)
