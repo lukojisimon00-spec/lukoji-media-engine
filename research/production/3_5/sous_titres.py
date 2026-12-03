@@ -102,7 +102,7 @@ def main() -> int:
             debut = max(p["debut_s"], ph[0]["t"] - 0.12)
             suivant = phrases[i + 1][0]["t"] - 0.12 if i + 1 < len(phrases) else p["fin_s"]
             fin = min(p["fin_s"] - 0.05, suivant, ph[-1]["f"] + 0.9)
-            liste.append({"debut_s": round(debut, 3), "fin_s": round(max(fin, debut + 0.4), 3),
+            liste.append({"debut_s": round(debut, 3), "fin_s": round(min(max(fin, debut + 0.4), p["fin_s"]), 3),
                           "mots": [{"t": round(max(m["t"], debut), 3), "texte": m["texte"]} for m in ph]})
         sortie[sc] = liste
     (HERE / "sous_titres.json").write_text(json.dumps({
