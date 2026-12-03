@@ -175,6 +175,13 @@ def cascade(d=0.5):
     return out
 
 
+def drapeau_son():
+    s = papier(0.3)
+    p = pop(640, 0.08) * 0.6
+    s[: len(p)] += p
+    return s
+
+
 def norm(x, db):
     m = np.max(np.abs(x)) or 1
     return x / m * 10 ** (db / 20)
@@ -185,7 +192,7 @@ SONS = {
     "whoosh": (lambda: whoosh(), -2), "texte": (lambda: pop(700, 0.07), -10), "titre": (lambda: pop(480, 0.11), -6),
     "pop": (lambda: pop(900, 0.06), -9), "trace": (lambda: swish(0.45), -8), "surgit": (lambda: thump(), -4),
     "impact_chiffre": (lambda: ding(1760, 0.5), -9), "cascade": (lambda: cascade(), -8), "montee": (lambda: montee(), -9),
-    "carte": (lambda: papier(), -7), "trait": (lambda: swish(0.3), -11), "drapeau": (lambda: papier(0.3) + pop(640, 0.08) * 0.6, -6),
+    "carte": (lambda: papier(), -7), "trait": (lambda: swish(0.3), -11), "drapeau": (lambda: drapeau_son(), -6),
     "sms": (lambda: sms(), -1), "billets": (lambda: billets(), -2), "impact": (lambda: impact(), 0),
 }
 # effets propres au récit (placés sur le plan, au décalage indiqué)

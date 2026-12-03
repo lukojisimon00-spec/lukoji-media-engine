@@ -421,7 +421,8 @@ const controle = [];
 const ANIM = process.env.ANIM ? JSON.parse(fs.readFileSync(process.env.ANIM, "utf8")) : null;
 const FPS_ANIM = 30;
 const MOTEUR = fs.readFileSync(path.join(HERE, "moteur_anim.js"), "utf8");
-if (ANIM && process.env.SCENES) { const garder = new Set(process.env.SCENES.split(",")); SPEC.scenes = SPEC.scenes.filter(s => garder.has(s.id)); }
+// (le filtre ne retire rien de SPEC : certains plans reprennent le texte d'un autre plan, ex. SC-27 ← SC-22)
+const GARDER = ANIM && process.env.SCENES ? new Set(process.env.SCENES.split(",")) : null;
 async function animer(s) {
   const duree = ANIM[s.id];
   if (duree === undefined || s.id === "SC-38") return;
@@ -445,6 +446,7 @@ for (const theme of THEMES_A_RENDRE) {
 Object.assign(C, THEMES[theme]);
 fs.mkdirSync(path.join(OUT, theme), { recursive: true });
 for (const s of SPEC.scenes) {
+  if (GARDER && !GARDER.has(s.id)) continue;
   const f = P[s.id];
   if (!f) throw new Error(`gabarit manquant : ${s.id}`);
   const logo = AVEC_LOGO ? `<img class="logo" src="file://${path.join(ROOT, "brand/originals", C.logo)}">` : "";
