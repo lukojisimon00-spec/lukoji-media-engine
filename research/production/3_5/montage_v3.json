@@ -8,9 +8,12 @@
   "origine": "synthèse numpy dans ce script (aucune banque de sons, aucun droit tiers)",
   "niveau_crete_dbfs": -20.0,
   "nombre_par_type": {
-   "titre": 7,
+   "titre": 28,
    "drapeau": 10,
    "surgit": 1,
+   "passage": 43,
+   "frappe": 11,
+   "sortie": 43,
    "whoosh": 48,
    "carte": 12,
    "sms": 2,
@@ -37,6 +40,18 @@
    {
     "t": 1.0,
     "effet": "surgit"
+   },
+   {
+    "t": 1.943,
+    "effet": "passage"
+   },
+   {
+    "t": 2.193,
+    "effet": "frappe"
+   },
+   {
+    "t": 3.293,
+    "effet": "sortie"
    },
    {
     "t": 4.247,
@@ -79,6 +94,14 @@
     "effet": "trace"
    },
    {
+    "t": 16.57,
+    "effet": "passage"
+   },
+   {
+    "t": 17.92,
+    "effet": "sortie"
+   },
+   {
     "t": 20.98,
     "effet": "whoosh"
    },
@@ -95,6 +118,18 @@
     "effet": "impact_chiffre"
    },
    {
+    "t": 24.29,
+    "effet": "passage"
+   },
+   {
+    "t": 24.64,
+    "effet": "titre"
+   },
+   {
+    "t": 25.64,
+    "effet": "sortie"
+   },
+   {
     "t": 28.347,
     "effet": "whoosh"
    },
@@ -105,6 +140,30 @@
    {
     "t": 29.139,
     "effet": "texte"
+   },
+   {
+    "t": 31.65,
+    "effet": "passage"
+   },
+   {
+    "t": 32.0,
+    "effet": "titre"
+   },
+   {
+    "t": 33.0,
+    "effet": "sortie"
+   },
+   {
+    "t": 36.79,
+    "effet": "passage"
+   },
+   {
+    "t": 37.04,
+    "effet": "frappe"
+   },
+   {
+    "t": 38.14,
+    "effet": "sortie"
    },
    {
     "t": 38.78,
@@ -143,6 +202,14 @@
     "effet": "carte"
    },
    {
+    "t": 50.55,
+    "effet": "passage"
+   },
+   {
+    "t": 51.9,
+    "effet": "sortie"
+   },
+   {
     "t": 52.547,
     "effet": "whoosh"
    },
@@ -155,12 +222,36 @@
     "effet": "carte"
    },
    {
+    "t": 55.59,
+    "effet": "passage"
+   },
+   {
+    "t": 55.94,
+    "effet": "titre"
+   },
+   {
+    "t": 56.94,
+    "effet": "sortie"
+   },
+   {
     "t": 57.98,
     "effet": "whoosh"
    },
    {
     "t": 58.4,
     "effet": "trace"
+   },
+   {
+    "t": 65.19,
+    "effet": "passage"
+   },
+   {
+    "t": 65.54,
+    "effet": "titre"
+   },
+   {
+    "t": 66.54,
+    "effet": "sortie"
    },
    {
     "t": 67.847,
@@ -179,6 +270,18 @@
     "effet": "drapeau"
    },
    {
+    "t": 70.09,
+    "effet": "passage"
+   },
+   {
+    "t": 70.34,
+    "effet": "frappe"
+   },
+   {
+    "t": 71.44,
+    "effet": "sortie"
+   },
+   {
     "t": 73.647,
     "effet": "whoosh"
    },
@@ -193,6 +296,26 @@
    {
     "t": 74.767,
     "effet": "drapeau"
+   },
+   {
+    "t": 77.09,
+    "effet": "passage"
+   },
+   {
+    "t": 78.72,
+    "effet": "sortie"
+   },
+   {
+    "t": 81.55,
+    "effet": "passage"
+   },
+   {
+    "t": 81.9,
+    "effet": "titre"
+   },
+   {
+    "t": 82.9,
+    "effet": "sortie"
    },
    {
     "t": 84.813,
@@ -215,8 +338,32 @@
     "effet": "titre"
    },
    {
+    "t": 94.67,
+    "effet": "passage"
+   },
+   {
+    "t": 95.02,
+    "effet": "titre"
+   },
+   {
+    "t": 96.02,
+    "effet": "sortie"
+   },
+   {
     "t": 97.247,
     "effet": "whoosh"
+   },
+   {
+    "t": 100.99,
+    "effet": "passage"
+   },
+   {
+    "t": 101.24,
+    "effet": "frappe"
+   },
+   {
+    "t": 102.34,
+    "effet": "sortie"
    },
    {
     "t": 104.88,
@@ -235,6 +382,14 @@
     "effet": "sms"
    },
    {
+    "t": 109.37,
+    "effet": "passage"
+   },
+   {
+    "t": 110.72,
+    "effet": "sortie"
+   },
+   {
     "t": 112.547,
     "effet": "whoosh"
    },
@@ -243,12 +398,36 @@
     "effet": "trace"
    },
    {
+    "t": 115.01,
+    "effet": "passage"
+   },
+   {
+    "t": 115.36,
+    "effet": "titre"
+   },
+   {
+    "t": 116.36,
+    "effet": "sortie"
+   },
+   {
     "t": 116.88,
     "effet": "whoosh"
    },
    {
     "t": 117.22,
     "effet": "texte"
+   },
+   {
+    "t": 119.87,
+    "effet": "passage"
+   },
+   {
+    "t": 120.22,
+    "effet": "titre"
+   },
+   {
+    "t": 121.22,
+    "effet": "sortie"
    },
    {
     "t": 124.847,
@@ -271,6 +450,18 @@
     "effet": "texte"
    },
    {
+    "t": 134.67,
+    "effet": "passage"
+   },
+   {
+    "t": 134.92,
+    "effet": "frappe"
+   },
+   {
+    "t": 136.02,
+    "effet": "sortie"
+   },
+   {
     "t": 139.18,
     "effet": "whoosh"
    },
@@ -289,6 +480,26 @@
    {
     "t": 142.965,
     "effet": "texte"
+   },
+   {
+    "t": 145.29,
+    "effet": "passage"
+   },
+   {
+    "t": 146.64,
+    "effet": "sortie"
+   },
+   {
+    "t": 149.95,
+    "effet": "passage"
+   },
+   {
+    "t": 150.3,
+    "effet": "titre"
+   },
+   {
+    "t": 151.3,
+    "effet": "sortie"
    },
    {
     "t": 152.713,
@@ -331,6 +542,18 @@
     "effet": "impact_chiffre"
    },
    {
+    "t": 160.945,
+    "effet": "passage"
+   },
+   {
+    "t": 161.295,
+    "effet": "titre"
+   },
+   {
+    "t": 162.365,
+    "effet": "sortie"
+   },
+   {
     "t": 163.68,
     "effet": "whoosh"
    },
@@ -347,6 +570,18 @@
     "effet": "drapeau"
    },
    {
+    "t": 166.225,
+    "effet": "passage"
+   },
+   {
+    "t": 166.475,
+    "effet": "frappe"
+   },
+   {
+    "t": 167.645,
+    "effet": "sortie"
+   },
+   {
     "t": 172.347,
     "effet": "whoosh"
    },
@@ -357,6 +592,14 @@
    {
     "t": 173.017,
     "effet": "carte"
+   },
+   {
+    "t": 175.29,
+    "effet": "passage"
+   },
+   {
+    "t": 176.64,
+    "effet": "sortie"
    },
    {
     "t": 178.113,
@@ -383,8 +626,32 @@
     "effet": "impact_chiffre"
    },
    {
+    "t": 179.92,
+    "effet": "passage"
+   },
+   {
     "t": 180.203,
     "effet": "impact_chiffre"
+   },
+   {
+    "t": 180.27,
+    "effet": "titre"
+   },
+   {
+    "t": 181.27,
+    "effet": "sortie"
+   },
+   {
+    "t": 183.55,
+    "effet": "passage"
+   },
+   {
+    "t": 183.9,
+    "effet": "titre"
+   },
+   {
+    "t": 184.9,
+    "effet": "sortie"
    },
    {
     "t": 185.913,
@@ -393,6 +660,18 @@
    {
     "t": 186.483,
     "effet": "montee"
+   },
+   {
+    "t": 188.43,
+    "effet": "passage"
+   },
+   {
+    "t": 188.68,
+    "effet": "frappe"
+   },
+   {
+    "t": 189.78,
+    "effet": "sortie"
    },
    {
     "t": 193.247,
@@ -409,6 +688,26 @@
    {
     "t": 194.481,
     "effet": "texte"
+   },
+   {
+    "t": 195.51,
+    "effet": "passage"
+   },
+   {
+    "t": 197.0,
+    "effet": "sortie"
+   },
+   {
+    "t": 200.51,
+    "effet": "passage"
+   },
+   {
+    "t": 200.86,
+    "effet": "titre"
+   },
+   {
+    "t": 201.86,
+    "effet": "sortie"
    },
    {
     "t": 202.913,
@@ -441,6 +740,30 @@
    {
     "t": 207.52,
     "effet": "impact_chiffre"
+   },
+   {
+    "t": 207.73,
+    "effet": "passage"
+   },
+   {
+    "t": 208.08,
+    "effet": "titre"
+   },
+   {
+    "t": 209.08,
+    "effet": "sortie"
+   },
+   {
+    "t": 211.87,
+    "effet": "passage"
+   },
+   {
+    "t": 212.12,
+    "effet": "frappe"
+   },
+   {
+    "t": 213.22,
+    "effet": "sortie"
    },
    {
     "t": 214.547,
@@ -479,6 +802,14 @@
     "effet": "impact_chiffre"
    },
    {
+    "t": 227.53,
+    "effet": "passage"
+   },
+   {
+    "t": 228.88,
+    "effet": "sortie"
+   },
+   {
     "t": 232.58,
     "effet": "whoosh"
    },
@@ -507,6 +838,30 @@
     "effet": "impact_chiffre"
    },
    {
+    "t": 235.19,
+    "effet": "passage"
+   },
+   {
+    "t": 235.54,
+    "effet": "titre"
+   },
+   {
+    "t": 236.54,
+    "effet": "sortie"
+   },
+   {
+    "t": 238.99,
+    "effet": "passage"
+   },
+   {
+    "t": 239.34,
+    "effet": "titre"
+   },
+   {
+    "t": 240.48,
+    "effet": "sortie"
+   },
+   {
     "t": 241.613,
     "effet": "whoosh"
    },
@@ -523,8 +878,28 @@
     "effet": "texte"
    },
    {
+    "t": 243.39,
+    "effet": "passage"
+   },
+   {
     "t": 243.595,
     "effet": "impact_chiffre"
+   },
+   {
+    "t": 243.64,
+    "effet": "frappe"
+   },
+   {
+    "t": 244.74,
+    "effet": "sortie"
+   },
+   {
+    "t": 248.599,
+    "effet": "passage"
+   },
+   {
+    "t": 249.949,
+    "effet": "sortie"
    },
    {
     "t": 251.28,
@@ -539,6 +914,30 @@
     "effet": "carte"
    },
    {
+    "t": 254.55,
+    "effet": "passage"
+   },
+   {
+    "t": 254.9,
+    "effet": "titre"
+   },
+   {
+    "t": 255.9,
+    "effet": "sortie"
+   },
+   {
+    "t": 258.07,
+    "effet": "passage"
+   },
+   {
+    "t": 258.42,
+    "effet": "titre"
+   },
+   {
+    "t": 259.42,
+    "effet": "sortie"
+   },
+   {
     "t": 261.68,
     "effet": "whoosh"
    },
@@ -547,12 +946,32 @@
     "effet": "texte"
    },
    {
+    "t": 265.81,
+    "effet": "passage"
+   },
+   {
+    "t": 266.06,
+    "effet": "frappe"
+   },
+   {
+    "t": 267.23,
+    "effet": "sortie"
+   },
+   {
     "t": 270.747,
     "effet": "whoosh"
    },
    {
     "t": 271.067,
     "effet": "carte"
+   },
+   {
+    "t": 273.51,
+    "effet": "passage"
+   },
+   {
+    "t": 274.86,
+    "effet": "sortie"
    },
    {
     "t": 277.447,
@@ -565,6 +984,18 @@
    {
     "t": 278.117,
     "effet": "trait"
+   },
+   {
+    "t": 279.17,
+    "effet": "passage"
+   },
+   {
+    "t": 279.52,
+    "effet": "titre"
+   },
+   {
+    "t": 280.52,
+    "effet": "sortie"
    },
    {
     "t": 285.613,
@@ -587,6 +1018,18 @@
     "effet": "texte"
    },
    {
+    "t": 292.43,
+    "effet": "passage"
+   },
+   {
+    "t": 292.78,
+    "effet": "titre"
+   },
+   {
+    "t": 293.78,
+    "effet": "sortie"
+   },
+   {
     "t": 295.78,
     "effet": "whoosh"
    },
@@ -603,6 +1046,18 @@
     "effet": "drapeau"
    },
    {
+    "t": 299.59,
+    "effet": "passage"
+   },
+   {
+    "t": 299.84,
+    "effet": "frappe"
+   },
+   {
+    "t": 300.94,
+    "effet": "sortie"
+   },
+   {
     "t": 301.913,
     "effet": "whoosh"
    },
@@ -613,6 +1068,26 @@
    {
     "t": 303.133,
     "effet": "drapeau"
+   },
+   {
+    "t": 303.73,
+    "effet": "passage"
+   },
+   {
+    "t": 305.88,
+    "effet": "sortie"
+   },
+   {
+    "t": 308.96,
+    "effet": "passage"
+   },
+   {
+    "t": 309.31,
+    "effet": "titre"
+   },
+   {
+    "t": 310.31,
+    "effet": "sortie"
    },
    {
     "t": 311.013,
