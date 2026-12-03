@@ -14,7 +14,7 @@
    "passage": 43,
    "frappe": 11,
    "sortie": 43,
-   "whoosh": 48,
+   "whoosh": 49,
    "carte": 12,
    "sms": 2,
    "impact": 3,
@@ -1096,6 +1096,10 @@
    {
     "t": 311.353,
     "effet": "texte"
+   },
+   {
+    "t": 322.48,
+    "effet": "whoosh"
    }
   ]
  },
@@ -1111,7 +1115,14 @@
   "video_billets_portefeuille.mp4",
   "video_mains_telephone.mp4"
  ],
- "duree_totale_s": 322.7,
+ "marque": {
+  "logo": "brand/animations/filigrane_anime_fond_vert_720x240.mp4 (incrusté, haut gauche)",
+  "fin": "brand/animations/intro_slogan_1920x1080.mp4 — INNOVER · CRÉER · IMPACTER",
+  "debut_fin_s": 322.7,
+  "duree_fin_s": 5.5
+ },
+ "duree_recit_s": 322.7,
+ "duree_totale_s": 328.2,
  "fps": 30,
  "plans": [
   {

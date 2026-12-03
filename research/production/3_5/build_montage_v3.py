@@ -32,6 +32,10 @@ bm = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(bm)
 
 RENDER = bm.RENDER
+# charte de marque (fournie par l'utilisateur le 03/12/2026) : filigrane animé en haut à gauche, carte slogan en fin de vidéo
+FILIGRANE_ANIME = ROOT / "brand/animations/filigrane_anime_fond_vert_720x240.mp4"
+CARTE_SLOGAN = ROOT / "brand/animations/intro_slogan_1920x1080.mp4"
+FILI_ECHELLE, FILI_X, FILI_Y = 0.4, 59, 26        # symbole + LUKOJI ≈ 212 × 68 px, coin haut gauche (zone filigrane)
 _sm = importlib.util.spec_from_file_location("mus", HERE / "musique.py")
 mus = importlib.util.module_from_spec(_sm)
 _sm.loader.exec_module(mus)
@@ -355,14 +359,21 @@ def main(wav: str) -> int:
             run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", str(FRAMES / sc / "%05d.jpg"), "-frames:v", str(n), *enc, str(f)])
         liste.append(f"file '{f.name}'")
         print(sc, f"{p['debut_s']:.2f}→{p['fin_s']:.2f}", flush=True)
+    # fin de vidéo : carte slogan « INNOVER · CRÉER · IMPACTER » (animation de marque)
+    outro = TMP / "ZZ_carte_slogan.mp4"
+    run(["ffmpeg", "-v", "error", "-y", "-i", str(CARTE_SLOGAN), "-vf", f"fps={FPS},scale=1920:1080,setsar=1", "-an", *enc, str(outro)])
+    duree_outro = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(outro)]))
+    liste.append(f"file '{outro.name}'")
+    fin_video = round(fin_totale + duree_outro, 3)
     (TMP / "liste.txt").write_text("\n".join(liste) + "\n")
 
     # 3. effets sonores
     evs = evenements_sonores(plans)
     sfx = TMP / "effets.wav"
-    ecrire_wav(piste_sfx(evs, fin_totale), sfx)
+    evs = sorted(evs + [(fin_totale - 0.22, "whoosh", None)])      # passage vers la carte slogan
+    ecrire_wav(piste_sfx(evs, fin_video), sfx)
     # 3 bis. musique de fond originale (musique.py)
-    musique = mus.main(TMP / "musique_fond.wav", fin_totale)
+    musique = mus.main(TMP / "musique_fond.wav", fin_video)
 
     # 4. assemblage : logo, voix d'origine (gain 1), effets dessous
     OUT.mkdir(exist_ok=True)
@@ -372,17 +383,23 @@ def main(wav: str) -> int:
     cond_photo = "+".join([f"between(t,{k0},{fin_totale})"] + [f"between(t,{a},{b})" for a, b in noirs])
     ins_abs = [(x["debut_s"], x["fin_s"]) for v in INSERTS.values() for x in v]
     cond_blanc = f"({cond_photo})*not(" + "+".join(f"between(t,{a},{b})" for a, b in ins_abs) + ")" if ins_abs else cond_photo
-    vf = (f"[1:v]scale=210:-1,format=rgba,colorchannelmixer=aa=0.88[ln];[2:v]scale=210:-1,format=rgba,colorchannelmixer=aa=0.88[lb];"
-          f"[0:v][ln]overlay=60:42:enable='not({cond_blanc})'[a];[a][lb]overlay=60:42:enable='{cond_blanc}'[v];"
-          f"[3:a]aresample=48000,apad=pad_dur={bm.QUEUE},asplit=3[vo][cle][cle2];[4:a]aresample=48000[fx0];"
+    # filigrane animé : fond vert incrusté, le symbole se dessine au début puis le logo reste ; version blanche sur les
+    # photos / vidéos, noire sur les fonds clairs ; absent pendant la carte slogan finale (qui porte déjà le logo)
+    w = round(720 * FILI_ECHELLE)
+    vf = (f"[1:v]fps={FPS},chromakey=0x00FF00:0.28:0.06,despill=type=green,format=rgba,scale={w}:-1,"
+          f"tpad=stop_mode=clone:stop_duration={fin_video},colorchannelmixer=aa=0.9,split[lb][l0];"
+          f"[l0]lutrgb=r=0:g=0:b=0[ln];"
+          f"[0:v][ln]overlay={FILI_X}:{FILI_Y}:enable='not({cond_blanc})*lt(t,{fin_totale})'[a];"
+          f"[a][lb]overlay={FILI_X}:{FILI_Y}:enable='({cond_blanc})*lt(t,{fin_totale})'[v];"
+          f"[2:a]aresample=48000,apad=pad_dur={bm.QUEUE + duree_outro},asplit=3[vo][cle][cle2];[3:a]aresample=48000[fx0];"
           # musique : bien en dessous de la voix, et elle se creuse encore quand la voix parle
-          f"[5:a]aresample=48000,volume={MUSIQUE_DB}dB[mu0];[mu0][cle2]sidechaincompress=threshold=0.03:ratio=4:attack=30:release=450[mu];"
+          f"[4:a]aresample=48000,volume={MUSIQUE_DB}dB[mu0];[mu0][cle2]sidechaincompress=threshold=0.03:ratio=4:attack=30:release=450[mu];"
           # les effets s'effacent quand la voix parle fort (la voix, elle, n'est pas traitée)
           f"[fx0][cle]sidechaincompress=threshold=0.06:ratio=5:attack=5:release=180[fx];"
           f"[vo][fx][mu]amix=inputs=3:duration=first:normalize=0[au]")
-    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(TMP / "liste.txt"), "-i", str(bm.LOGO), "-i", str(bm.LOGO_BLANC),
+    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(TMP / "liste.txt"), "-i", str(FILIGRANE_ANIME),
          "-i", wav, "-i", str(sfx), "-i", str(musique), "-filter_complex", vf, "-map", "[v]", "-map", "[au]",
-         "-t", f"{fin_totale}", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
+         "-t", f"{fin_video}", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
          "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(final)])
 
     compte = {}
@@ -398,8 +415,11 @@ def main(wav: str) -> int:
         "musique": {"origine": "composition originale synthétisée par musique.py (aucun droit tiers)", "gain_db": MUSIQUE_DB,
                     "style": "la mineur, 96 BPM, Am-F-C-G ; intensité calée sur les séquences ; atténuée sous la voix"},
         "medias_licence_non_verifiee": m["medias_licence_non_verifiee"],
-        "duree_totale_s": fin_totale, "fps": FPS, "plans": plans}, ensure_ascii=False, indent=1), encoding="utf-8")
-    print("montage :", final, f"{fin_totale:.1f} s · {len(evs)} effets sonores")
+        "marque": {"logo": "brand/animations/filigrane_anime_fond_vert_720x240.mp4 (incrusté, haut gauche)",
+                   "fin": "brand/animations/intro_slogan_1920x1080.mp4 — INNOVER · CRÉER · IMPACTER", "debut_fin_s": fin_totale,
+                   "duree_fin_s": round(duree_outro, 3)},
+        "duree_recit_s": fin_totale, "duree_totale_s": fin_video, "fps": FPS, "plans": plans}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("montage :", final, f"{fin_video:.1f} s · {len(evs)} effets sonores")
     return 0
 
 

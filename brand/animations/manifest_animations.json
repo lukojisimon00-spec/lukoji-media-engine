@@ -1,0 +1,25 @@
+{
+ "animations": [
+  {
+   "file": "brand/animations/filigrane_anime_fond_vert_720x240.mp4",
+   "sha256": "f515e19496dbc0fdf2e5ef606346acdce8e262954f5129f5cd740bcb4527a39b",
+   "bytes": 24686,
+   "role": "Filigrane animé (symbole qui se dessine + LUKOJI), fond vert à incruster ; posé en haut à gauche de chaque vidéo 16:9.",
+   "fourni_par": "utilisateur (03/12/2026)"
+  },
+  {
+   "file": "brand/animations/intro_slogan_1920x1080.mp4",
+   "sha256": "dde0852f32ddc5aac6f366bb2d0f9c390eb5888b9ce5cbc2d5d5e976ada46d8f",
+   "bytes": 88840,
+   "role": "Carte de marque animée (symbole, LUKOJI, INNOVER · CRÉER · IMPACTER), 5,5 s ; fin de chaque vidéo 16:9.",
+   "fourni_par": "utilisateur (03/12/2026)"
+  },
+  {
+   "file": "brand/animations/intro_slogan_vertical_1080x1920.mp4",
+   "sha256": "7e9bb777a0283ab7c311ca776076841e76926c52fa1d3417b01982b9b7d5f83e",
+   "bytes": 96580,
+   "role": "Même carte au format vertical 9:16 (Shorts) ; fin des formats verticaux.",
+   "fourni_par": "utilisateur (03/12/2026)"
+  }
+ ]
+}

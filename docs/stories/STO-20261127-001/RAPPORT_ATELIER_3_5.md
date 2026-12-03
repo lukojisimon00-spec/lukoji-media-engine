@@ -79,6 +79,16 @@ qui apparaissent un par un avec flou, compteur), démo SKUVE (frappe, éléments
 - **Niveau** : environ −32 dB RMS, soit à peu près 11 dB sous la voix. Elle s'atténue encore pendant que la voix
   parle (compression déclenchée par la voix). La voix elle-même n'est pas traitée.
 
+## Charte de marque (03/12)
+
+- **Logo** : le logo fixe est remplacé par le filigrane animé de l'utilisateur, incrusté en haut à gauche. Il est
+  blanc sur les photos et les vidéos, noir sur les fonds clairs.
+- **Fin** : la vidéo se termine par la carte slogan « INNOVER · CRÉER · IMPACTER » (5,5 s). Durée totale :
+  328,2 s.
+- **Logos** : les 4 logos renvoyés sont identiques à ceux déjà présents dans `brand/originals` (comparaison au
+  pixel). Les 3 animations sont rangées dans `brand/animations/`, avec un manifeste et leur empreinte SHA-256.
+- **Prochaines vidéos** : les règles fixes sont dans `docs/CHARTE_MONTAGE_LUKOJI.md`.
+
 ## Ce qui ne change pas
 
 - **Voix off :** le fichier reçu est posé à t = 0, sans coupe, sans changement de vitesse et à gain 1.

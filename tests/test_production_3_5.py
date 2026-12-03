@@ -10,7 +10,8 @@ def test_montage_v3_reprend_la_timeline_v2_et_la_voix_intacte():
     v2 = json.loads((ROOT / "research/production/3_4/montage.json").read_text(encoding="utf-8"))
     v3 = json.loads((P35 / "montage_v3.json").read_text(encoding="utf-8"))
     assert v3["plans"] == v2["plans"]
-    assert v3["duree_totale_s"] == v2["duree_totale_s"]
+    assert v3["duree_recit_s"] == v2["duree_totale_s"]
+    assert v3["duree_totale_s"] == round(v2["duree_totale_s"] + v3["marque"]["duree_fin_s"], 3)
     assert "non modifié" in v3["voix_off"]
     assert len(v3["plans"]) == 50
 
@@ -23,7 +24,7 @@ def test_effets_sonores_synthetises_et_cales_dans_la_video():
     ts = [e["t"] for e in fx["liste"]]
     assert ts == sorted(ts) and ts[0] >= 0 and ts[-1] < v3["duree_totale_s"]
     # un « whoosh » par changement de plan (hors plan muet SC-38)
-    assert fx["nombre_par_type"]["whoosh"] == 48
+    assert fx["nombre_par_type"]["whoosh"] == 49
     assert fx["nombre_par_type"]["sms"] == 2
 
 
