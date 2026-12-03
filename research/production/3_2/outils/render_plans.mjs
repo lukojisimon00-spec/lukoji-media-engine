@@ -407,7 +407,12 @@ const css = () => `${font("Archivo Black", "ArchivoBlack-Regular.ttf", 400)}${fo
 .src{font:400 24px/1.3 'Plex';color:${C.g2}} .axe{font:400 24px/1 'Plex';color:${C.g2}} .barre-lbl{font:600 40px/1 'Plex';color:${ENCRE}}
 .tag{font:600 22px/1 'Plex';color:${C.g1};border:2px solid ${C.g3};padding:8px 12px;letter-spacing:3px}
 .filigrane-mot{font:400 300px/1 'Archivo Black';color:${C.blanc};opacity:.06} .jaune{color:${C.chiffre}} .jaune-t{color:${C.chiffre}} .orange-t{color:${C.orange}} .noir-t{color:${ENCRE}}
-.doc{border:2px solid ${C.g3}} .voile{position:absolute;inset:0;background:${C.noir}}`;
+.doc{border:2px solid ${C.g3}}
+#sous{position:absolute;left:0;top:0;width:${W}px;height:${H}px;pointer-events:none}
+.sous-carte{position:absolute;left:50%;bottom:52px;display:none;align-items:center;gap:0;background:#FFFFFF;border-radius:14px;padding:12px 22px;
+  box-shadow:0 12px 34px rgba(0,0,0,.28);font:400 44px/1.15 'Archivo Black';color:#0B0B0B;white-space:nowrap}
+.sous-mot{display:inline-block;padding:2px 9px;margin:0 1px;border-radius:8px}
+.sous-mot.actif{background:linear-gradient(135deg,#FFD23F,#FF5A00);color:#0B0B0B} .voile{position:absolute;inset:0;background:${C.noir}}`;
 
 const { chromium } = require("playwright");
 const browser = await chromium.launch();
@@ -424,13 +429,14 @@ const MOTEUR = fs.readFileSync(path.join(HERE, "moteur_anim.js"), "utf8");
 // (le filtre ne retire rien de SPEC : certains plans reprennent le texte d'un autre plan, ex. SC-27 ← SC-22)
 const GARDER = ANIM && process.env.SCENES ? new Set(process.env.SCENES.split(",")) : null;
 async function animer(s) {
-  const duree = ANIM[s.id];
-  if (duree === undefined || s.id === "SC-38") return;
+  const e = ANIM[s.id];
+  if (e === undefined || s.id === "SC-38") return;
+  const duree = typeof e === "number" ? e : e.duree, sous = typeof e === "number" ? [] : e.sous || [];
   const dir = path.join(process.env.FRAMES, s.id);
   fs.rmSync(dir, { recursive: true, force: true });
   fs.mkdirSync(dir, { recursive: true });
   await page.addScriptTag({ content: MOTEUR });
-  await page.evaluate(d => LK.init(d), duree);
+  await page.evaluate(([d, so]) => LK.init(d, so), [duree, sous]);
   const n = Math.max(1, Math.round(duree * FPS_ANIM));
   const alpha = s.id === "SC-50" || !!s.video;
   for (let i = 0; i < n; i++) {

@@ -22,8 +22,28 @@
     return dec ? ent + "," + s[1] : ent;
   }
 
-  function init(duree) {
+  function init(duree, sous) {
     S.duree = duree;
+    S.sous = [];
+    if (sous && sous.length) {
+      // textes de la voix off (sous-titres animés) : une carte blanche par phrase, mot courant surligné
+      const zone = document.createElement("div");
+      zone.id = "sous";
+      document.body.insertBefore(zone, document.getElementById("scene").nextSibling);
+      for (const ph of sous) {
+        const carte = document.createElement("div");
+        carte.className = "sous-carte";
+        const mots = ph.mots.map((m, i) => {
+          const sp = document.createElement("span");
+          sp.className = "sous-mot";
+          sp.textContent = m.texte;
+          carte.appendChild(sp);
+          return { el: sp, t: m.t, f: i + 1 < ph.mots.length ? ph.mots[i + 1].t : ph.fin };
+        });
+        zone.appendChild(carte);
+        S.sous.push({ el: carte, debut: ph.debut, fin: ph.fin, mots });
+      }
+    }
     const scene = document.getElementById("scene");
     let tTxt = 0.12;
     // ---- textes
@@ -174,8 +194,36 @@
     ev(0, "entree");
   }
 
+  // caméra : un nouveau cadrage toutes les ~3 s (glissé en douceur), pour qu'aucune image ne reste figée pendant la voix
+  const CADRES = [[1.0, 0, 0], [1.045, -18, -8], [1.025, 22, 6], [1.05, 6, -14], [1.03, -14, 10]];
+  function camera(t) {
+    const pas = 3.0, k = Math.floor(t / pas), u = t - k * pas;
+    const a = CADRES[k % CADRES.length], b = CADRES[(k + 1) % CADRES.length];
+    const p = eInOut(clamp((u - (pas - 0.9)) / 0.9));          // transition sur la dernière 0,9 s de chaque temps
+    const derive = 0.006 * Math.sin(t * 0.7);
+    return [a[0] + (b[0] - a[0]) * p + derive, a[1] + (b[1] - a[1]) * p, a[2] + (b[2] - a[2]) * p];
+  }
   function render(t) {
     const D = S.duree;
+    for (const ph of S.sous) {
+      const st = ph.el.style;
+      const vis = t >= ph.debut && t < ph.fin;
+      st.display = vis ? "inline-flex" : "none";
+      if (!vis) continue;
+      const pe = eOut(prog(t, ph.debut, 0.22)), ps = clamp((ph.fin - t) / 0.15);
+      st.opacity = Math.min(pe, ps);
+      st.transform = `translateX(-50%) translateY(${(1 - pe) * 24}px) scale(${0.96 + 0.04 * pe})`;
+      for (const m of ph.mots) {
+        const q = eOut(prog(t, m.t - 0.04, 0.2));
+        const ms = m.el.style;
+        ms.display = t >= m.t - 0.04 ? "inline-block" : "none"; // la carte grandit au fil des mots
+        ms.opacity = q;
+        ms.transform = `translateY(${(1 - q) * 14}px) scale(${0.9 + 0.1 * eBack(prog(t, m.t - 0.04, 0.28))})`;
+        ms.filter = q < 1 ? `blur(${(1 - q) * 6}px)` : "none";
+        const actif = t >= m.t - 0.04 && t < m.f;
+        m.el.classList.toggle("actif", actif);
+      }
+    }
     for (const it of S.items) {
       const st = it.el.style;
       switch (it.type) {
@@ -265,7 +313,7 @@
           it.route.style.strokeDashoffset = it.L * (1 - p);
           break;
         }
-        case "camera": st.transformOrigin = "50% 50%"; st.transform = `scale(${1 + 0.035 * eInOut(t / D)})`; break;
+        case "camera": { const [z, x, y] = camera(t); st.transformOrigin = "50% 50%"; st.transform = `translate(${x}px,${y}px) scale(${z})`; break; }
       }
     }
   }

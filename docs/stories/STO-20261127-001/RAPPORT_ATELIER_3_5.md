@@ -25,6 +25,18 @@ images […] et intégrer des effets sonores qui collent directement au montage.
 Références suivies : vidéos explicatives YouTube (arcs, cartes qui apparaissent), publicité LangEase (mots
 qui apparaissent un par un avec flou, compteur), démo SKUVE (frappe, éléments qui flottent).
 
+## Textes de la voix off et cadrage toutes les 3 s (demande du 03/12)
+
+- **Textes qui déroulent** : les mots de la voix off s'affichent au moment où ils sont prononcés, sur une carte
+  blanche en bas de l'image. La carte s'agrandit mot par mot (montée, flou → net) et le mot en cours est surligné
+  en jaune-orange.
+  - Le texte est celui du script verrouillé, avec les chiffres écrits en chiffres. Il est calé mot à mot sur la
+    voix reçue (`research/production/3_5/sous_titres.py` → `sous_titres.json`).
+  - Les mots sont regroupés en phrases d'une ligne (6 mots ou 34 caractères au plus, coupure sur la ponctuation
+    et les pauses).
+- **Aucune image figée** : la caméra change de cadrage toutes les 3 s (zoom et décalage glissés en douceur), en
+  plus des animations propres à chaque plan.
+
 ## Effets sonores
 
 - Synthétisés par le script (numpy). Ils ne viennent d'aucune banque de sons et n'ont donc aucun droit tiers.

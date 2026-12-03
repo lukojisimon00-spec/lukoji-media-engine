@@ -1,0 +1,5257 @@
+{
+ "source": "voix off du storyboard v10 verrouillé, alignée mot à mot sur la voix off reçue (atelier 3.3)",
+ "plans": {
+  "SC-01": [
+   {
+    "debut_s": 0.0,
+    "fin_s": 0.92,
+    "mots": [
+     {
+      "t": 0.0,
+      "texte": "Pour"
+     },
+     {
+      "t": 0.14,
+      "texte": "envoyer"
+     },
+     {
+      "t": 0.52,
+      "texte": "de"
+     },
+     {
+      "t": 0.6,
+      "texte": "l'argent"
+     },
+     {
+      "t": 0.82,
+      "texte": "à"
+     },
+     {
+      "t": 0.94,
+      "texte": "sa"
+     }
+    ]
+   },
+   {
+    "debut_s": 0.92,
+    "fin_s": 2.34,
+    "mots": [
+     {
+      "t": 1.04,
+      "texte": "famille,"
+     },
+     {
+      "t": 1.727,
+      "texte": "au"
+     },
+     {
+      "t": 2.093,
+      "texte": "Kenya,"
+     }
+    ]
+   },
+   {
+    "debut_s": 2.34,
+    "fin_s": 3.82,
+    "mots": [
+     {
+      "t": 2.46,
+      "texte": "on"
+     },
+     {
+      "t": 2.54,
+      "texte": "pouvait"
+     },
+     {
+      "t": 2.8,
+      "texte": "voyager"
+     },
+     {
+      "t": 3.28,
+      "texte": "pendant"
+     },
+     {
+      "t": 3.52,
+      "texte": "des"
+     }
+    ]
+   },
+   {
+    "debut_s": 3.82,
+    "fin_s": 4.417,
+    "mots": [
+     {
+      "t": 3.94,
+      "texte": "jours."
+     }
+    ]
+   }
+  ],
+  "SC-02": [
+   {
+    "debut_s": 4.5,
+    "fin_s": 5.74,
+    "mots": [
+     {
+      "t": 4.62,
+      "texte": "Ou"
+     },
+     {
+      "t": 4.88,
+      "texte": "confier"
+     },
+     {
+      "t": 5.2,
+      "texte": "son"
+     },
+     {
+      "t": 5.34,
+      "texte": "argent"
+     },
+     {
+      "t": 5.64,
+      "texte": "à"
+     },
+     {
+      "t": 5.78,
+      "texte": "une"
+     }
+    ]
+   },
+   {
+    "debut_s": 5.74,
+    "fin_s": 6.44,
+    "mots": [
+     {
+      "t": 5.86,
+      "texte": "compagnie"
+     },
+     {
+      "t": 6.18,
+      "texte": "de"
+     },
+     {
+      "t": 6.3,
+      "texte": "bus,"
+     }
+    ]
+   },
+   {
+    "debut_s": 6.44,
+    "fin_s": 7.617,
+    "mots": [
+     {
+      "t": 6.56,
+      "texte": "et"
+     },
+     {
+      "t": 6.96,
+      "texte": "attendre."
+     }
+    ]
+   }
+  ],
+  "SC-03": [
+   {
+    "debut_s": 7.78,
+    "fin_s": 9.1,
+    "mots": [
+     {
+      "t": 7.9,
+      "texte": "Aujourd'hui,"
+     },
+     {
+      "t": 8.62,
+      "texte": "quelques"
+     },
+     {
+      "t": 8.78,
+      "texte": "SMS"
+     }
+    ]
+   },
+   {
+    "debut_s": 9.1,
+    "fin_s": 9.95,
+    "mots": [
+     {
+      "t": 9.22,
+      "texte": "suffisent."
+     }
+    ]
+   }
+  ],
+  "SC-04": [
+   {
+    "debut_s": 10.08,
+    "fin_s": 12.12,
+    "mots": [
+     {
+      "t": 10.2,
+      "texte": "Le"
+     },
+     {
+      "t": 10.36,
+      "texte": "service"
+     },
+     {
+      "t": 10.64,
+      "texte": "s'appelle"
+     },
+     {
+      "t": 11.493,
+      "texte": "M-Pesa."
+     }
+    ]
+   },
+   {
+    "debut_s": 12.12,
+    "fin_s": 13.46,
+    "mots": [
+     {
+      "t": 12.24,
+      "texte": "Et"
+     },
+     {
+      "t": 12.32,
+      "texte": "ses"
+     },
+     {
+      "t": 12.42,
+      "texte": "concepteurs"
+     },
+     {
+      "t": 12.94,
+      "texte": "ne"
+     },
+     {
+      "t": 13.34,
+      "texte": "l'avaient"
+     }
+    ]
+   },
+   {
+    "debut_s": 13.46,
+    "fin_s": 14.883,
+    "mots": [
+     {
+      "t": 13.58,
+      "texte": "pas"
+     },
+     {
+      "t": 13.78,
+      "texte": "inventé"
+     },
+     {
+      "t": 14.22,
+      "texte": "pour"
+     },
+     {
+      "t": 14.36,
+      "texte": "ça."
+     }
+    ]
+   }
+  ],
+  "SC-05": [
+   {
+    "debut_s": 15.22,
+    "fin_s": 16.54,
+    "mots": [
+     {
+      "t": 15.34,
+      "texte": "Au"
+     },
+     {
+      "t": 15.48,
+      "texte": "milieu"
+     },
+     {
+      "t": 15.64,
+      "texte": "des"
+     },
+     {
+      "t": 15.86,
+      "texte": "années"
+     },
+     {
+      "t": 16.247,
+      "texte": "deux"
+     },
+     {
+      "t": 16.453,
+      "texte": "mille,"
+     }
+    ]
+   },
+   {
+    "debut_s": 16.54,
+    "fin_s": 17.7,
+    "mots": [
+     {
+      "t": 16.66,
+      "texte": "la"
+     },
+     {
+      "t": 16.72,
+      "texte": "distance"
+     },
+     {
+      "t": 17.02,
+      "texte": "n'est"
+     },
+     {
+      "t": 17.42,
+      "texte": "pas"
+     },
+     {
+      "t": 17.54,
+      "texte": "le"
+     },
+     {
+      "t": 17.68,
+      "texte": "seul"
+     }
+    ]
+   },
+   {
+    "debut_s": 17.7,
+    "fin_s": 18.64,
+    "mots": [
+     {
+      "t": 17.82,
+      "texte": "obstacle."
+     }
+    ]
+   },
+   {
+    "debut_s": 18.64,
+    "fin_s": 20.0,
+    "mots": [
+     {
+      "t": 18.76,
+      "texte": "Une"
+     },
+     {
+      "t": 18.88,
+      "texte": "enquête"
+     },
+     {
+      "t": 19.14,
+      "texte": "nationale,"
+     }
+    ]
+   },
+   {
+    "debut_s": 20.0,
+    "fin_s": 20.52,
+    "mots": [
+     {
+      "t": 20.12,
+      "texte": "FinAccess,"
+     }
+    ]
+   },
+   {
+    "debut_s": 20.52,
+    "fin_s": 21.15,
+    "mots": [
+     {
+      "t": 20.64,
+      "texte": "le"
+     },
+     {
+      "t": 20.74,
+      "texte": "mesure."
+     }
+    ]
+   }
+  ],
+  "SC-06": [
+   {
+    "debut_s": 21.26,
+    "fin_s": 24.83,
+    "mots": [
+     {
+      "t": 21.38,
+      "texte": "En"
+     },
+     {
+      "t": 21.44,
+      "texte": "2006,"
+     },
+     {
+      "t": 22.24,
+      "texte": "seuls"
+     },
+     {
+      "t": 22.52,
+      "texte": "26,7 %"
+     },
+     {
+      "t": 24.2,
+      "texte": "des"
+     },
+     {
+      "t": 24.44,
+      "texte": "adultes"
+     }
+    ]
+   },
+   {
+    "debut_s": 24.83,
+    "fin_s": 25.96,
+    "mots": [
+     {
+      "t": 24.95,
+      "texte": "kényans"
+     },
+     {
+      "t": 25.14,
+      "texte": "utilisent"
+     },
+     {
+      "t": 25.74,
+      "texte": "un"
+     },
+     {
+      "t": 25.82,
+      "texte": "service"
+     }
+    ]
+   },
+   {
+    "debut_s": 25.96,
+    "fin_s": 27.98,
+    "mots": [
+     {
+      "t": 26.08,
+      "texte": "financier"
+     },
+     {
+      "t": 26.62,
+      "texte": "formel,"
+     },
+     {
+      "t": 27.4,
+      "texte": "comme"
+     },
+     {
+      "t": 27.64,
+      "texte": "une"
+     },
+     {
+      "t": 27.78,
+      "texte": "banque"
+     }
+    ]
+   },
+   {
+    "debut_s": 27.98,
+    "fin_s": 28.517,
+    "mots": [
+     {
+      "t": 28.1,
+      "texte": "ou"
+     },
+     {
+      "t": 28.22,
+      "texte": "une"
+     },
+     {
+      "t": 28.34,
+      "texte": "assurance."
+     }
+    ]
+   }
+  ],
+  "SC-07": [
+   {
+    "debut_s": 28.567,
+    "fin_s": 30.84,
+    "mots": [
+     {
+      "t": 28.58,
+      "texte": "Ce"
+     },
+     {
+      "t": 29.48,
+      "texte": "manque"
+     },
+     {
+      "t": 29.7,
+      "texte": "intéresse"
+     },
+     {
+      "t": 30.28,
+      "texte": "un"
+     },
+     {
+      "t": 30.44,
+      "texte": "acteur"
+     },
+     {
+      "t": 30.72,
+      "texte": "venu"
+     }
+    ]
+   },
+   {
+    "debut_s": 30.84,
+    "fin_s": 31.58,
+    "mots": [
+     {
+      "t": 30.96,
+      "texte": "de"
+     },
+     {
+      "t": 31.06,
+      "texte": "loin :"
+     }
+    ]
+   },
+   {
+    "debut_s": 31.58,
+    "fin_s": 32.84,
+    "mots": [
+     {
+      "t": 31.7,
+      "texte": "le"
+     },
+     {
+      "t": 31.8,
+      "texte": "ministère"
+     },
+     {
+      "t": 32.22,
+      "texte": "britannique"
+     },
+     {
+      "t": 32.72,
+      "texte": "du"
+     }
+    ]
+   },
+   {
+    "debut_s": 32.84,
+    "fin_s": 34.56,
+    "mots": [
+     {
+      "t": 32.96,
+      "texte": "Développement"
+     },
+     {
+      "t": 33.52,
+      "texte": "international."
+     }
+    ]
+   },
+   {
+    "debut_s": 34.56,
+    "fin_s": 35.56,
+    "mots": [
+     {
+      "t": 34.68,
+      "texte": "Il"
+     },
+     {
+      "t": 34.9,
+      "texte": "cherche"
+     },
+     {
+      "t": 35.1,
+      "texte": "des"
+     },
+     {
+      "t": 35.28,
+      "texte": "entreprises"
+     }
+    ]
+   },
+   {
+    "debut_s": 35.56,
+    "fin_s": 37.16,
+    "mots": [
+     {
+      "t": 35.68,
+      "texte": "capables"
+     },
+     {
+      "t": 36.36,
+      "texte": "d'inventer"
+     },
+     {
+      "t": 36.82,
+      "texte": "des"
+     },
+     {
+      "t": 36.94,
+      "texte": "services"
+     }
+    ]
+   },
+   {
+    "debut_s": 37.16,
+    "fin_s": 38.3,
+    "mots": [
+     {
+      "t": 37.28,
+      "texte": "pour"
+     },
+     {
+      "t": 37.5,
+      "texte": "les"
+     },
+     {
+      "t": 37.6,
+      "texte": "personnes"
+     },
+     {
+      "t": 37.92,
+      "texte": "qui"
+     },
+     {
+      "t": 38.1,
+      "texte": "n'ont"
+     },
+     {
+      "t": 38.24,
+      "texte": "pas"
+     }
+    ]
+   },
+   {
+    "debut_s": 38.3,
+    "fin_s": 38.95,
+    "mots": [
+     {
+      "t": 38.42,
+      "texte": "de"
+     },
+     {
+      "t": 38.54,
+      "texte": "compte."
+     }
+    ]
+   }
+  ],
+  "SC-08": [
+   {
+    "debut_s": 39.14,
+    "fin_s": 40.66,
+    "mots": [
+     {
+      "t": 39.26,
+      "texte": "Selon"
+     },
+     {
+      "t": 39.54,
+      "texte": "Vodafone,"
+     },
+     {
+      "t": 40.28,
+      "texte": "l'entreprise"
+     }
+    ]
+   },
+   {
+    "debut_s": 40.66,
+    "fin_s": 42.36,
+    "mots": [
+     {
+      "t": 40.78,
+      "texte": "saisit"
+     },
+     {
+      "t": 41.34,
+      "texte": "l'occasion"
+     },
+     {
+      "t": 41.74,
+      "texte": "et"
+     },
+     {
+      "t": 42.04,
+      "texte": "obtient"
+     },
+     {
+      "t": 42.32,
+      "texte": "une"
+     }
+    ]
+   },
+   {
+    "debut_s": 42.36,
+    "fin_s": 43.183,
+    "mots": [
+     {
+      "t": 42.48,
+      "texte": "subvention."
+     }
+    ]
+   }
+  ],
+  "SC-09": [
+   {
+    "debut_s": 43.347,
+    "fin_s": 44.98,
+    "mots": [
+     {
+      "t": 43.467,
+      "texte": "Au"
+     },
+     {
+      "t": 43.953,
+      "texte": "Kenya,"
+     },
+     {
+      "t": 44.44,
+      "texte": "le"
+     },
+     {
+      "t": 44.52,
+      "texte": "projet"
+     },
+     {
+      "t": 44.78,
+      "texte": "se"
+     },
+     {
+      "t": 45.0,
+      "texte": "monte"
+     }
+    ]
+   },
+   {
+    "debut_s": 44.98,
+    "fin_s": 46.75,
+    "mots": [
+     {
+      "t": 45.1,
+      "texte": "avec"
+     },
+     {
+      "t": 45.3,
+      "texte": "l'opérateur"
+     },
+     {
+      "t": 45.82,
+      "texte": "Safaricom."
+     }
+    ]
+   }
+  ],
+  "SC-10": [
+   {
+    "debut_s": 46.92,
+    "fin_s": 47.68,
+    "mots": [
+     {
+      "t": 47.04,
+      "texte": "Ce"
+     },
+     {
+      "t": 47.26,
+      "texte": "qui"
+     },
+     {
+      "t": 47.38,
+      "texte": "suit,"
+     }
+    ]
+   },
+   {
+    "debut_s": 47.68,
+    "fin_s": 48.64,
+    "mots": [
+     {
+      "t": 47.8,
+      "texte": "on"
+     },
+     {
+      "t": 47.9,
+      "texte": "le"
+     },
+     {
+      "t": 47.98,
+      "texte": "connaît"
+     },
+     {
+      "t": 48.24,
+      "texte": "surtout"
+     },
+     {
+      "t": 48.42,
+      "texte": "par"
+     },
+     {
+      "t": 48.64,
+      "texte": "ceux"
+     }
+    ]
+   },
+   {
+    "debut_s": 48.64,
+    "fin_s": 49.6,
+    "mots": [
+     {
+      "t": 48.76,
+      "texte": "qui"
+     },
+     {
+      "t": 48.9,
+      "texte": "l'ont"
+     },
+     {
+      "t": 49.02,
+      "texte": "mené."
+     }
+    ]
+   },
+   {
+    "debut_s": 49.6,
+    "fin_s": 51.34,
+    "mots": [
+     {
+      "t": 49.72,
+      "texte": "Un"
+     },
+     {
+      "t": 49.84,
+      "texte": "article"
+     },
+     {
+      "t": 50.12,
+      "texte": "publié"
+     },
+     {
+      "t": 50.6,
+      "texte": "en"
+     },
+     {
+      "t": 50.7,
+      "texte": "2007"
+     },
+     {
+      "t": 51.2,
+      "texte": "par"
+     }
+    ]
+   },
+   {
+    "debut_s": 51.34,
+    "fin_s": 52.717,
+    "mots": [
+     {
+      "t": 51.46,
+      "texte": "deux"
+     },
+     {
+      "t": 51.64,
+      "texte": "responsables"
+     },
+     {
+      "t": 52.16,
+      "texte": "du"
+     },
+     {
+      "t": 52.3,
+      "texte": "projet."
+     }
+    ]
+   }
+  ],
+  "SC-11": [
+   {
+    "debut_s": 52.86,
+    "fin_s": 54.42,
+    "mots": [
+     {
+      "t": 52.98,
+      "texte": "Puis"
+     },
+     {
+      "t": 53.2,
+      "texte": "un"
+     },
+     {
+      "t": 53.32,
+      "texte": "texte"
+     },
+     {
+      "t": 53.6,
+      "texte": "de"
+     },
+     {
+      "t": 53.68,
+      "texte": "Michael"
+     },
+     {
+      "t": 53.88,
+      "texte": "Joseph,"
+     }
+    ]
+   },
+   {
+    "debut_s": 54.42,
+    "fin_s": 55.62,
+    "mots": [
+     {
+      "t": 54.54,
+      "texte": "ancien"
+     },
+     {
+      "t": 54.88,
+      "texte": "directeur"
+     },
+     {
+      "t": 55.32,
+      "texte": "général"
+     },
+     {
+      "t": 55.58,
+      "texte": "de"
+     }
+    ]
+   },
+   {
+    "debut_s": 55.62,
+    "fin_s": 57.44,
+    "mots": [
+     {
+      "t": 55.74,
+      "texte": "Safaricom,"
+     },
+     {
+      "t": 56.6,
+      "texte": "publié"
+     },
+     {
+      "t": 56.96,
+      "texte": "par"
+     },
+     {
+      "t": 57.08,
+      "texte": "Vodafone"
+     },
+     {
+      "t": 57.44,
+      "texte": "en"
+     }
+    ]
+   },
+   {
+    "debut_s": 57.44,
+    "fin_s": 58.15,
+    "mots": [
+     {
+      "t": 57.56,
+      "texte": "2017."
+     }
+    ]
+   }
+  ],
+  "SC-12": [
+   {
+    "debut_s": 58.34,
+    "fin_s": 59.6,
+    "mots": [
+     {
+      "t": 58.46,
+      "texte": "Selon"
+     },
+     {
+      "t": 58.94,
+      "texte": "ces"
+     },
+     {
+      "t": 59.06,
+      "texte": "récits,"
+     }
+    ]
+   },
+   {
+    "debut_s": 59.6,
+    "fin_s": 60.28,
+    "mots": [
+     {
+      "t": 59.72,
+      "texte": "il"
+     },
+     {
+      "t": 59.84,
+      "texte": "ne"
+     },
+     {
+      "t": 59.94,
+      "texte": "s'agit"
+     },
+     {
+      "t": 60.14,
+      "texte": "pas,"
+     }
+    ]
+   },
+   {
+    "debut_s": 60.28,
+    "fin_s": 62.38,
+    "mots": [
+     {
+      "t": 60.4,
+      "texte": "au"
+     },
+     {
+      "t": 60.62,
+      "texte": "départ,"
+     },
+     {
+      "t": 60.92,
+      "texte": "d'envoyer"
+     },
+     {
+      "t": 61.64,
+      "texte": "de"
+     },
+     {
+      "t": 61.72,
+      "texte": "l'argent."
+     }
+    ]
+   },
+   {
+    "debut_s": 62.38,
+    "fin_s": 63.28,
+    "mots": [
+     {
+      "t": 62.5,
+      "texte": "L'équipe"
+     },
+     {
+      "t": 62.82,
+      "texte": "travaille"
+     },
+     {
+      "t": 63.06,
+      "texte": "sur"
+     },
+     {
+      "t": 63.28,
+      "texte": "le"
+     }
+    ]
+   },
+   {
+    "debut_s": 63.28,
+    "fin_s": 64.4,
+    "mots": [
+     {
+      "t": 63.4,
+      "texte": "microcrédit :"
+     }
+    ]
+   },
+   {
+    "debut_s": 64.4,
+    "fin_s": 65.62,
+    "mots": [
+     {
+      "t": 64.52,
+      "texte": "verser"
+     },
+     {
+      "t": 64.92,
+      "texte": "de"
+     },
+     {
+      "t": 65.06,
+      "texte": "petits"
+     },
+     {
+      "t": 65.34,
+      "texte": "prêts"
+     },
+     {
+      "t": 65.6,
+      "texte": "par"
+     }
+    ]
+   },
+   {
+    "debut_s": 65.62,
+    "fin_s": 67.12,
+    "mots": [
+     {
+      "t": 65.74,
+      "texte": "téléphone,"
+     },
+     {
+      "t": 66.12,
+      "texte": "et"
+     },
+     {
+      "t": 66.44,
+      "texte": "les"
+     },
+     {
+      "t": 66.6,
+      "texte": "faire"
+     },
+     {
+      "t": 66.66,
+      "texte": "rembourser"
+     }
+    ]
+   },
+   {
+    "debut_s": 67.12,
+    "fin_s": 68.017,
+    "mots": [
+     {
+      "t": 67.24,
+      "texte": "de"
+     },
+     {
+      "t": 67.34,
+      "texte": "la"
+     },
+     {
+      "t": 67.44,
+      "texte": "même"
+     },
+     {
+      "t": 67.56,
+      "texte": "façon."
+     }
+    ]
+   }
+  ],
+  "SC-13": [
+   {
+    "debut_s": 68.2,
+    "fin_s": 69.46,
+    "mots": [
+     {
+      "t": 68.32,
+      "texte": "Le"
+     },
+     {
+      "t": 68.44,
+      "texte": "prototype"
+     },
+     {
+      "t": 68.7,
+      "texte": "est"
+     },
+     {
+      "t": 68.96,
+      "texte": "testé"
+     },
+     {
+      "t": 69.24,
+      "texte": "à"
+     },
+     {
+      "t": 69.42,
+      "texte": "partir"
+     }
+    ]
+   },
+   {
+    "debut_s": 69.46,
+    "fin_s": 72.2,
+    "mots": [
+     {
+      "t": 69.58,
+      "texte": "d'octobre"
+     },
+     {
+      "t": 70.24,
+      "texte": "2005,"
+     },
+     {
+      "t": 71.18,
+      "texte": "à"
+     },
+     {
+      "t": 71.26,
+      "texte": "Nairobi"
+     },
+     {
+      "t": 71.54,
+      "texte": "et"
+     },
+     {
+      "t": 71.92,
+      "texte": "à"
+     }
+    ]
+   },
+   {
+    "debut_s": 72.2,
+    "fin_s": 73.817,
+    "mots": [
+     {
+      "t": 72.32,
+      "texte": "Thika,"
+     },
+     {
+      "t": 72.62,
+      "texte": "au"
+     },
+     {
+      "t": 72.7,
+      "texte": "nord"
+     },
+     {
+      "t": 72.8,
+      "texte": "de"
+     },
+     {
+      "t": 72.92,
+      "texte": "la"
+     },
+     {
+      "t": 73.0,
+      "texte": "capitale."
+     }
+    ]
+   }
+  ],
+  "SC-14": [
+   {
+    "debut_s": 74.18,
+    "fin_s": 74.94,
+    "mots": [
+     {
+      "t": 74.3,
+      "texte": "Sur"
+     },
+     {
+      "t": 74.44,
+      "texte": "le"
+     },
+     {
+      "t": 74.56,
+      "texte": "terrain,"
+     }
+    ]
+   },
+   {
+    "debut_s": 74.94,
+    "fin_s": 76.88,
+    "mots": [
+     {
+      "t": 75.06,
+      "texte": "les"
+     },
+     {
+      "t": 75.18,
+      "texte": "clients"
+     },
+     {
+      "t": 75.42,
+      "texte": "font"
+     },
+     {
+      "t": 75.76,
+      "texte": "autre"
+     },
+     {
+      "t": 76.14,
+      "texte": "chose."
+     }
+    ]
+   },
+   {
+    "debut_s": 76.88,
+    "fin_s": 78.08,
+    "mots": [
+     {
+      "t": 77.0,
+      "texte": "D'après"
+     },
+     {
+      "t": 77.24,
+      "texte": "Michael"
+     },
+     {
+      "t": 77.52,
+      "texte": "Joseph,"
+     }
+    ]
+   },
+   {
+    "debut_s": 78.08,
+    "fin_s": 79.04,
+    "mots": [
+     {
+      "t": 78.2,
+      "texte": "ceux"
+     },
+     {
+      "t": 78.3,
+      "texte": "qui"
+     },
+     {
+      "t": 78.46,
+      "texte": "reçoivent"
+     },
+     {
+      "t": 78.78,
+      "texte": "un"
+     },
+     {
+      "t": 78.94,
+      "texte": "prêt"
+     }
+    ]
+   },
+   {
+    "debut_s": 79.04,
+    "fin_s": 80.4,
+    "mots": [
+     {
+      "t": 79.16,
+      "texte": "envoient"
+     },
+     {
+      "t": 79.64,
+      "texte": "l'argent"
+     },
+     {
+      "t": 79.98,
+      "texte": "à"
+     },
+     {
+      "t": 80.14,
+      "texte": "d'autres"
+     }
+    ]
+   },
+   {
+    "debut_s": 80.4,
+    "fin_s": 82.04,
+    "mots": [
+     {
+      "t": 80.52,
+      "texte": "personnes,"
+     },
+     {
+      "t": 81.24,
+      "texte": "parfois"
+     },
+     {
+      "t": 81.44,
+      "texte": "à"
+     },
+     {
+      "t": 81.6,
+      "texte": "des"
+     },
+     {
+      "t": 81.7,
+      "texte": "centaines"
+     }
+    ]
+   },
+   {
+    "debut_s": 82.04,
+    "fin_s": 83.04,
+    "mots": [
+     {
+      "t": 82.16,
+      "texte": "de"
+     },
+     {
+      "t": 82.3,
+      "texte": "kilomètres."
+     }
+    ]
+   },
+   {
+    "debut_s": 83.04,
+    "fin_s": 84.983,
+    "mots": [
+     {
+      "t": 83.16,
+      "texte": "Le"
+     },
+     {
+      "t": 83.34,
+      "texte": "portable"
+     },
+     {
+      "t": 83.6,
+      "texte": "devient"
+     },
+     {
+      "t": 84.16,
+      "texte": "un"
+     },
+     {
+      "t": 84.8,
+      "texte": "coursier."
+     }
+    ]
+   }
+  ],
+  "SC-15": [
+   {
+    "debut_s": 85.12,
+    "fin_s": 86.94,
+    "mots": [
+     {
+      "t": 85.24,
+      "texte": "Plutôt"
+     },
+     {
+      "t": 85.56,
+      "texte": "que"
+     },
+     {
+      "t": 85.64,
+      "texte": "de"
+     },
+     {
+      "t": 85.74,
+      "texte": "corriger"
+     },
+     {
+      "t": 86.16,
+      "texte": "cet"
+     },
+     {
+      "t": 86.38,
+      "texte": "usage,"
+     }
+    ]
+   },
+   {
+    "debut_s": 86.94,
+    "fin_s": 88.34,
+    "mots": [
+     {
+      "t": 87.06,
+      "texte": "l'équipe"
+     },
+     {
+      "t": 87.36,
+      "texte": "décide"
+     },
+     {
+      "t": 87.64,
+      "texte": "de"
+     },
+     {
+      "t": 87.76,
+      "texte": "le"
+     },
+     {
+      "t": 87.86,
+      "texte": "suivre."
+     }
+    ]
+   },
+   {
+    "debut_s": 88.34,
+    "fin_s": 89.52,
+    "mots": [
+     {
+      "t": 88.46,
+      "texte": "« Alors"
+     },
+     {
+      "t": 88.94,
+      "texte": "nous"
+     },
+     {
+      "t": 89.04,
+      "texte": "avons"
+     },
+     {
+      "t": 89.26,
+      "texte": "pris"
+     },
+     {
+      "t": 89.5,
+      "texte": "un"
+     }
+    ]
+   },
+   {
+    "debut_s": 89.52,
+    "fin_s": 91.117,
+    "mots": [
+     {
+      "t": 89.64,
+      "texte": "risque »,"
+     },
+     {
+      "t": 90.22,
+      "texte": "raconte-t-il."
+     }
+    ]
+   }
+  ],
+  "SC-16": [
+   {
+    "debut_s": 91.4,
+    "fin_s": 92.42,
+    "mots": [
+     {
+      "t": 91.52,
+      "texte": "Le"
+     },
+     {
+      "t": 91.64,
+      "texte": "système"
+     },
+     {
+      "t": 91.94,
+      "texte": "de"
+     },
+     {
+      "t": 92.25,
+      "texte": "prêts"
+     },
+     {
+      "t": 92.34,
+      "texte": "est"
+     }
+    ]
+   },
+   {
+    "debut_s": 92.42,
+    "fin_s": 93.9,
+    "mots": [
+     {
+      "t": 92.54,
+      "texte": "reconstruit"
+     },
+     {
+      "t": 93.2,
+      "texte": "autour"
+     },
+     {
+      "t": 93.42,
+      "texte": "d'une"
+     },
+     {
+      "t": 93.72,
+      "texte": "seule"
+     }
+    ]
+   },
+   {
+    "debut_s": 93.9,
+    "fin_s": 94.7,
+    "mots": [
+     {
+      "t": 94.02,
+      "texte": "fonction :"
+     }
+    ]
+   },
+   {
+    "debut_s": 94.7,
+    "fin_s": 96.26,
+    "mots": [
+     {
+      "t": 94.82,
+      "texte": "envoyer"
+     },
+     {
+      "t": 95.24,
+      "texte": "de"
+     },
+     {
+      "t": 95.34,
+      "texte": "l'argent"
+     },
+     {
+      "t": 95.64,
+      "texte": "d'un"
+     },
+     {
+      "t": 96.04,
+      "texte": "téléphone"
+     }
+    ]
+   },
+   {
+    "debut_s": 96.26,
+    "fin_s": 97.417,
+    "mots": [
+     {
+      "t": 96.38,
+      "texte": "à"
+     },
+     {
+      "t": 96.82,
+      "texte": "un"
+     },
+     {
+      "t": 96.98,
+      "texte": "autre."
+     }
+    ]
+   }
+  ],
+  "SC-17": [
+   {
+    "debut_s": 97.6,
+    "fin_s": 99.4,
+    "mots": [
+     {
+      "t": 97.72,
+      "texte": "Reste"
+     },
+     {
+      "t": 98.0,
+      "texte": "un"
+     },
+     {
+      "t": 98.16,
+      "texte": "problème"
+     },
+     {
+      "t": 98.38,
+      "texte": "très"
+     },
+     {
+      "t": 98.7,
+      "texte": "concret :"
+     }
+    ]
+   },
+   {
+    "debut_s": 99.4,
+    "fin_s": 100.56,
+    "mots": [
+     {
+      "t": 99.52,
+      "texte": "comment"
+     },
+     {
+      "t": 99.76,
+      "texte": "faire"
+     },
+     {
+      "t": 100.04,
+      "texte": "entrer"
+     },
+     {
+      "t": 100.3,
+      "texte": "des"
+     },
+     {
+      "t": 100.44,
+      "texte": "billets"
+     }
+    ]
+   },
+   {
+    "debut_s": 100.56,
+    "fin_s": 101.36,
+    "mots": [
+     {
+      "t": 100.68,
+      "texte": "dans"
+     },
+     {
+      "t": 100.92,
+      "texte": "un"
+     },
+     {
+      "t": 101.14,
+      "texte": "téléphone,"
+     }
+    ]
+   },
+   {
+    "debut_s": 101.36,
+    "fin_s": 103.3,
+    "mots": [
+     {
+      "t": 101.48,
+      "texte": "et"
+     },
+     {
+      "t": 102.02,
+      "texte": "les"
+     },
+     {
+      "t": 102.18,
+      "texte": "en"
+     },
+     {
+      "t": 102.3,
+      "texte": "faire"
+     },
+     {
+      "t": 102.42,
+      "texte": "sortir ?"
+     }
+    ]
+   },
+   {
+    "debut_s": 103.3,
+    "fin_s": 104.36,
+    "mots": [
+     {
+      "t": 103.42,
+      "texte": "La"
+     },
+     {
+      "t": 103.58,
+      "texte": "réponse"
+     },
+     {
+      "t": 103.8,
+      "texte": "passe"
+     },
+     {
+      "t": 104.16,
+      "texte": "par"
+     },
+     {
+      "t": 104.36,
+      "texte": "des"
+     }
+    ]
+   },
+   {
+    "debut_s": 104.36,
+    "fin_s": 105.05,
+    "mots": [
+     {
+      "t": 104.48,
+      "texte": "commerçants."
+     }
+    ]
+   }
+  ],
+  "SC-18": [
+   {
+    "debut_s": 105.16,
+    "fin_s": 106.68,
+    "mots": [
+     {
+      "t": 105.28,
+      "texte": "Le"
+     },
+     {
+      "t": 105.48,
+      "texte": "client"
+     },
+     {
+      "t": 105.72,
+      "texte": "dépose"
+     },
+     {
+      "t": 106.1,
+      "texte": "ses"
+     },
+     {
+      "t": 106.3,
+      "texte": "espèces"
+     },
+     {
+      "t": 106.64,
+      "texte": "au"
+     }
+    ]
+   },
+   {
+    "debut_s": 106.68,
+    "fin_s": 107.317,
+    "mots": [
+     {
+      "t": 106.8,
+      "texte": "comptoir."
+     }
+    ]
+   }
+  ],
+  "SC-19": [
+   {
+    "debut_s": 107.42,
+    "fin_s": 108.54,
+    "mots": [
+     {
+      "t": 107.54,
+      "texte": "Quelques"
+     },
+     {
+      "t": 107.76,
+      "texte": "SMS"
+     },
+     {
+      "t": 108.04,
+      "texte": "plus"
+     },
+     {
+      "t": 108.3,
+      "texte": "tard,"
+     }
+    ]
+   },
+   {
+    "debut_s": 108.54,
+    "fin_s": 109.4,
+    "mots": [
+     {
+      "t": 108.66,
+      "texte": "la"
+     },
+     {
+      "t": 108.74,
+      "texte": "somme"
+     },
+     {
+      "t": 108.9,
+      "texte": "est"
+     },
+     {
+      "t": 109.0,
+      "texte": "devenue"
+     },
+     {
+      "t": 109.26,
+      "texte": "de"
+     },
+     {
+      "t": 109.42,
+      "texte": "la"
+     }
+    ]
+   },
+   {
+    "debut_s": 109.4,
+    "fin_s": 111.08,
+    "mots": [
+     {
+      "t": 109.52,
+      "texte": "monnaie"
+     },
+     {
+      "t": 109.86,
+      "texte": "électronique,"
+     },
+     {
+      "t": 110.54,
+      "texte": "stockée"
+     },
+     {
+      "t": 111.04,
+      "texte": "sur"
+     }
+    ]
+   },
+   {
+    "debut_s": 111.08,
+    "fin_s": 112.0,
+    "mots": [
+     {
+      "t": 111.2,
+      "texte": "sa"
+     },
+     {
+      "t": 111.34,
+      "texte": "carte"
+     },
+     {
+      "t": 111.52,
+      "texte": "SIM."
+     }
+    ]
+   },
+   {
+    "debut_s": 112.0,
+    "fin_s": 112.717,
+    "mots": [
+     {
+      "t": 112.12,
+      "texte": "Il"
+     },
+     {
+      "t": 112.34,
+      "texte": "l'envoie."
+     }
+    ]
+   }
+  ],
+  "SC-20": [
+   {
+    "debut_s": 112.767,
+    "fin_s": 114.86,
+    "mots": [
+     {
+      "t": 112.78,
+      "texte": "Plus"
+     },
+     {
+      "t": 113.38,
+      "texte": "loin,"
+     },
+     {
+      "t": 113.96,
+      "texte": "le"
+     },
+     {
+      "t": 114.04,
+      "texte": "destinataire"
+     },
+     {
+      "t": 114.66,
+      "texte": "retire"
+     }
+    ]
+   },
+   {
+    "debut_s": 114.86,
+    "fin_s": 116.14,
+    "mots": [
+     {
+      "t": 114.98,
+      "texte": "les"
+     },
+     {
+      "t": 115.16,
+      "texte": "billets"
+     },
+     {
+      "t": 115.4,
+      "texte": "chez"
+     },
+     {
+      "t": 115.56,
+      "texte": "un"
+     },
+     {
+      "t": 115.76,
+      "texte": "commerçant"
+     },
+     {
+      "t": 116.14,
+      "texte": "de"
+     }
+    ]
+   },
+   {
+    "debut_s": 116.14,
+    "fin_s": 117.05,
+    "mots": [
+     {
+      "t": 116.26,
+      "texte": "son"
+     },
+     {
+      "t": 116.38,
+      "texte": "quartier."
+     }
+    ]
+   }
+  ],
+  "SC-21": [
+   {
+    "debut_s": 117.36,
+    "fin_s": 119.08,
+    "mots": [
+     {
+      "t": 117.48,
+      "texte": "Ces"
+     },
+     {
+      "t": 117.62,
+      "texte": "agents,"
+     },
+     {
+      "t": 118.12,
+      "texte": "raconte"
+     },
+     {
+      "t": 118.4,
+      "texte": "Vodafone,"
+     }
+    ]
+   },
+   {
+    "debut_s": 119.08,
+    "fin_s": 120.24,
+    "mots": [
+     {
+      "t": 119.2,
+      "texte": "sont"
+     },
+     {
+      "t": 119.3,
+      "texte": "souvent"
+     },
+     {
+      "t": 119.6,
+      "texte": "de"
+     },
+     {
+      "t": 119.72,
+      "texte": "petites"
+     },
+     {
+      "t": 120.02,
+      "texte": "boutiques"
+     }
+    ]
+   },
+   {
+    "debut_s": 120.24,
+    "fin_s": 121.72,
+    "mots": [
+     {
+      "t": 120.36,
+      "texte": "familiales,"
+     },
+     {
+      "t": 121.2,
+      "texte": "plus"
+     },
+     {
+      "t": 121.51,
+      "texte": "habituées"
+     },
+     {
+      "t": 121.72,
+      "texte": "à"
+     }
+    ]
+   },
+   {
+    "debut_s": 121.72,
+    "fin_s": 123.0,
+    "mots": [
+     {
+      "t": 121.84,
+      "texte": "vendre"
+     },
+     {
+      "t": 122.26,
+      "texte": "des"
+     },
+     {
+      "t": 122.38,
+      "texte": "marchandises"
+     },
+     {
+      "t": 122.92,
+      "texte": "qu'à"
+     }
+    ]
+   },
+   {
+    "debut_s": 123.0,
+    "fin_s": 124.08,
+    "mots": [
+     {
+      "t": 123.12,
+      "texte": "manipuler"
+     },
+     {
+      "t": 123.66,
+      "texte": "l'argent"
+     },
+     {
+      "t": 123.96,
+      "texte": "de"
+     },
+     {
+      "t": 124.1,
+      "texte": "leurs"
+     }
+    ]
+   },
+   {
+    "debut_s": 124.08,
+    "fin_s": 125.017,
+    "mots": [
+     {
+      "t": 124.2,
+      "texte": "clients."
+     }
+    ]
+   }
+  ],
+  "SC-22": [
+   {
+    "debut_s": 125.56,
+    "fin_s": 126.82,
+    "mots": [
+     {
+      "t": 125.68,
+      "texte": "Un"
+     },
+     {
+      "t": 125.76,
+      "texte": "opérateur"
+     },
+     {
+      "t": 126.16,
+      "texte": "de"
+     },
+     {
+      "t": 126.34,
+      "texte": "téléphonie"
+     },
+     {
+      "t": 126.8,
+      "texte": "qui"
+     }
+    ]
+   },
+   {
+    "debut_s": 126.82,
+    "fin_s": 128.16,
+    "mots": [
+     {
+      "t": 126.94,
+      "texte": "fait"
+     },
+     {
+      "t": 127.06,
+      "texte": "circuler"
+     },
+     {
+      "t": 127.54,
+      "texte": "de"
+     },
+     {
+      "t": 127.64,
+      "texte": "l'argent :"
+     }
+    ]
+   },
+   {
+    "debut_s": 128.16,
+    "fin_s": 129.12,
+    "mots": [
+     {
+      "t": 128.28,
+      "texte": "est-ce"
+     },
+     {
+      "t": 128.54,
+      "texte": "encore"
+     },
+     {
+      "t": 128.72,
+      "texte": "du"
+     },
+     {
+      "t": 128.9,
+      "texte": "téléphone,"
+     }
+    ]
+   },
+   {
+    "debut_s": 129.12,
+    "fin_s": 130.55,
+    "mots": [
+     {
+      "t": 129.24,
+      "texte": "ou"
+     },
+     {
+      "t": 129.66,
+      "texte": "déjà"
+     },
+     {
+      "t": 129.88,
+      "texte": "de"
+     },
+     {
+      "t": 129.98,
+      "texte": "la"
+     },
+     {
+      "t": 130.08,
+      "texte": "banque ?"
+     }
+    ]
+   }
+  ],
+  "SC-23": [
+   {
+    "debut_s": 130.74,
+    "fin_s": 131.62,
+    "mots": [
+     {
+      "t": 130.86,
+      "texte": "Pour"
+     },
+     {
+      "t": 131.18,
+      "texte": "des"
+     },
+     {
+      "t": 131.34,
+      "texte": "banques,"
+     }
+    ]
+   },
+   {
+    "debut_s": 131.62,
+    "fin_s": 132.72,
+    "mots": [
+     {
+      "t": 131.74,
+      "texte": "la"
+     },
+     {
+      "t": 131.8,
+      "texte": "réponse"
+     },
+     {
+      "t": 132.0,
+      "texte": "est"
+     },
+     {
+      "t": 132.18,
+      "texte": "claire."
+     }
+    ]
+   },
+   {
+    "debut_s": 132.72,
+    "fin_s": 134.14,
+    "mots": [
+     {
+      "t": 132.84,
+      "texte": "Selon"
+     },
+     {
+      "t": 133.473,
+      "texte": "Agence"
+     },
+     {
+      "t": 133.867,
+      "texte": "Ecofin,"
+     }
+    ]
+   },
+   {
+    "debut_s": 134.14,
+    "fin_s": 135.38,
+    "mots": [
+     {
+      "t": 134.26,
+      "texte": "elles"
+     },
+     {
+      "t": 134.38,
+      "texte": "y"
+     },
+     {
+      "t": 134.5,
+      "texte": "voient"
+     },
+     {
+      "t": 134.64,
+      "texte": "une"
+     },
+     {
+      "t": 134.82,
+      "texte": "incursion"
+     },
+     {
+      "t": 135.36,
+      "texte": "dans"
+     }
+    ]
+   },
+   {
+    "debut_s": 135.38,
+    "fin_s": 136.16,
+    "mots": [
+     {
+      "t": 135.5,
+      "texte": "leur"
+     },
+     {
+      "t": 135.62,
+      "texte": "métier :"
+     }
+    ]
+   },
+   {
+    "debut_s": 136.16,
+    "fin_s": 137.56,
+    "mots": [
+     {
+      "t": 136.28,
+      "texte": "un"
+     },
+     {
+      "t": 136.4,
+      "texte": "opérateur"
+     },
+     {
+      "t": 136.74,
+      "texte": "ne"
+     },
+     {
+      "t": 136.92,
+      "texte": "peut"
+     },
+     {
+      "t": 137.06,
+      "texte": "pas"
+     },
+     {
+      "t": 137.22,
+      "texte": "exercer"
+     }
+    ]
+   },
+   {
+    "debut_s": 137.56,
+    "fin_s": 138.68,
+    "mots": [
+     {
+      "t": 137.68,
+      "texte": "une"
+     },
+     {
+      "t": 137.82,
+      "texte": "activité"
+     },
+     {
+      "t": 138.2,
+      "texte": "bancaire"
+     },
+     {
+      "t": 138.6,
+      "texte": "sans"
+     }
+    ]
+   },
+   {
+    "debut_s": 138.68,
+    "fin_s": 139.35,
+    "mots": [
+     {
+      "t": 138.8,
+      "texte": "licence."
+     }
+    ]
+   }
+  ],
+  "SC-24": [
+   {
+    "debut_s": 139.62,
+    "fin_s": 140.86,
+    "mots": [
+     {
+      "t": 139.74,
+      "texte": "C'est"
+     },
+     {
+      "t": 139.98,
+      "texte": "à"
+     },
+     {
+      "t": 140.08,
+      "texte": "la"
+     },
+     {
+      "t": 140.16,
+      "texte": "Banque"
+     },
+     {
+      "t": 140.38,
+      "texte": "centrale"
+     },
+     {
+      "t": 140.74,
+      "texte": "du"
+     }
+    ]
+   },
+   {
+    "debut_s": 140.86,
+    "fin_s": 142.017,
+    "mots": [
+     {
+      "t": 140.98,
+      "texte": "Kenya"
+     },
+     {
+      "t": 141.12,
+      "texte": "de"
+     },
+     {
+      "t": 141.36,
+      "texte": "trancher."
+     }
+    ]
+   }
+  ],
+  "SC-25": [
+   {
+    "debut_s": 142.26,
+    "fin_s": 143.64,
+    "mots": [
+     {
+      "t": 142.38,
+      "texte": "Toujours"
+     },
+     {
+      "t": 142.7,
+      "texte": "selon"
+     },
+     {
+      "t": 142.94,
+      "texte": "cette"
+     },
+     {
+      "t": 143.12,
+      "texte": "agence,"
+     }
+    ]
+   },
+   {
+    "debut_s": 143.64,
+    "fin_s": 144.6,
+    "mots": [
+     {
+      "t": 143.76,
+      "texte": "elle"
+     },
+     {
+      "t": 143.86,
+      "texte": "donne"
+     },
+     {
+      "t": 144.06,
+      "texte": "son"
+     },
+     {
+      "t": 144.22,
+      "texte": "feu"
+     },
+     {
+      "t": 144.38,
+      "texte": "vert,"
+     }
+    ]
+   },
+   {
+    "debut_s": 144.6,
+    "fin_s": 145.32,
+    "mots": [
+     {
+      "t": 144.72,
+      "texte": "mais"
+     },
+     {
+      "t": 144.8,
+      "texte": "sous"
+     }
+    ]
+   },
+   {
+    "debut_s": 145.32,
+    "fin_s": 145.78,
+    "mots": [
+     {
+      "t": 145.44,
+      "texte": "conditions."
+     }
+    ]
+   },
+   {
+    "debut_s": 145.78,
+    "fin_s": 147.1,
+    "mots": [
+     {
+      "t": 145.9,
+      "texte": "Un"
+     },
+     {
+      "t": 146.0,
+      "texte": "plafond"
+     },
+     {
+      "t": 146.28,
+      "texte": "de"
+     },
+     {
+      "t": 146.4,
+      "texte": "dépôt"
+     },
+     {
+      "t": 146.64,
+      "texte": "contre"
+     },
+     {
+      "t": 147.06,
+      "texte": "le"
+     }
+    ]
+   },
+   {
+    "debut_s": 147.1,
+    "fin_s": 148.52,
+    "mots": [
+     {
+      "t": 147.22,
+      "texte": "blanchiment,"
+     },
+     {
+      "t": 147.98,
+      "texte": "la"
+     },
+     {
+      "t": 148.14,
+      "texte": "protection"
+     },
+     {
+      "t": 148.42,
+      "texte": "des"
+     }
+    ]
+   },
+   {
+    "debut_s": 148.52,
+    "fin_s": 150.66,
+    "mots": [
+     {
+      "t": 148.64,
+      "texte": "clients,"
+     },
+     {
+      "t": 149.34,
+      "texte": "la"
+     },
+     {
+      "t": 149.4,
+      "texte": "sécurité"
+     },
+     {
+      "t": 149.8,
+      "texte": "des"
+     },
+     {
+      "t": 150.1,
+      "texte": "agents."
+     }
+    ]
+   },
+   {
+    "debut_s": 150.66,
+    "fin_s": 152.0,
+    "mots": [
+     {
+      "t": 150.78,
+      "texte": "Et"
+     },
+     {
+      "t": 150.88,
+      "texte": "chaque"
+     },
+     {
+      "t": 151.16,
+      "texte": "client"
+     },
+     {
+      "t": 151.54,
+      "texte": "doit"
+     },
+     {
+      "t": 151.84,
+      "texte": "être"
+     }
+    ]
+   },
+   {
+    "debut_s": 152.0,
+    "fin_s": 152.883,
+    "mots": [
+     {
+      "t": 152.12,
+      "texte": "enregistré."
+     }
+    ]
+   }
+  ],
+  "SC-26": [
+   {
+    "debut_s": 153.04,
+    "fin_s": 155.983,
+    "mots": [
+     {
+      "t": 153.16,
+      "texte": "M-Pesa"
+     },
+     {
+      "t": 154.12,
+      "texte": "est"
+     },
+     {
+      "t": 154.52,
+      "texte": "lancé"
+     },
+     {
+      "t": 154.68,
+      "texte": "en"
+     },
+     {
+      "t": 154.94,
+      "texte": "mars"
+     },
+     {
+      "t": 155.12,
+      "texte": "2007."
+     }
+    ]
+   }
+  ],
+  "SC-27": [
+   {
+    "debut_s": 156.32,
+    "fin_s": 157.4,
+    "mots": [
+     {
+      "t": 156.44,
+      "texte": "Mais"
+     },
+     {
+      "t": 156.56,
+      "texte": "la"
+     },
+     {
+      "t": 156.68,
+      "texte": "question"
+     },
+     {
+      "t": 156.94,
+      "texte": "de"
+     },
+     {
+      "t": 157.08,
+      "texte": "départ,"
+     }
+    ]
+   },
+   {
+    "debut_s": 157.4,
+    "fin_s": 159.417,
+    "mots": [
+     {
+      "t": 157.52,
+      "texte": "elle,"
+     },
+     {
+      "t": 157.8,
+      "texte": "ne"
+     },
+     {
+      "t": 158.12,
+      "texte": "disparaîtra"
+     },
+     {
+      "t": 158.72,
+      "texte": "pas."
+     }
+    ]
+   }
+  ],
+  "SC-28": [
+   {
+    "debut_s": 159.84,
+    "fin_s": 161.8,
+    "mots": [
+     {
+      "t": 159.96,
+      "texte": "Vodafone"
+     },
+     {
+      "t": 160.5,
+      "texte": "annonce"
+     },
+     {
+      "t": 161.095,
+      "texte": "1,2 million"
+     }
+    ]
+   },
+   {
+    "debut_s": 161.8,
+    "fin_s": 163.08,
+    "mots": [
+     {
+      "t": 161.92,
+      "texte": "d'utilisateurs"
+     },
+     {
+      "t": 162.58,
+      "texte": "à"
+     },
+     {
+      "t": 162.74,
+      "texte": "la"
+     },
+     {
+      "t": 162.8,
+      "texte": "fin"
+     },
+     {
+      "t": 162.98,
+      "texte": "de"
+     },
+     {
+      "t": 163.1,
+      "texte": "la"
+     }
+    ]
+   },
+   {
+    "debut_s": 163.08,
+    "fin_s": 163.85,
+    "mots": [
+     {
+      "t": 163.2,
+      "texte": "première"
+     },
+     {
+      "t": 163.38,
+      "texte": "année."
+     }
+    ]
+   }
+  ],
+  "SC-29": [
+   {
+    "debut_s": 164.0,
+    "fin_s": 165.06,
+    "mots": [
+     {
+      "t": 164.12,
+      "texte": "En"
+     },
+     {
+      "t": 164.22,
+      "texte": "2022,"
+     }
+    ]
+   },
+   {
+    "debut_s": 165.06,
+    "fin_s": 166.255,
+    "mots": [
+     {
+      "t": 165.18,
+      "texte": "l'entreprise"
+     },
+     {
+      "t": 165.52,
+      "texte": "en"
+     },
+     {
+      "t": 165.64,
+      "texte": "revendique"
+     },
+     {
+      "t": 165.98,
+      "texte": "plus"
+     },
+     {
+      "t": 166.14,
+      "texte": "de"
+     }
+    ]
+   },
+   {
+    "debut_s": 166.255,
+    "fin_s": 168.52,
+    "mots": [
+     {
+      "t": 166.375,
+      "texte": "51 millions,"
+     },
+     {
+      "t": 167.51,
+      "texte": "servis"
+     },
+     {
+      "t": 167.84,
+      "texte": "par"
+     },
+     {
+      "t": 168.175,
+      "texte": "600 000"
+     }
+    ]
+   },
+   {
+    "debut_s": 168.52,
+    "fin_s": 170.14,
+    "mots": [
+     {
+      "t": 168.64,
+      "texte": "agents,"
+     },
+     {
+      "t": 168.9,
+      "texte": "dans"
+     },
+     {
+      "t": 169.49,
+      "texte": "sept"
+     },
+     {
+      "t": 169.68,
+      "texte": "pays."
+     }
+    ]
+   },
+   {
+    "debut_s": 170.14,
+    "fin_s": 171.1,
+    "mots": [
+     {
+      "t": 170.26,
+      "texte": "Parmi"
+     },
+     {
+      "t": 170.68,
+      "texte": "eux,"
+     },
+     {
+      "t": 170.78,
+      "texte": "la"
+     },
+     {
+      "t": 171.02,
+      "texte": "République"
+     }
+    ]
+   },
+   {
+    "debut_s": 171.1,
+    "fin_s": 172.517,
+    "mots": [
+     {
+      "t": 171.22,
+      "texte": "démocratique"
+     },
+     {
+      "t": 171.82,
+      "texte": "du"
+     },
+     {
+      "t": 171.96,
+      "texte": "Congo."
+     }
+    ]
+   }
+  ],
+  "SC-30": [
+   {
+    "debut_s": 172.88,
+    "fin_s": 174.46,
+    "mots": [
+     {
+      "t": 173.0,
+      "texte": "Ce"
+     },
+     {
+      "t": 173.22,
+      "texte": "sont"
+     },
+     {
+      "t": 173.32,
+      "texte": "les"
+     },
+     {
+      "t": 173.44,
+      "texte": "chiffres"
+     },
+     {
+      "t": 173.62,
+      "texte": "de"
+     },
+     {
+      "t": 173.76,
+      "texte": "Vodafone."
+     }
+    ]
+   },
+   {
+    "debut_s": 174.46,
+    "fin_s": 175.72,
+    "mots": [
+     {
+      "t": 174.58,
+      "texte": "Ils"
+     },
+     {
+      "t": 174.74,
+      "texte": "disent"
+     },
+     {
+      "t": 174.92,
+      "texte": "combien"
+     },
+     {
+      "t": 175.28,
+      "texte": "de"
+     },
+     {
+      "t": 175.44,
+      "texte": "clients"
+     },
+     {
+      "t": 175.68,
+      "texte": "le"
+     }
+    ]
+   },
+   {
+    "debut_s": 175.72,
+    "fin_s": 176.78,
+    "mots": [
+     {
+      "t": 175.84,
+      "texte": "service"
+     },
+     {
+      "t": 176.06,
+      "texte": "a"
+     },
+     {
+      "t": 176.57,
+      "texte": "gagnés."
+     }
+    ]
+   },
+   {
+    "debut_s": 176.78,
+    "fin_s": 177.72,
+    "mots": [
+     {
+      "t": 176.9,
+      "texte": "Pas"
+     },
+     {
+      "t": 177.14,
+      "texte": "ce"
+     },
+     {
+      "t": 177.24,
+      "texte": "qui"
+     },
+     {
+      "t": 177.3,
+      "texte": "a"
+     },
+     {
+      "t": 177.38,
+      "texte": "changé"
+     },
+     {
+      "t": 177.62,
+      "texte": "pour"
+     }
+    ]
+   },
+   {
+    "debut_s": 177.72,
+    "fin_s": 178.283,
+    "mots": [
+     {
+      "t": 177.84,
+      "texte": "eux."
+     }
+    ]
+   }
+  ],
+  "SC-31": [
+   {
+    "debut_s": 178.6,
+    "fin_s": 179.95,
+    "mots": [
+     {
+      "t": 178.72,
+      "texte": "Revenons"
+     },
+     {
+      "t": 179.1,
+      "texte": "à"
+     },
+     {
+      "t": 179.22,
+      "texte": "l'enquête"
+     }
+    ]
+   },
+   {
+    "debut_s": 179.95,
+    "fin_s": 180.52,
+    "mots": [
+     {
+      "t": 180.07,
+      "texte": "FinAccess."
+     }
+    ]
+   },
+   {
+    "debut_s": 180.52,
+    "fin_s": 183.98,
+    "mots": [
+     {
+      "t": 180.64,
+      "texte": "En"
+     },
+     {
+      "t": 180.78,
+      "texte": "2019,"
+     },
+     {
+      "t": 181.685,
+      "texte": "82,9 %"
+     },
+     {
+      "t": 183.54,
+      "texte": "des"
+     },
+     {
+      "t": 183.7,
+      "texte": "adultes"
+     }
+    ]
+   },
+   {
+    "debut_s": 183.98,
+    "fin_s": 185.42,
+    "mots": [
+     {
+      "t": 184.1,
+      "texte": "utilisent"
+     },
+     {
+      "t": 184.66,
+      "texte": "un"
+     },
+     {
+      "t": 184.78,
+      "texte": "service"
+     },
+     {
+      "t": 185.06,
+      "texte": "financier"
+     }
+    ]
+   },
+   {
+    "debut_s": 185.42,
+    "fin_s": 186.083,
+    "mots": [
+     {
+      "t": 185.54,
+      "texte": "formel."
+     }
+    ]
+   }
+  ],
+  "SC-32": [
+   {
+    "debut_s": 186.26,
+    "fin_s": 187.32,
+    "mots": [
+     {
+      "t": 186.38,
+      "texte": "Mais"
+     },
+     {
+      "t": 186.52,
+      "texte": "l'argent"
+     },
+     {
+      "t": 186.86,
+      "texte": "mobile"
+     },
+     {
+      "t": 187.14,
+      "texte": "y"
+     },
+     {
+      "t": 187.36,
+      "texte": "est"
+     }
+    ]
+   },
+   {
+    "debut_s": 187.32,
+    "fin_s": 188.46,
+    "mots": [
+     {
+      "t": 187.44,
+      "texte": "lui-même"
+     },
+     {
+      "t": 187.9,
+      "texte": "compté"
+     },
+     {
+      "t": 188.24,
+      "texte": "comme"
+     },
+     {
+      "t": 188.38,
+      "texte": "de"
+     },
+     {
+      "t": 188.48,
+      "texte": "la"
+     }
+    ]
+   },
+   {
+    "debut_s": 188.46,
+    "fin_s": 189.08,
+    "mots": [
+     {
+      "t": 188.58,
+      "texte": "finance"
+     }
+    ]
+   },
+   {
+    "debut_s": 189.08,
+    "fin_s": 189.54,
+    "mots": [
+     {
+      "t": 189.2,
+      "texte": "formelle."
+     }
+    ]
+   },
+   {
+    "debut_s": 189.54,
+    "fin_s": 190.86,
+    "mots": [
+     {
+      "t": 189.66,
+      "texte": "Cette"
+     },
+     {
+      "t": 189.92,
+      "texte": "courbe"
+     },
+     {
+      "t": 190.22,
+      "texte": "ne"
+     },
+     {
+      "t": 190.42,
+      "texte": "dit"
+     },
+     {
+      "t": 190.58,
+      "texte": "donc"
+     },
+     {
+      "t": 190.74,
+      "texte": "pas"
+     }
+    ]
+   },
+   {
+    "debut_s": 190.86,
+    "fin_s": 192.62,
+    "mots": [
+     {
+      "t": 190.98,
+      "texte": "ce"
+     },
+     {
+      "t": 191.1,
+      "texte": "que"
+     },
+     {
+      "t": 191.353,
+      "texte": "M-Pesa"
+     },
+     {
+      "t": 191.7,
+      "texte": "a"
+     },
+     {
+      "t": 191.9,
+      "texte": "changé"
+     },
+     {
+      "t": 192.48,
+      "texte": "dans"
+     }
+    ]
+   },
+   {
+    "debut_s": 192.62,
+    "fin_s": 193.417,
+    "mots": [
+     {
+      "t": 192.74,
+      "texte": "la"
+     },
+     {
+      "t": 192.84,
+      "texte": "vie"
+     },
+     {
+      "t": 192.98,
+      "texte": "des"
+     },
+     {
+      "t": 193.1,
+      "texte": "gens."
+     }
+    ]
+   }
+  ],
+  "SC-33": [
+   {
+    "debut_s": 193.6,
+    "fin_s": 194.58,
+    "mots": [
+     {
+      "t": 193.72,
+      "texte": "Pour"
+     },
+     {
+      "t": 193.98,
+      "texte": "le"
+     },
+     {
+      "t": 194.12,
+      "texte": "mesurer,"
+     }
+    ]
+   },
+   {
+    "debut_s": 194.58,
+    "fin_s": 196.3,
+    "mots": [
+     {
+      "t": 194.7,
+      "texte": "les"
+     },
+     {
+      "t": 194.8,
+      "texte": "économistes"
+     },
+     {
+      "t": 195.66,
+      "texte": "Tavneet"
+     },
+     {
+      "t": 195.94,
+      "texte": "Suri"
+     },
+     {
+      "t": 196.22,
+      "texte": "et"
+     }
+    ]
+   },
+   {
+    "debut_s": 196.3,
+    "fin_s": 198.13,
+    "mots": [
+     {
+      "t": 196.42,
+      "texte": "William"
+     },
+     {
+      "t": 196.72,
+      "texte": "Jack"
+     },
+     {
+      "t": 197.02,
+      "texte": "suivent"
+     },
+     {
+      "t": 197.7,
+      "texte": "des"
+     },
+     {
+      "t": 197.82,
+      "texte": "familles"
+     }
+    ]
+   },
+   {
+    "debut_s": 198.13,
+    "fin_s": 199.78,
+    "mots": [
+     {
+      "t": 198.25,
+      "texte": "kényanes"
+     },
+     {
+      "t": 198.42,
+      "texte": "depuis"
+     },
+     {
+      "t": 198.72,
+      "texte": "2008."
+     }
+    ]
+   },
+   {
+    "debut_s": 199.78,
+    "fin_s": 201.0,
+    "mots": [
+     {
+      "t": 199.9,
+      "texte": "Ils"
+     },
+     {
+      "t": 200.04,
+      "texte": "les"
+     },
+     {
+      "t": 200.14,
+      "texte": "comparent"
+     },
+     {
+      "t": 200.56,
+      "texte": "en"
+     },
+     {
+      "t": 200.66,
+      "texte": "fonction"
+     },
+     {
+      "t": 200.88,
+      "texte": "du"
+     }
+    ]
+   },
+   {
+    "debut_s": 201.0,
+    "fin_s": 202.4,
+    "mots": [
+     {
+      "t": 201.12,
+      "texte": "nombre"
+     },
+     {
+      "t": 201.36,
+      "texte": "d'agents"
+     },
+     {
+      "t": 201.72,
+      "texte": "installés"
+     },
+     {
+      "t": 202.24,
+      "texte": "près"
+     },
+     {
+      "t": 202.4,
+      "texte": "de"
+     }
+    ]
+   },
+   {
+    "debut_s": 202.4,
+    "fin_s": 203.083,
+    "mots": [
+     {
+      "t": 202.52,
+      "texte": "chez"
+     },
+     {
+      "t": 202.6,
+      "texte": "elles."
+     }
+    ]
+   }
+  ],
+  "SC-34": [
+   {
+    "debut_s": 203.3,
+    "fin_s": 204.4,
+    "mots": [
+     {
+      "t": 203.42,
+      "texte": "Leur"
+     },
+     {
+      "t": 203.58,
+      "texte": "conclusion"
+     },
+     {
+      "t": 203.92,
+      "texte": "paraît"
+     },
+     {
+      "t": 204.3,
+      "texte": "dans"
+     },
+     {
+      "t": 204.42,
+      "texte": "la"
+     }
+    ]
+   },
+   {
+    "debut_s": 204.4,
+    "fin_s": 205.95,
+    "mots": [
+     {
+      "t": 204.52,
+      "texte": "revue"
+     },
+     {
+      "t": 204.72,
+      "texte": "Science"
+     },
+     {
+      "t": 205.0,
+      "texte": "en"
+     },
+     {
+      "t": 205.32,
+      "texte": "2016."
+     }
+    ]
+   }
+  ],
+  "SC-35": [
+   {
+    "debut_s": 206.18,
+    "fin_s": 208.34,
+    "mots": [
+     {
+      "t": 206.3,
+      "texte": "Selon"
+     },
+     {
+      "t": 206.6,
+      "texte": "eux,"
+     },
+     {
+      "t": 207.18,
+      "texte": "l'accès"
+     },
+     {
+      "t": 207.58,
+      "texte": "à"
+     },
+     {
+      "t": 207.88,
+      "texte": "M-Pesa"
+     },
+     {
+      "t": 208.24,
+      "texte": "aurait"
+     }
+    ]
+   },
+   {
+    "debut_s": 208.34,
+    "fin_s": 210.62,
+    "mots": [
+     {
+      "t": 208.46,
+      "texte": "fait"
+     },
+     {
+      "t": 208.66,
+      "texte": "sortir"
+     },
+     {
+      "t": 208.92,
+      "texte": "au"
+     },
+     {
+      "t": 209.16,
+      "texte": "moins"
+     },
+     {
+      "t": 209.573,
+      "texte": "194 000"
+     }
+    ]
+   },
+   {
+    "debut_s": 210.62,
+    "fin_s": 212.66,
+    "mots": [
+     {
+      "t": 210.74,
+      "texte": "foyers"
+     },
+     {
+      "t": 211.12,
+      "texte": "de"
+     },
+     {
+      "t": 211.58,
+      "texte": "l'extrême"
+     },
+     {
+      "t": 212.02,
+      "texte": "pauvreté,"
+     }
+    ]
+   },
+   {
+    "debut_s": 212.66,
+    "fin_s": 214.717,
+    "mots": [
+     {
+      "t": 212.78,
+      "texte": "soit"
+     },
+     {
+      "t": 213.225,
+      "texte": "2 %"
+     },
+     {
+      "t": 213.78,
+      "texte": "des"
+     },
+     {
+      "t": 213.94,
+      "texte": "ménages"
+     },
+     {
+      "t": 214.2,
+      "texte": "du"
+     },
+     {
+      "t": 214.34,
+      "texte": "pays."
+     }
+    ]
+   }
+  ],
+  "SC-36": [
+   {
+    "debut_s": 214.88,
+    "fin_s": 215.84,
+    "mots": [
+     {
+      "t": 215.0,
+      "texte": "Le"
+     },
+     {
+      "t": 215.18,
+      "texte": "seuil"
+     },
+     {
+      "t": 215.4,
+      "texte": "retenu :"
+     }
+    ]
+   },
+   {
+    "debut_s": 215.84,
+    "fin_s": 217.66,
+    "mots": [
+     {
+      "t": 215.96,
+      "texte": "1,25 dollar"
+     },
+     {
+      "t": 216.84,
+      "texte": "par"
+     },
+     {
+      "t": 217.18,
+      "texte": "jour"
+     },
+     {
+      "t": 217.4,
+      "texte": "et"
+     },
+     {
+      "t": 217.66,
+      "texte": "par"
+     }
+    ]
+   },
+   {
+    "debut_s": 217.66,
+    "fin_s": 218.54,
+    "mots": [
+     {
+      "t": 217.78,
+      "texte": "personne."
+     }
+    ]
+   },
+   {
+    "debut_s": 218.54,
+    "fin_s": 219.9,
+    "mots": [
+     {
+      "t": 218.66,
+      "texte": "L'effet"
+     },
+     {
+      "t": 219.04,
+      "texte": "serait"
+     },
+     {
+      "t": 219.26,
+      "texte": "plus"
+     },
+     {
+      "t": 219.5,
+      "texte": "fort"
+     },
+     {
+      "t": 219.72,
+      "texte": "pour"
+     },
+     {
+      "t": 219.9,
+      "texte": "les"
+     }
+    ]
+   },
+   {
+    "debut_s": 219.9,
+    "fin_s": 221.017,
+    "mots": [
+     {
+      "t": 220.02,
+      "texte": "foyers"
+     },
+     {
+      "t": 220.24,
+      "texte": "dirigés"
+     },
+     {
+      "t": 220.66,
+      "texte": "par"
+     },
+     {
+      "t": 220.76,
+      "texte": "des"
+     },
+     {
+      "t": 220.88,
+      "texte": "femmes."
+     }
+    ]
+   }
+  ],
+  "SC-37": [
+   {
+    "debut_s": 221.067,
+    "fin_s": 222.48,
+    "mots": [
+     {
+      "t": 221.067,
+      "texte": "C'est"
+     },
+     {
+      "t": 221.8,
+      "texte": "une"
+     },
+     {
+      "t": 221.96,
+      "texte": "estimation,"
+     }
+    ]
+   },
+   {
+    "debut_s": 222.48,
+    "fin_s": 224.0,
+    "mots": [
+     {
+      "t": 222.6,
+      "texte": "extrapolée"
+     },
+     {
+      "t": 223.18,
+      "texte": "à"
+     },
+     {
+      "t": 223.3,
+      "texte": "l'échelle"
+     },
+     {
+      "t": 223.56,
+      "texte": "du"
+     },
+     {
+      "t": 223.7,
+      "texte": "pays."
+     }
+    ]
+   },
+   {
+    "debut_s": 224.0,
+    "fin_s": 224.78,
+    "mots": [
+     {
+      "t": 224.12,
+      "texte": "Pas"
+     },
+     {
+      "t": 224.28,
+      "texte": "un"
+     }
+    ]
+   },
+   {
+    "debut_s": 224.78,
+    "fin_s": 225.18,
+    "mots": [
+     {
+      "t": 224.9,
+      "texte": "décompte."
+     }
+    ]
+   }
+  ],
+  "SC-39": [
+   {
+    "debut_s": 225.367,
+    "fin_s": 226.98,
+    "mots": [
+     {
+      "t": 225.367,
+      "texte": "Ce"
+     },
+     {
+      "t": 225.64,
+      "texte": "succès"
+     },
+     {
+      "t": 226.12,
+      "texte": "a"
+     },
+     {
+      "t": 226.32,
+      "texte": "un"
+     },
+     {
+      "t": 226.52,
+      "texte": "prix,"
+     }
+    ]
+   },
+   {
+    "debut_s": 226.98,
+    "fin_s": 228.4,
+    "mots": [
+     {
+      "t": 227.1,
+      "texte": "et"
+     },
+     {
+      "t": 227.14,
+      "texte": "d'abord"
+     },
+     {
+      "t": 227.36,
+      "texte": "pour"
+     },
+     {
+      "t": 227.54,
+      "texte": "les"
+     },
+     {
+      "t": 227.68,
+      "texte": "usagers."
+     }
+    ]
+   },
+   {
+    "debut_s": 228.4,
+    "fin_s": 229.8,
+    "mots": [
+     {
+      "t": 228.52,
+      "texte": "Selon"
+     },
+     {
+      "t": 229.187,
+      "texte": "Agence"
+     },
+     {
+      "t": 229.553,
+      "texte": "Ecofin,"
+     }
+    ]
+   },
+   {
+    "debut_s": 229.8,
+    "fin_s": 230.8,
+    "mots": [
+     {
+      "t": 229.92,
+      "texte": "certains"
+     },
+     {
+      "t": 230.08,
+      "texte": "transferts"
+     },
+     {
+      "t": 230.58,
+      "texte": "coûtent"
+     },
+     {
+      "t": 230.78,
+      "texte": "près"
+     }
+    ]
+   },
+   {
+    "debut_s": 230.8,
+    "fin_s": 232.75,
+    "mots": [
+     {
+      "t": 230.92,
+      "texte": "de"
+     },
+     {
+      "t": 231.2,
+      "texte": "7 %"
+     },
+     {
+      "t": 231.68,
+      "texte": "du"
+     },
+     {
+      "t": 231.88,
+      "texte": "montant"
+     },
+     {
+      "t": 232.16,
+      "texte": "envoyé."
+     }
+    ]
+   }
+  ],
+  "SC-40": [
+   {
+    "debut_s": 232.94,
+    "fin_s": 234.12,
+    "mots": [
+     {
+      "t": 233.06,
+      "texte": "Des"
+     },
+     {
+      "t": 233.2,
+      "texte": "médias"
+     },
+     {
+      "t": 233.59,
+      "texte": "kényans"
+     },
+     {
+      "t": 233.72,
+      "texte": "rapportent"
+     },
+     {
+      "t": 234.16,
+      "texte": "que"
+     }
+    ]
+   },
+   {
+    "debut_s": 234.12,
+    "fin_s": 235.22,
+    "mots": [
+     {
+      "t": 234.24,
+      "texte": "la"
+     },
+     {
+      "t": 234.36,
+      "texte": "Banque"
+     },
+     {
+      "t": 234.52,
+      "texte": "centrale"
+     },
+     {
+      "t": 234.92,
+      "texte": "prépare"
+     },
+     {
+      "t": 235.22,
+      "texte": "une"
+     }
+    ]
+   },
+   {
+    "debut_s": 235.22,
+    "fin_s": 236.06,
+    "mots": [
+     {
+      "t": 235.34,
+      "texte": "réponse."
+     }
+    ]
+   },
+   {
+    "debut_s": 236.06,
+    "fin_s": 237.08,
+    "mots": [
+     {
+      "t": 236.18,
+      "texte": "Elle"
+     },
+     {
+      "t": 236.3,
+      "texte": "voudrait"
+     },
+     {
+      "t": 236.54,
+      "texte": "ramener"
+     },
+     {
+      "t": 236.88,
+      "texte": "le"
+     },
+     {
+      "t": 237.02,
+      "texte": "coût"
+     }
+    ]
+   },
+   {
+    "debut_s": 237.08,
+    "fin_s": 239.02,
+    "mots": [
+     {
+      "t": 237.2,
+      "texte": "moyen"
+     },
+     {
+      "t": 237.48,
+      "texte": "d'environ"
+     },
+     {
+      "t": 238.007,
+      "texte": "23 shillings"
+     },
+     {
+      "t": 238.76,
+      "texte": "à"
+     }
+    ]
+   },
+   {
+    "debut_s": 239.02,
+    "fin_s": 240.16,
+    "mots": [
+     {
+      "t": 239.14,
+      "texte": "10 shillings"
+     },
+     {
+      "t": 239.66,
+      "texte": "par"
+     },
+     {
+      "t": 239.8,
+      "texte": "transaction,"
+     }
+    ]
+   },
+   {
+    "debut_s": 240.16,
+    "fin_s": 241.783,
+    "mots": [
+     {
+      "t": 240.28,
+      "texte": "d'ici"
+     },
+     {
+      "t": 240.84,
+      "texte": "2028."
+     }
+    ]
+   }
+  ],
+  "SC-41": [
+   {
+    "debut_s": 242.02,
+    "fin_s": 243.42,
+    "mots": [
+     {
+      "t": 242.14,
+      "texte": "Pour"
+     },
+     {
+      "t": 242.78,
+      "texte": "Safaricom,"
+     },
+     {
+      "t": 243.12,
+      "texte": "en"
+     },
+     {
+      "t": 243.12,
+      "texte": "revanche,"
+     }
+    ]
+   },
+   {
+    "debut_s": 243.42,
+    "fin_s": 245.36,
+    "mots": [
+     {
+      "t": 243.54,
+      "texte": "M-Pesa"
+     },
+     {
+      "t": 243.94,
+      "texte": "est"
+     },
+     {
+      "t": 244.02,
+      "texte": "devenu"
+     },
+     {
+      "t": 244.32,
+      "texte": "un"
+     },
+     {
+      "t": 244.56,
+      "texte": "pilier."
+     }
+    ]
+   },
+   {
+    "debut_s": 245.36,
+    "fin_s": 246.84,
+    "mots": [
+     {
+      "t": 245.48,
+      "texte": "Sur"
+     },
+     {
+      "t": 245.64,
+      "texte": "l'exercice"
+     },
+     {
+      "t": 246.12,
+      "texte": "2025,"
+     }
+    ]
+   },
+   {
+    "debut_s": 246.84,
+    "fin_s": 247.96,
+    "mots": [
+     {
+      "t": 246.96,
+      "texte": "d'après"
+     },
+     {
+      "t": 247.14,
+      "texte": "l'entreprise,"
+     },
+     {
+      "t": 247.62,
+      "texte": "il"
+     }
+    ]
+   },
+   {
+    "debut_s": 247.96,
+    "fin_s": 250.34,
+    "mots": [
+     {
+      "t": 248.08,
+      "texte": "représente"
+     },
+     {
+      "t": 248.749,
+      "texte": "44,2 %"
+     },
+     {
+      "t": 250.0,
+      "texte": "de"
+     },
+     {
+      "t": 250.16,
+      "texte": "ses"
+     },
+     {
+      "t": 250.24,
+      "texte": "revenus"
+     }
+    ]
+   },
+   {
+    "debut_s": 250.34,
+    "fin_s": 251.45,
+    "mots": [
+     {
+      "t": 250.46,
+      "texte": "de"
+     },
+     {
+      "t": 250.65,
+      "texte": "services"
+     },
+     {
+      "t": 250.76,
+      "texte": "au"
+     },
+     {
+      "t": 250.96,
+      "texte": "Kenya."
+     }
+    ]
+   }
+  ],
+  "SC-42": [
+   {
+    "debut_s": 251.8,
+    "fin_s": 253.04,
+    "mots": [
+     {
+      "t": 251.92,
+      "texte": "Et"
+     },
+     {
+      "t": 252.06,
+      "texte": "la"
+     },
+     {
+      "t": 252.18,
+      "texte": "question"
+     },
+     {
+      "t": 252.38,
+      "texte": "posée"
+     },
+     {
+      "t": 252.82,
+      "texte": "dès"
+     },
+     {
+      "t": 253.02,
+      "texte": "les"
+     }
+    ]
+   },
+   {
+    "debut_s": 253.04,
+    "fin_s": 254.06,
+    "mots": [
+     {
+      "t": 253.16,
+      "texte": "débuts"
+     },
+     {
+      "t": 253.42,
+      "texte": "revient."
+     }
+    ]
+   },
+   {
+    "debut_s": 254.06,
+    "fin_s": 255.24,
+    "mots": [
+     {
+      "t": 254.18,
+      "texte": "En"
+     },
+     {
+      "t": 254.38,
+      "texte": "novembre"
+     },
+     {
+      "t": 254.7,
+      "texte": "2020,"
+     }
+    ]
+   },
+   {
+    "debut_s": 255.24,
+    "fin_s": 256.5,
+    "mots": [
+     {
+      "t": 255.36,
+      "texte": "des"
+     },
+     {
+      "t": 255.38,
+      "texte": "sénateurs"
+     },
+     {
+      "t": 255.7,
+      "texte": "kényans"
+     },
+     {
+      "t": 256.08,
+      "texte": "réclament"
+     },
+     {
+      "t": 256.46,
+      "texte": "à"
+     }
+    ]
+   },
+   {
+    "debut_s": 256.5,
+    "fin_s": 257.7,
+    "mots": [
+     {
+      "t": 256.62,
+      "texte": "nouveau"
+     },
+     {
+      "t": 256.86,
+      "texte": "que"
+     },
+     {
+      "t": 257.39,
+      "texte": "Safaricom"
+     },
+     {
+      "t": 257.68,
+      "texte": "soit"
+     }
+    ]
+   },
+   {
+    "debut_s": 257.7,
+    "fin_s": 259.32,
+    "mots": [
+     {
+      "t": 257.82,
+      "texte": "déclarée"
+     },
+     {
+      "t": 258.22,
+      "texte": "dominante,"
+     },
+     {
+      "t": 258.8,
+      "texte": "et"
+     },
+     {
+      "t": 259.2,
+      "texte": "que"
+     },
+     {
+      "t": 259.32,
+      "texte": "ses"
+     }
+    ]
+   },
+   {
+    "debut_s": 259.32,
+    "fin_s": 260.76,
+    "mots": [
+     {
+      "t": 259.44,
+      "texte": "activités"
+     },
+     {
+      "t": 260.06,
+      "texte": "télécoms"
+     },
+     {
+      "t": 260.24,
+      "texte": "soient"
+     },
+     {
+      "t": 260.48,
+      "texte": "séparées"
+     }
+    ]
+   },
+   {
+    "debut_s": 260.76,
+    "fin_s": 261.85,
+    "mots": [
+     {
+      "t": 260.88,
+      "texte": "de"
+     },
+     {
+      "t": 261.367,
+      "texte": "M-Pesa."
+     }
+    ]
+   }
+  ],
+  "SC-43": [
+   {
+    "debut_s": 261.98,
+    "fin_s": 263.1,
+    "mots": [
+     {
+      "t": 262.1,
+      "texte": "Le"
+     },
+     {
+      "t": 262.34,
+      "texte": "service"
+     },
+     {
+      "t": 262.56,
+      "texte": "a"
+     },
+     {
+      "t": 262.74,
+      "texte": "aussi"
+     },
+     {
+      "t": 262.9,
+      "texte": "ouvert"
+     },
+     {
+      "t": 263.06,
+      "texte": "la"
+     }
+    ]
+   },
+   {
+    "debut_s": 263.1,
+    "fin_s": 264.52,
+    "mots": [
+     {
+      "t": 263.22,
+      "texte": "porte"
+     },
+     {
+      "t": 263.38,
+      "texte": "à"
+     },
+     {
+      "t": 263.56,
+      "texte": "d'autres"
+     },
+     {
+      "t": 263.82,
+      "texte": "usages."
+     }
+    ]
+   },
+   {
+    "debut_s": 264.52,
+    "fin_s": 266.5,
+    "mots": [
+     {
+      "t": 264.64,
+      "texte": "Le"
+     },
+     {
+      "t": 264.78,
+      "texte": "crédit"
+     },
+     {
+      "t": 265.18,
+      "texte": "sur"
+     },
+     {
+      "t": 265.36,
+      "texte": "mobile"
+     },
+     {
+      "t": 265.64,
+      "texte": "a"
+     },
+     {
+      "t": 265.96,
+      "texte": "démocratisé"
+     }
+    ]
+   },
+   {
+    "debut_s": 266.5,
+    "fin_s": 268.06,
+    "mots": [
+     {
+      "t": 266.62,
+      "texte": "l'emprunt,"
+     },
+     {
+      "t": 267.34,
+      "texte": "mais"
+     },
+     {
+      "t": 267.48,
+      "texte": "il"
+     },
+     {
+      "t": 267.62,
+      "texte": "soulève,"
+     }
+    ]
+   },
+   {
+    "debut_s": 268.06,
+    "fin_s": 269.12,
+    "mots": [
+     {
+      "t": 268.18,
+      "texte": "selon"
+     },
+     {
+      "t": 268.627,
+      "texte": "Agence"
+     },
+     {
+      "t": 268.933,
+      "texte": "Ecofin,"
+     }
+    ]
+   },
+   {
+    "debut_s": 269.12,
+    "fin_s": 270.4,
+    "mots": [
+     {
+      "t": 269.24,
+      "texte": "la"
+     },
+     {
+      "t": 269.32,
+      "texte": "question"
+     },
+     {
+      "t": 269.6,
+      "texte": "de"
+     },
+     {
+      "t": 269.78,
+      "texte": "la"
+     },
+     {
+      "t": 269.9,
+      "texte": "protection"
+     },
+     {
+      "t": 270.28,
+      "texte": "des"
+     }
+    ]
+   },
+   {
+    "debut_s": 270.4,
+    "fin_s": 270.917,
+    "mots": [
+     {
+      "t": 270.52,
+      "texte": "plus"
+     },
+     {
+      "t": 270.64,
+      "texte": "pauvres."
+     }
+    ]
+   }
+  ],
+  "SC-44": [
+   {
+    "debut_s": 270.967,
+    "fin_s": 273.22,
+    "mots": [
+     {
+      "t": 270.98,
+      "texte": "En"
+     },
+     {
+      "t": 271.66,
+      "texte": "septembre"
+     },
+     {
+      "t": 272.22,
+      "texte": "2018,"
+     }
+    ]
+   },
+   {
+    "debut_s": 273.22,
+    "fin_s": 275.287,
+    "mots": [
+     {
+      "t": 273.34,
+      "texte": "FSD"
+     },
+     {
+      "t": 273.66,
+      "texte": "Kenya"
+     },
+     {
+      "t": 274.04,
+      "texte": "recensait"
+     },
+     {
+      "t": 274.58,
+      "texte": "déjà"
+     },
+     {
+      "t": 274.86,
+      "texte": "environ"
+     }
+    ]
+   },
+   {
+    "debut_s": 275.287,
+    "fin_s": 276.84,
+    "mots": [
+     {
+      "t": 275.407,
+      "texte": "110 applications"
+     },
+     {
+      "t": 276.36,
+      "texte": "de"
+     },
+     {
+      "t": 276.64,
+      "texte": "prêt"
+     },
+     {
+      "t": 276.8,
+      "texte": "sur"
+     }
+    ]
+   },
+   {
+    "debut_s": 276.84,
+    "fin_s": 277.617,
+    "mots": [
+     {
+      "t": 276.96,
+      "texte": "téléphone."
+     }
+    ]
+   }
+  ],
+  "SC-45": [
+   {
+    "debut_s": 277.9,
+    "fin_s": 279.2,
+    "mots": [
+     {
+      "t": 278.02,
+      "texte": "Une"
+     },
+     {
+      "t": 278.26,
+      "texte": "dernière"
+     },
+     {
+      "t": 278.52,
+      "texte": "critique"
+     },
+     {
+      "t": 278.96,
+      "texte": "vient"
+     },
+     {
+      "t": 279.18,
+      "texte": "de"
+     },
+     {
+      "t": 279.24,
+      "texte": "la"
+     }
+    ]
+   },
+   {
+    "debut_s": 279.2,
+    "fin_s": 279.96,
+    "mots": [
+     {
+      "t": 279.32,
+      "texte": "recherche."
+     }
+    ]
+   },
+   {
+    "debut_s": 279.96,
+    "fin_s": 280.86,
+    "mots": [
+     {
+      "t": 280.08,
+      "texte": "Une"
+     },
+     {
+      "t": 280.22,
+      "texte": "thèse"
+     },
+     {
+      "t": 280.46,
+      "texte": "d'économie,"
+     }
+    ]
+   },
+   {
+    "debut_s": 280.86,
+    "fin_s": 282.56,
+    "mots": [
+     {
+      "t": 280.98,
+      "texte": "présentée"
+     },
+     {
+      "t": 281.52,
+      "texte": "dans"
+     },
+     {
+      "t": 281.7,
+      "texte": "la"
+     },
+     {
+      "t": 282.04,
+      "texte": "Revue"
+     },
+     {
+      "t": 282.44,
+      "texte": "de"
+     },
+     {
+      "t": 282.56,
+      "texte": "la"
+     }
+    ]
+   },
+   {
+    "debut_s": 282.56,
+    "fin_s": 284.28,
+    "mots": [
+     {
+      "t": 282.68,
+      "texte": "régulation,"
+     },
+     {
+      "t": 283.22,
+      "texte": "compare"
+     },
+     {
+      "t": 283.92,
+      "texte": "les"
+     },
+     {
+      "t": 284.22,
+      "texte": "monnaies"
+     }
+    ]
+   },
+   {
+    "debut_s": 284.28,
+    "fin_s": 285.783,
+    "mots": [
+     {
+      "t": 284.4,
+      "texte": "locales"
+     },
+     {
+      "t": 284.9,
+      "texte": "et"
+     },
+     {
+      "t": 285.02,
+      "texte": "l'argent"
+     },
+     {
+      "t": 285.26,
+      "texte": "mobile."
+     }
+    ]
+   }
+  ],
+  "SC-46": [
+   {
+    "debut_s": 285.96,
+    "fin_s": 287.05,
+    "mots": [
+     {
+      "t": 286.08,
+      "texte": "Selon"
+     },
+     {
+      "t": 286.38,
+      "texte": "son"
+     },
+     {
+      "t": 286.54,
+      "texte": "auteur,"
+     }
+    ]
+   },
+   {
+    "debut_s": 287.05,
+    "fin_s": 288.36,
+    "mots": [
+     {
+      "t": 287.17,
+      "texte": "seules"
+     },
+     {
+      "t": 287.48,
+      "texte": "les"
+     },
+     {
+      "t": 287.6,
+      "texte": "premières"
+     },
+     {
+      "t": 288.04,
+      "texte": "visent"
+     },
+     {
+      "t": 288.36,
+      "texte": "les"
+     }
+    ]
+   },
+   {
+    "debut_s": 288.36,
+    "fin_s": 290.283,
+    "mots": [
+     {
+      "t": 288.48,
+      "texte": "causes"
+     },
+     {
+      "t": 288.7,
+      "texte": "systémiques"
+     },
+     {
+      "t": 289.3,
+      "texte": "de"
+     },
+     {
+      "t": 289.4,
+      "texte": "la"
+     },
+     {
+      "t": 289.5,
+      "texte": "pauvreté."
+     }
+    ]
+   }
+  ],
+  "SC-47": [
+   {
+    "debut_s": 290.58,
+    "fin_s": 292.3,
+    "mots": [
+     {
+      "t": 290.7,
+      "texte": "Reste"
+     },
+     {
+      "t": 291.1,
+      "texte": "la"
+     },
+     {
+      "t": 291.3,
+      "texte": "leçon"
+     },
+     {
+      "t": 291.54,
+      "texte": "de"
+     },
+     {
+      "t": 291.64,
+      "texte": "départ."
+     }
+    ]
+   },
+   {
+    "debut_s": 292.3,
+    "fin_s": 293.96,
+    "mots": [
+     {
+      "t": 292.42,
+      "texte": "Le"
+     },
+     {
+      "t": 292.58,
+      "texte": "téléphone,"
+     },
+     {
+      "t": 293.4,
+      "texte": "le"
+     },
+     {
+      "t": 293.42,
+      "texte": "SMS,"
+     }
+    ]
+   },
+   {
+    "debut_s": 293.96,
+    "fin_s": 294.84,
+    "mots": [
+     {
+      "t": 294.08,
+      "texte": "les"
+     },
+     {
+      "t": 294.14,
+      "texte": "petites"
+     },
+     {
+      "t": 294.28,
+      "texte": "boutiques :"
+     }
+    ]
+   },
+   {
+    "debut_s": 294.84,
+    "fin_s": 295.95,
+    "mots": [
+     {
+      "t": 294.96,
+      "texte": "tout"
+     },
+     {
+      "t": 295.0,
+      "texte": "existait"
+     },
+     {
+      "t": 295.4,
+      "texte": "déjà."
+     }
+    ]
+   }
+  ],
+  "SC-48": [
+   {
+    "debut_s": 296.18,
+    "fin_s": 297.36,
+    "mots": [
+     {
+      "t": 296.3,
+      "texte": "Si"
+     },
+     {
+      "t": 296.58,
+      "texte": "l'on"
+     },
+     {
+      "t": 296.74,
+      "texte": "suit"
+     },
+     {
+      "t": 296.94,
+      "texte": "le"
+     },
+     {
+      "t": 297.12,
+      "texte": "récit"
+     },
+     {
+      "t": 297.34,
+      "texte": "de"
+     }
+    ]
+   },
+   {
+    "debut_s": 297.36,
+    "fin_s": 298.64,
+    "mots": [
+     {
+      "t": 297.48,
+      "texte": "ses"
+     },
+     {
+      "t": 297.56,
+      "texte": "concepteurs,"
+     },
+     {
+      "t": 298.08,
+      "texte": "ce"
+     },
+     {
+      "t": 298.54,
+      "texte": "qui"
+     },
+     {
+      "t": 298.62,
+      "texte": "était"
+     }
+    ]
+   },
+   {
+    "debut_s": 298.64,
+    "fin_s": 300.38,
+    "mots": [
+     {
+      "t": 298.76,
+      "texte": "nouveau,"
+     },
+     {
+      "t": 299.42,
+      "texte": "c'est"
+     },
+     {
+      "t": 299.58,
+      "texte": "d'avoir"
+     },
+     {
+      "t": 299.74,
+      "texte": "regardé"
+     },
+     {
+      "t": 300.38,
+      "texte": "ce"
+     }
+    ]
+   },
+   {
+    "debut_s": 300.38,
+    "fin_s": 301.48,
+    "mots": [
+     {
+      "t": 300.5,
+      "texte": "que"
+     },
+     {
+      "t": 300.56,
+      "texte": "les"
+     },
+     {
+      "t": 300.68,
+      "texte": "clients"
+     },
+     {
+      "t": 301.0,
+      "texte": "en"
+     },
+     {
+      "t": 301.28,
+      "texte": "faisaient"
+     }
+    ]
+   },
+   {
+    "debut_s": 301.48,
+    "fin_s": 302.083,
+    "mots": [
+     {
+      "t": 301.6,
+      "texte": "vraiment."
+     }
+    ]
+   }
+  ],
+  "SC-49": [
+   {
+    "debut_s": 302.227,
+    "fin_s": 303.76,
+    "mots": [
+     {
+      "t": 302.347,
+      "texte": "M-Pesa"
+     },
+     {
+      "t": 303.16,
+      "texte": "est"
+     },
+     {
+      "t": 303.26,
+      "texte": "aussi"
+     },
+     {
+      "t": 303.4,
+      "texte": "présent"
+     },
+     {
+      "t": 303.76,
+      "texte": "en"
+     }
+    ]
+   },
+   {
+    "debut_s": 303.76,
+    "fin_s": 305.26,
+    "mots": [
+     {
+      "t": 303.88,
+      "texte": "République"
+     },
+     {
+      "t": 304.08,
+      "texte": "démocratique"
+     },
+     {
+      "t": 304.7,
+      "texte": "du"
+     },
+     {
+      "t": 304.84,
+      "texte": "Congo,"
+     }
+    ]
+   },
+   {
+    "debut_s": 305.26,
+    "fin_s": 306.6,
+    "mots": [
+     {
+      "t": 305.38,
+      "texte": "selon"
+     },
+     {
+      "t": 305.52,
+      "texte": "Vodafone."
+     }
+    ]
+   },
+   {
+    "debut_s": 306.6,
+    "fin_s": 307.56,
+    "mots": [
+     {
+      "t": 306.72,
+      "texte": "Ce"
+     },
+     {
+      "t": 306.88,
+      "texte": "film"
+     },
+     {
+      "t": 307.1,
+      "texte": "ne"
+     },
+     {
+      "t": 307.24,
+      "texte": "dit"
+     },
+     {
+      "t": 307.4,
+      "texte": "pas"
+     },
+     {
+      "t": 307.56,
+      "texte": "ce"
+     }
+    ]
+   },
+   {
+    "debut_s": 307.56,
+    "fin_s": 308.6,
+    "mots": [
+     {
+      "t": 307.68,
+      "texte": "qu'il"
+     },
+     {
+      "t": 307.78,
+      "texte": "y"
+     },
+     {
+      "t": 307.88,
+      "texte": "a"
+     },
+     {
+      "t": 307.92,
+      "texte": "changé :"
+     }
+    ]
+   },
+   {
+    "debut_s": 308.6,
+    "fin_s": 309.96,
+    "mots": [
+     {
+      "t": 308.72,
+      "texte": "l'histoire"
+     },
+     {
+      "t": 309.11,
+      "texte": "kényane"
+     },
+     {
+      "t": 309.24,
+      "texte": "ne"
+     },
+     {
+      "t": 309.5,
+      "texte": "se"
+     },
+     {
+      "t": 309.68,
+      "texte": "transpose"
+     }
+    ]
+   },
+   {
+    "debut_s": 309.96,
+    "fin_s": 311.183,
+    "mots": [
+     {
+      "t": 310.08,
+      "texte": "pas"
+     },
+     {
+      "t": 310.3,
+      "texte": "telle"
+     },
+     {
+      "t": 311.02,
+      "texte": "quelle."
+     }
+    ]
+   }
+  ],
+  "SC-50": [
+   {
+    "debut_s": 311.32,
+    "fin_s": 312.74,
+    "mots": [
+     {
+      "t": 311.44,
+      "texte": "Mais"
+     },
+     {
+      "t": 311.62,
+      "texte": "elle"
+     },
+     {
+      "t": 311.98,
+      "texte": "laisse"
+     },
+     {
+      "t": 312.22,
+      "texte": "une"
+     },
+     {
+      "t": 312.36,
+      "texte": "question"
+     },
+     {
+      "t": 312.7,
+      "texte": "à"
+     }
+    ]
+   },
+   {
+    "debut_s": 312.74,
+    "fin_s": 314.5,
+    "mots": [
+     {
+      "t": 312.86,
+      "texte": "poser,"
+     },
+     {
+      "t": 313.38,
+      "texte": "ici"
+     },
+     {
+      "t": 313.62,
+      "texte": "aussi."
+     }
+    ]
+   },
+   {
+    "debut_s": 314.5,
+    "fin_s": 315.98,
+    "mots": [
+     {
+      "t": 314.62,
+      "texte": "Quand"
+     },
+     {
+      "t": 314.76,
+      "texte": "un"
+     },
+     {
+      "t": 314.92,
+      "texte": "service"
+     },
+     {
+      "t": 315.28,
+      "texte": "privé"
+     },
+     {
+      "t": 315.82,
+      "texte": "devient"
+     }
+    ]
+   },
+   {
+    "debut_s": 315.98,
+    "fin_s": 317.42,
+    "mots": [
+     {
+      "t": 316.1,
+      "texte": "aussi"
+     },
+     {
+      "t": 316.52,
+      "texte": "central,"
+     }
+    ]
+   },
+   {
+    "debut_s": 317.42,
+    "fin_s": 318.2,
+    "mots": [
+     {
+      "t": 317.54,
+      "texte": "à"
+     },
+     {
+      "t": 317.867,
+      "texte": "quelles"
+     },
+     {
+      "t": 318.093,
+      "texte": "conditions"
+     }
+    ]
+   },
+   {
+    "debut_s": 318.2,
+    "fin_s": 319.46,
+    "mots": [
+     {
+      "t": 318.32,
+      "texte": "fonctionne-t-il,"
+     }
+    ]
+   },
+   {
+    "debut_s": 319.46,
+    "fin_s": 321.2,
+    "mots": [
+     {
+      "t": 319.58,
+      "texte": "et"
+     },
+     {
+      "t": 319.6,
+      "texte": "au"
+     },
+     {
+      "t": 319.72,
+      "texte": "profit"
+     },
+     {
+      "t": 319.96,
+      "texte": "de"
+     },
+     {
+      "t": 320.14,
+      "texte": "qui ?"
+     }
+    ]
+   }
+  ]
+ }
+}

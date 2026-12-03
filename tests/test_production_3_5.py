@@ -32,3 +32,23 @@ def test_moteur_anim_present_et_branche():
     assert "window.LK" in moteur and "render" in moteur
     rendu = (ROOT / "research/production/3_2/outils/render_plans.mjs").read_text(encoding="utf-8")
     assert "moteur_anim.js" in rendu and "LK.render" in rendu
+
+
+def test_textes_voix_off_synchronises():
+    st = json.loads((P35 / "sous_titres.json").read_text(encoding="utf-8"))["plans"]
+    plans = {p["scene"]: p for p in json.loads((ROOT / "research/production/3_4/montage.json").read_text(encoding="utf-8"))["plans"]}
+    assert set(st) == {s for s in plans if s not in ("SC-38",)} - {s for s in plans if not st.get(s)}
+    mots = 0
+    for sc, phrases in st.items():
+        p = plans[sc]
+        for ph in phrases:
+            assert p["debut_s"] - 0.01 <= ph["debut_s"] < ph["fin_s"] <= p["fin_s"] + 0.01
+            ts = [m["t"] for m in ph["mots"]]
+            assert ts == sorted(ts)
+            assert len(" ".join(m["texte"] for m in ph["mots"])) <= 40
+            mots += len(ph["mots"])
+    assert mots >= 900
+    # les chiffres de la voix off apparaissent en chiffres
+    tout = " ".join(m["texte"] for v in st.values() for ph in v for m in ph["mots"])
+    for n in ("26,7 %", "51 millions", "600 000"):
+        assert n in tout

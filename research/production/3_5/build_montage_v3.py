@@ -277,7 +277,15 @@ def main(wav: str) -> int:
     # 1. rendu animé, en parallèle
     FRAMES.mkdir(exist_ok=True)
     durees = {p["scene"]: p["duree_s"] for p in plans}
-    (FRAMES / "durees.json").write_text(json.dumps(durees))
+    # textes de la voix off (sous_titres.py), en temps relatif au début de chaque plan
+    st = json.loads((HERE / "sous_titres.json").read_text(encoding="utf-8"))["plans"]
+    anim = {}
+    for p in plans:
+        t0 = p["debut_s"]
+        anim[p["scene"]] = {"duree": p["duree_s"], "sous": [
+            {"debut": round(ph["debut_s"] - t0, 3), "fin": round(ph["fin_s"] - t0, 3),
+             "mots": [{"t": round(m["t"] - t0, 3), "texte": m["texte"]} for m in ph["mots"]]} for ph in st.get(p["scene"], [])]}
+    (FRAMES / "durees.json").write_text(json.dumps(anim, ensure_ascii=False))
     a_rendre = [p["scene"] for p in plans if p["scene"] != "SC-38"]
     if os.environ.get("SANS_RENDU") != "1":
         a_rendre.sort(key=lambda s: -durees[s])
