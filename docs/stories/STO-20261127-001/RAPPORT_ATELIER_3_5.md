@@ -16,6 +16,9 @@ images […] et intégrer des effets sonores qui collent directement au montage.
 | Documents (captures) | fixes | glissent et apparaissent, puis avancent lentement |
 | Photos | fixes | lent zoom + panoramique (Ken Burns) |
 | SC-01 | autocar posé | l'autocar roule sur la route pendant que le tracé se dessine |
+| Pays mis en avant | aplat fixe | le contour se dessine trait par trait, puis le pays se remplit (dégradé) |
+| Drapeaux (demande du 03/12) | — | drapeau du pays à chaque carte : Kenya (SC-01, 05, 09, 13, 14, 48), RD Congo (SC-49), les 7 pays Vodafone avec leur nom (SC-29) ; arrivée en rebond puis léger flottement |
+| Lignes de repère | — | ligne qui se trace du nom vers le pays puis « coule » en continu (SC-01, SC-05, SC-29) |
 | Caméra | zoom ffmpeg | léger travelling avant continu sur chaque plan |
 | Son | voix seule | voix + effets sonores calés sur les animations |
 
@@ -45,6 +48,9 @@ qui apparaissent un par un avec flou, compteur), démo SKUVE (frappe, éléments
 - **Timeline :** identique au v2 (`research/production/3_4/montage.json`), contrôlée par le test.
 - **Verrou :** contrôlé avant le rendu. Les textes à l'écran restent ceux du storyboard v10.
 - **Thème :** « chaine », avec le logo en haut à gauche.
+
+Drapeaux : jeu « flag-icons » 7.6.0 (licence MIT ; les drapeaux nationaux sont des emblèmes publics), installé
+dans `research/production/3_2/outils/node_modules`.
 
 ## Fichiers
 

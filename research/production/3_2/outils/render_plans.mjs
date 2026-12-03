@@ -132,6 +132,14 @@ const esc = t => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 const svgLayer = inner => `<svg class="layer" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs><linearGradient id="degrade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD23F"/><stop offset="1" stop-color="#FF5A00"/></linearGradient></defs>${inner}</svg>`;
 function txt(x, y, w, cls, t, extra = "") { return `<div class="k ${cls}" style="left:${x}px;top:${y}px;width:${w}px;${extra}">${esc(t)}</div>`; }
 function txtB(x, yBottom, w, cls, t, extra = "") { return `<div class="k ${cls}" style="left:${x}px;bottom:${H - yBottom}px;width:${w}px;${extra}">${esc(t)}</div>`; }
+// Drapeaux : jeu « flag-icons » (licence MIT ; les drapeaux nationaux sont des emblèmes publics), format 4:3.
+const drapeau = (iso, x, y, h = 72, t = 0.6) => `<div class="k drapeau" data-t="${t}" style="left:${x}px;top:${y}px;width:${Math.round(h * 4 / 3)}px;height:${h}px">`
+  + `<img src="file://${path.join(HERE, "node_modules/flag-icons/flags/4x3", iso + ".svg")}" style="width:100%;height:100%;display:block;border-radius:${Math.max(4, h / 10)}px;box-shadow:0 6px 18px rgba(0,0,0,.28);outline:3px solid #FFFFFF"></div>`;
+// étiquette pays : drapeau + nom (le nom suit le drapeau dans l'animation)
+const etiquette = (iso, nom, x, y, t = 0.9, cls = "titre-m") => drapeau(iso, x, y, 60, t) + txt(x + 100, y + 2, 600, cls, nom, `white-space:nowrap" data-t="${t + 0.15}`);
+// ligne de repère qui se trace puis « coule » vers le lieu montré (animée en continu)
+const repere = (a, b, t = 1.1, color = null) => `<path data-anim="flux" data-t="${t}" d="M${a[0]},${a[1]} L${b[0]},${b[1]}" fill="none" stroke="${color || C.orange}" stroke-width="4" stroke-linecap="round"/>`
+  + `<circle data-t="${t + 0.6}" cx="${b[0]}" cy="${b[1]}" r="9" fill="${color || C.orange}"/><circle data-t="${t + 0.6}" cx="${b[0]}" cy="${b[1]}" r="26" fill="${color || C.orange}" opacity="0.25"/>`;
 const source = t => txtB(ML, YMAX, 1300, "src", t);
 const mention = t => txtB(ML, YMAX - 50, 600, "tag", t, "width:auto");
 const croix = (x, y) => `<path d="M${x - 8},${y} h16 M${x},${y - 8} v16" stroke="${C.g2}" stroke-width="2"/>`;
@@ -170,7 +178,8 @@ P["SC-01"] = () => {
   // en animation, l'autocar suit la route (data-suivre) ; en image fixe, il est posé à 58 % du trajet
   return svgLayer(svg + fil(a, b, 0.2, 5).replace("<path", '<path id="route"') + point(a, 8, C.blanc)
     + (process.env.ANIM ? `<g data-suivre="route" data-dy="-34" data-s="0.55">${autocar(0, 0, 1)}</g>` : autocar(bx, by - 34, 0.55)))
-    + mention("ILLUSTRATION") + txt(ML, 420, 560, "titre", te("SC-01", 0)) + source(te("SC-01", 1));
+    + (process.env.ANIM ? svgLayer(repere([ML + 400, 470], proj(geoCentroid(KENYA)), 1.2)) : "")
+    + drapeau("ke", ML, 560, 84, 0.7) + mention("ILLUSTRATION") + txt(ML, 420, 560, "titre", te("SC-01", 0)) + source(te("SC-01", 1));
 };
 P["SC-04"] = () => txt(0, 380, W, "geant", te("SC-04", 0), "text-align:center")
   + txt(0, 800, W, "sous", te("SC-04", 1), "text-align:center");
@@ -178,7 +187,8 @@ P["SC-05"] = () => {
   const { proj, svg } = carte({ extent: [[600, 110], [1400, 900]], fit: KENYA, focus: [KENYA] });
   const n = proj(VILLES.nairobi);
   return svgLayer(svg + point(n, 9)) + txt(n[0] + 22, n[1] - 18, 300, "lbl", te("SC-05", 1))
-    + txt(ML, 300, 520, "annee", te("SC-05", 2)) + txt(ML, 500, 520, "titre", te("SC-05", 0));
+    + txt(ML, 300, 520, "annee", te("SC-05", 2)) + txt(ML, 500, 520, "titre", te("SC-05", 0)) + drapeau("ke", ML, 630, 84, 0.9)
+    + (process.env.ANIM ? svgLayer(repere([ML + 410, 550], n, 1.3)) : "");
 };
 P["SC-06"] = () => {
   const b = barreVerticale({ valeur: 26.7 });
@@ -190,7 +200,7 @@ P["SC-07"] = () => txt(ML + 80, 380, 1300, "mono44", te("SC-07", 0)) + `<div cla
 P["SC-09"] = () => {
   const { proj, svg } = carte({ extent: [[600, 110], [1400, 900]], fit: KENYA, focus: [KENYA] });
   const n = proj(VILLES.nairobi);
-  return svgLayer(svg + point(n, 11, C.jaune, true)) + txt(n[0] + 40, n[1] - 20, 640, "lbl", te("SC-09", 0));
+  return svgLayer(svg + point(n, 11, C.jaune, true)) + txt(n[0] + 40, n[1] - 20, 640, "lbl", te("SC-09", 0)) + etiquette("ke", "KENYA", ML, 170);
 };
 P["SC-12"] = () => {
   let s = batiment(440, 470, 1.15) + telephone(1300, 470, 1.25);
@@ -206,7 +216,7 @@ P["SC-13"] = () => {
   const n = proj(VILLES.nairobi), t = proj(VILLES.thika);
   return svgLayer(svg + fil(n, t, 0.12, 3, C.g1, 0.7) + point(n, 10) + point(t, 12, C.jaune, true))
     + txt(n[0] - 330, n[1] - 18, 300, "lbl", te("SC-13", 0), "text-align:right") + txt(t[0] + 40, t[1] - 18, 300, "lbl", te("SC-13", 1))
-    + txt(ML, 170, 900, "titre", te("SC-13", 2));
+    + txt(ML, 170, 900, "titre", te("SC-13", 2)) + etiquette("ke", "KENYA", ML, 780, 1.0);
 };
 function filsKenya(n, seed, w, op, extent) {
   const { proj, svg } = carte({ extent, fit: KENYA, focus: [KENYA] });
@@ -215,7 +225,7 @@ function filsKenya(n, seed, w, op, extent) {
   pointsDans(KENYA, n, seed).forEach((p, i) => { const b = proj(p); s += fil(a, b, (i % 2 ? 0.16 : -0.16), w, C.orange, op) + point(b, 4, C.orange); });
   return s + point(a, 10, C.blanc);
 }
-P["SC-14"] = () => svgLayer(filsKenya(9, 7, 3.5, 0.95, [[600, 110], [1400, 900]])) + source(te("SC-14", 0));
+P["SC-14"] = () => svgLayer(filsKenya(9, 7, 3.5, 0.95, [[600, 110], [1400, 900]])) + etiquette("ke", "KENYA", ML, 170) + source(te("SC-14", 0));
 P["SC-16"] = () => txt(0, 330, W, "barre-mono", te("SC-16", 0), "text-align:center")
   + txt(0, 470, W, "schema", te("SC-16", 1).replace("→", "⟶"), "text-align:center");
 P["SC-19"] = () => {
@@ -249,7 +259,15 @@ P["SC-29"] = () => {
   const c = proj(geoCentroid(RDC));
   const r = svgLayer(svg + `<path d="M${c[0]},${c[1]} L700,${c[1] + 120} H640" fill="none" stroke="${C.jaune}" stroke-width="2.5"/>` + point(c, 6, ENCRE));
   focus.forEach(f => delete f.__fill);
-  return r + txt(ML, 170, 600, "titre-m", te("SC-29", 0)) + txt(ML, c[1] + 120 - 70, 540, "lbl jaune-t", te("SC-29", 2), "text-align:right") + source(te("SC-29", 1));
+  const NOMS = { "404": ["ke", "KENYA"], "834": ["tz", "TANZANIE"], "508": ["mz", "MOZAMBIQUE"], "180": ["cd", "RD CONGO"], "426": ["ls", "LESOTHO"], "288": ["gh", "GHANA"], "818": ["eg", "ÉGYPTE"] };
+  const ordre = VODAFONE_7.map(id => focus.find(f => f.id === id)).sort((a, b) => proj(geoCentroid(a))[1] - proj(geoCentroid(b))[1]);
+  let col = "", fils = "";
+  ordre.forEach((f, i) => {
+    const y = 150 + i * 84, [iso, nom] = NOMS[f.id], t = 1.0 + i * 0.22;
+    col += drapeau(iso, 1530, y, 48, t) + txt(1608, y + 8, 230, "lbl", nom, `font-size:28px;white-space:nowrap" data-t="${t + 0.1}`);
+    fils += `<path data-anim="flux" data-t="${t + 0.1}" d="M1518,${y + 24} L${proj(geoCentroid(f)).join(",")}" fill="none" stroke="${C.g2}" stroke-width="2" stroke-linecap="round"/>`;
+  });
+  return r + (process.env.ANIM ? svgLayer(fils) : "") + col + txt(ML, 170, 600, "titre-m", te("SC-29", 0)) + txt(ML, c[1] + 120 - 70, 540, "lbl jaune-t", te("SC-29", 2), "text-align:right") + source(te("SC-29", 1));
 };
 P["SC-31"] = () => {
   const b = barreVerticale({ valeur: 82.9, repere: 26.7 });
@@ -298,14 +316,14 @@ P["SC-44"] = () => svgLayer(grille(110, 11, 180, 190, 38, 10, [])) + txt(180, 73
   + source(te("SC-44", 1));
 P["SC-45"] = () => txt(ML + 80, 420, 1400, "mono44", te("SC-45", 0)) + `<div class="k" style="left:${ML + 80}px;top:560px;width:120px;height:6px;background:${C.orange}"></div>`;
 P["SC-46"] = () => txt(220, 300, 1480, "citation", te("SC-46", 0)) + txt(220, 720, 1300, "mono34 gris", te("SC-46", 1));
-P["SC-48"] = () => svgLayer(filsKenya(46, 11, 2.2, 0.75, [[600, 110], [1400, 900]])) + source(te("SC-48", 0));
+P["SC-48"] = () => svgLayer(filsKenya(46, 11, 2.2, 0.75, [[600, 110], [1400, 900]])) + etiquette("ke", "KENYA", ML, 170) + source(te("SC-48", 0));
 P["SC-49"] = () => {
   const zone = { type: "Feature", geometry: { type: "MultiPoint", coordinates: [[11.5, -14], [42.5, 6]] } };
   const focus = [Object.assign(RDC, { __fill: C.jaune })];
   const { proj, svg } = carte({ extent: [[300, 120], [1450, 900]], fit: zone, focus, autres: AFRIQUE });
   delete RDC.__fill;
   const c = proj(geoCentroid(RDC));
-  return svgLayer(svg) + txt(c[0] - 220, c[1] - 40, 440, "lbl noir-t", te("SC-49", 0), "text-align:center") + source(te("SC-49", 1));
+  return svgLayer(svg) + drapeau("cd", c[0] - 48, c[1] - 140, 72, 1.0) + txt(c[0] - 220, c[1] - 40, 440, "lbl noir-t", te("SC-49", 0), "text-align:center") + source(te("SC-49", 1));
 };
 
 // ---------- plans documentaires et plans de remplacement (montage, atelier 3.4) ----------

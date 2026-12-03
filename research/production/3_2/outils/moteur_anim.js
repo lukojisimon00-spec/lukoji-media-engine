@@ -30,6 +30,9 @@
     const textes = [...document.querySelectorAll("#scene .k")].filter(e => e.children.length === 0 && e.textContent.trim());
     for (const el of textes) {
       const cls = el.className;
+      const tImpose = el.dataset.t !== undefined ? parseFloat(el.dataset.t) : null;
+      const tAvant = tTxt;
+      if (tImpose !== null) tTxt = tImpose;
       if (/\b(src|axe)\b/.test(cls)) { S.items.push({ type: "fade", el, start: Math.min(0.9, duree * 0.3), dur: 0.5 }); continue; }
       if (/\btag\b/.test(cls)) { S.items.push({ type: "fade", el, start: 0.35, dur: 0.4 }); continue; }
       if (/filigrane-mot/.test(cls)) { S.items.push({ type: "fade", el, start: 0, dur: 0.8 }); continue; }
@@ -62,6 +65,7 @@
       spans.forEach((sp, i) => S.items.push({ type: "mot", el: sp, start: tTxt + i * pas, dur: 0.45, lettres }));
       ev(tTxt, lettres ? "titre" : "texte");
       tTxt += Math.min(0.9, 0.2 + spans.length * pas * 0.6);
+      if (tImpose !== null) tTxt = tAvant;
     }
     // ---- calques sans texte (voiles, bandes, filets orange)
     for (const el of document.querySelectorAll("#scene .k")) {
@@ -71,7 +75,13 @@
       else S.items.push({ type: "fade", el, start: 0, dur: 0.35 });
     }
     // ---- images : documents (avec ombre) et photos plein cadre
+    for (const d of document.querySelectorAll("#scene .drapeau")) {
+      const t0 = parseFloat(d.dataset.t || 0.6);
+      S.items.push({ type: "drapeau", el: d, start: t0, dur: 0.7, ph: S.items.length * 1.7 });
+      ev(t0, "drapeau");
+    }
     for (const img of document.querySelectorAll("#scene img")) {
+      if (img.closest(".drapeau")) continue;
       const plein = img.parentElement.style.overflow === "hidden";
       if (plein) {
         const base = parseFloat((img.style.transform.match(/scale\(([\d.]+)\)/) || [0, 1])[1]);
@@ -84,9 +94,10 @@
       }
     }
     // ---- SVG
-    const svg = document.querySelector("#scene svg.layer");
-    if (svg) {
-      const formes = [...svg.querySelectorAll("path, circle, rect, line")].filter(x => !x.closest("defs"));
+    const svgs = [...document.querySelectorAll("#scene svg.layer")];
+    if (svgs.length) {
+      const svg = svgs[0];
+      const formes = svgs.flatMap(v => [...v.querySelectorAll("path, circle, rect, line")]).filter(x => !x.closest("defs"));
       let iTrait = 0, iPoint = 0, iCase = 0, iPays = 0;
       const suiveurs = [...svg.querySelectorAll("[data-suivre]")];
       for (const f of formes) {
@@ -95,6 +106,18 @@
         const fill = cs.fill, stroke = cs.stroke, dash = f.getAttribute("stroke-dasharray") || (f.parentElement && f.parentElement.getAttribute("stroke-dasharray"));
         const bb = f.getBBox();
         f.style.transformBox = "fill-box";
+        if (f.dataset.anim === "flux") {
+          const L = f.getTotalLength();
+          f.style.strokeDasharray = L;
+          S.items.push({ type: "flux", el: f, L, start: parseFloat(f.dataset.t || 1), dur: 0.7 });
+          ev(parseFloat(f.dataset.t || 1), "trace");
+          continue;
+        }
+        if (f.tagName === "circle" && f.dataset.t !== undefined) {
+          const halo = parseFloat(f.getAttribute("opacity") || 1) < 1;
+          S.items.push({ type: "pop", el: f, start: parseFloat(f.dataset.t), dur: halo ? 0.9 : 0.45, halo, op: parseFloat(f.getAttribute("opacity") || 1) });
+          continue;
+        }
         if (f.tagName === "circle") {
           const halo = parseFloat(f.getAttribute("opacity") || cs.opacity) < 1;
           S.items.push({ type: "pop", el: f, start: 0.5 + Math.min(iPoint, 40) * 0.035, dur: halo ? 0.9 : 0.45, halo, op: parseFloat(f.getAttribute("opacity") || 1) });
@@ -130,8 +153,13 @@
           }
         }
         // aplats (pays, formes pleines) : les pays mis en avant surgissent, le fond apparaît
-        const focus = /url|rgb\(85, 85, 85\)|rgb\(255, 210, 63\)|rgb\(255, 138, 0\)/.test(fill) && bb.width * bb.height > 4000;
-        if (focus) { S.items.push({ type: "surgit", el: f, start: 0.15 + iPays * 0.18, dur: 0.7 }); ev(0.15 + iPays * 0.18, "surgit"); iPays++; }
+        const focus = /url|rgb\(85, 85, 85\)|rgb\(255, 210, 63\)|rgb\(255, 138, 0\)/.test(fill) && bb.width * bb.height > 60;
+        if (focus && f.getTotalLength) {
+          const L = f.getTotalLength(), t0 = 0.1 + iPays * 0.16;
+          f.style.strokeDasharray = L;
+          S.items.push({ type: "dessin", el: f, L, start: t0, dur: 1.1 });
+          ev(t0, "trace"); ev(t0 + 0.9, "surgit"); iPays++;
+        }
         else S.items.push({ type: "fade", el: f, start: 0, dur: 0.5 });
       }
       for (const g of suiveurs) {
@@ -190,6 +218,33 @@
           const p = eInOut(prog(t, it.start, it.dur));
           st.strokeDashoffset = it.L * (1 - p);
           st.visibility = p > 0.005 ? "visible" : "hidden"; // évite le point laissé par les extrémités arrondies
+          break;
+        }
+        case "dessin": {
+          // le contour se dessine, puis le pays se remplit et « respire » légèrement
+          const p = prog(t, it.start, it.dur);
+          st.strokeDashoffset = it.L * (1 - eInOut(p));
+          st.visibility = p > 0.003 ? "visible" : "hidden";
+          st.fillOpacity = eOut(prog(t, it.start + it.dur * 0.75, 0.5));
+          st.transformOrigin = "center";
+          st.transform = `scale(${1 + 0.03 * Math.sin(Math.PI * clamp((t - it.start - it.dur * 0.75) / 0.6))})`;
+          break;
+        }
+        case "flux": {
+          // la ligne se trace, puis ses tirets « coulent » vers le lieu montré
+          const p = eInOut(prog(t, it.start, it.dur));
+          if (p < 1) { st.strokeDasharray = it.L; st.strokeDashoffset = it.L * (1 - p); }
+          else { st.strokeDasharray = "14 12"; st.strokeDashoffset = -(t - it.start - it.dur) * 60; }
+          st.visibility = p > 0.003 ? "visible" : "hidden";
+          break;
+        }
+        case "drapeau": {
+          // arrivée en rebond, puis léger flottement continu (drapeau au vent)
+          const p = prog(t, it.start, it.dur);
+          const a = t - it.start;
+          st.opacity = eOut(p * 1.6);
+          st.transformOrigin = "left center";
+          st.transform = p <= 0 ? "scale(0)" : `perspective(600px) scale(${eBack(p)}) rotate(${(1 - eOut(p)) * -12}deg) rotateY(${Math.sin(a * 2.6 + it.ph) * 9}deg) skewY(${Math.sin(a * 3.1 + it.ph) * 1.6}deg)`;
           break;
         }
         case "surgit": {
