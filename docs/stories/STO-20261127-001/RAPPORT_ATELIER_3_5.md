@@ -1,0 +1,65 @@
+# Atelier 3.5 — Montage v3 : motion design et effets sonores
+
+Demande (03/12/2026) : « Je ne veux pas des images fixes. Je veux des animations, que ce soit sur les textes et des
+images […] et intégrer des effets sonores qui collent directement au montage. »
+
+## Ce qui change par rapport au montage v2
+
+| | v2 | v3 |
+|---|---|---|
+| Plans graphiques | image fixe + léger zoom | animés image par image (30 i/s) |
+| Textes | posés d'un bloc | apparition mot à mot (flou → net, légère montée) ; titres courts lettre à lettre |
+| Chiffres | fixes | compteur qui défile jusqu'à la valeur (format français) |
+| Cartes | fixes | pays en fond qui apparaissent, pays mis en avant qui surgissent avec rebond |
+| Dessins au trait, fils, flèches | fixes | se tracent progressivement |
+| Points, cases, barres | fixes | « pop » avec rebond, cascade, croissance |
+| Documents (captures) | fixes | glissent et apparaissent, puis avancent lentement |
+| Photos | fixes | lent zoom + panoramique (Ken Burns) |
+| SC-01 | autocar posé | l'autocar roule sur la route pendant que le tracé se dessine |
+| Caméra | zoom ffmpeg | léger travelling avant continu sur chaque plan |
+| Son | voix seule | voix + effets sonores calés sur les animations |
+
+Références suivies : vidéos explicatives YouTube (arcs, cartes qui apparaissent), publicité LangEase (mots
+qui apparaissent un par un avec flou, compteur), démo SKUVE (frappe, éléments qui flottent).
+
+## Effets sonores
+
+- Synthétisés par le script (numpy). Ils ne viennent d'aucune banque de sons et n'ont donc aucun droit tiers.
+- Whoosh à chaque changement de plan.
+- Petit « pop » quand un texte apparaît.
+- Tic-tac de compteur, puis « ding » quand le chiffre arrive.
+- Souffle quand un trait se dessine.
+- Coup sourd quand un pays surgit.
+- Bruit de papier quand un document glisse.
+- Effets liés au récit :
+  - notification SMS sur SC-03 et SC-19 ;
+  - billets sur SC-18 ;
+  - impact grave sur SC-04, SC-28 et SC-37.
+- Au plus 3 effets d'animation par plan, pour ne pas saturer l'écoute.
+- Crête des effets à −17 dBFS, sous la voix. La liste complète des effets avec leurs instants est dans
+  `research/production/3_5/montage_v3.json`.
+
+## Ce qui ne change pas
+
+- **Voix off :** le fichier reçu est posé à t = 0, sans coupe, sans changement de vitesse et à gain 1.
+- **Timeline :** identique au v2 (`research/production/3_4/montage.json`), contrôlée par le test.
+- **Verrou :** contrôlé avant le rendu. Les textes à l'écran restent ceux du storyboard v10.
+- **Thème :** « chaine », avec le logo en haut à gauche.
+
+## Fichiers
+
+- `research/production/3_2/outils/moteur_anim.js` : moteur d'animation déterministe. `LK.render(t)` calcule
+  l'état exact du plan à l'instant t.
+- `research/production/3_2/outils/render_plans.mjs` : mode `ANIM` (rendu image par image, plans répartis entre
+  4 processus).
+- `research/production/3_5/build_montage_v3.py` : rendu animé, clips, effets sonores, mixage et assemblage.
+- `research/production/3_5/rendu/MPESA_montage_v3.mp4` : non versionné (trop lourd), à régénérer avec le
+  script.
+- `tests/test_production_3_5.py`.
+
+## Restent à valider avant publication
+
+- Licences des photos et vidéos fournies : la mention « SOURCE À CONFIRMER » est toujours à l'écran.
+- Mention SC-50 « IMAGES : LUKOJI · KINSHASA · 2026 ».
+- Musique de fond : non ajoutée, en attente de demande.
+- Validation humaine finale. Aucune publication sans autorisation explicite.

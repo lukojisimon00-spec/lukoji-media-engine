@@ -167,7 +167,9 @@ P["SC-01"] = () => {
   const a = proj(VILLES.nairobi), b = proj([34.75, 0.55]);
   const t = 0.58, mx = (a[0] + b[0]) / 2 - (b[1] - a[1]) * 0.2, my = (a[1] + b[1]) / 2 + (b[0] - a[0]) * 0.2;
   const bx = (1 - t) ** 2 * a[0] + 2 * (1 - t) * t * mx + t * t * b[0], by = (1 - t) ** 2 * a[1] + 2 * (1 - t) * t * my + t * t * b[1];
-  return svgLayer(svg + fil(a, b, 0.2, 5) + point(a, 8, C.blanc) + autocar(bx, by - 34, 0.55))
+  // en animation, l'autocar suit la route (data-suivre) ; en image fixe, il est posé à 58 % du trajet
+  return svgLayer(svg + fil(a, b, 0.2, 5).replace("<path", '<path id="route"') + point(a, 8, C.blanc)
+    + (process.env.ANIM ? `<g data-suivre="route" data-dy="-34" data-s="0.55">${autocar(0, 0, 1)}</g>` : autocar(bx, by - 34, 0.55)))
     + mention("ILLUSTRATION") + txt(ML, 420, 560, "titre", te("SC-01", 0)) + source(te("SC-01", 1));
 };
 P["SC-04"] = () => txt(0, 380, W, "geant", te("SC-04", 0), "text-align:center")
@@ -397,6 +399,29 @@ const TMP = fs.mkdtempSync(path.join(os.tmpdir(), "lukoji32-"));
 async function ouvrir(html) { const f = path.join(TMP, "page.html"); fs.writeFileSync(f, html); await page.goto("file://" + f, { waitUntil: "load" }); }
 const inter = (a, b) => a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
 const controle = [];
+// Mode animation (atelier 3.5) : ANIM = fichier {plan: durée_s}, FRAMES = dossier des images, SCENES = plans à rendre (parallélisme).
+const ANIM = process.env.ANIM ? JSON.parse(fs.readFileSync(process.env.ANIM, "utf8")) : null;
+const FPS_ANIM = 30;
+const MOTEUR = fs.readFileSync(path.join(HERE, "moteur_anim.js"), "utf8");
+if (ANIM && process.env.SCENES) { const garder = new Set(process.env.SCENES.split(",")); SPEC.scenes = SPEC.scenes.filter(s => garder.has(s.id)); }
+async function animer(s) {
+  const duree = ANIM[s.id];
+  if (duree === undefined || s.id === "SC-38") return;
+  const dir = path.join(process.env.FRAMES, s.id);
+  fs.rmSync(dir, { recursive: true, force: true });
+  fs.mkdirSync(dir, { recursive: true });
+  await page.addScriptTag({ content: MOTEUR });
+  await page.evaluate(d => LK.init(d), duree);
+  const n = Math.max(1, Math.round(duree * FPS_ANIM));
+  const alpha = s.id === "SC-50" || !!s.video;
+  for (let i = 0; i < n; i++) {
+    await page.evaluate(t => LK.render(t), i / FPS_ANIM);
+    const nom = path.join(dir, String(i).padStart(5, "0") + (alpha ? ".png" : ".jpg"));
+    await page.screenshot(alpha ? { path: nom, omitBackground: true } : { path: nom, type: "jpeg", quality: 92 });
+  }
+  fs.writeFileSync(path.join(dir, "evenements.json"), JSON.stringify(await page.evaluate(() => LK.events())));
+  console.log(s.id, n, "images");
+}
 const THEMES_A_RENDRE = (process.env.THEMES || "sombre,chaine").split(",");
 for (const theme of THEMES_A_RENDRE) {
 Object.assign(C, THEMES[theme]);
@@ -405,8 +430,9 @@ for (const s of SPEC.scenes) {
   const f = P[s.id];
   if (!f) throw new Error(`gabarit manquant : ${s.id}`);
   const logo = AVEC_LOGO ? `<img class="logo" src="file://${path.join(ROOT, "brand/originals", C.logo)}">` : "";
-  await ouvrir(`<!doctype html><html><head><meta charset="utf-8"><style>${css()}</style></head><body>${f()}${logo}</body></html>`);
+  await ouvrir(`<!doctype html><html><head><meta charset="utf-8"><style>${css()}</style></head><body><div id="scene" style="position:absolute;left:0;top:0;width:${W}px;height:${H}px">${f()}</div>${logo}</body></html>`);
   await page.evaluate(() => document.fonts.ready);
+  if (ANIM) { await animer(s); continue; }
   const boxes = await page.$$eval(".k", els => els.map(e => { const r = e.getBoundingClientRect(); const t = e.textContent; return { t, x: r.x, y: r.y, w: r.width, h: r.height }; }));
   // pour les blocs de texte, mesurer l'étendue réelle du texte (et non la largeur de la boîte)
   const txtBoxes = await page.$$eval(".k", els => els.map(e => { const rg = document.createRange(); rg.selectNodeContents(e); const r = e.textContent ? rg.getBoundingClientRect() : e.getBoundingClientRect(); return { t: e.textContent, x: r.x, y: r.y, w: r.width, h: r.height }; }));
@@ -422,6 +448,7 @@ for (const s of SPEC.scenes) {
   console.log(theme, s.id, pb.length ? "⚠ " + pb.join(" | ") : "ok");
 }
 }
+if (ANIM) { await browser.close(); fs.rmSync(TMP, { recursive: true, force: true }); process.exit(0); }
 // planche contact
 await page.setViewportSize({ width: 1920, height: 1500 });
 for (const theme of THEMES_A_RENDRE) {
