@@ -15,3 +15,7 @@ research/production/3_5/rendu/
 research/production/shorts/*/_frames/
 research/production/shorts/*/_clips/
 research/production/shorts/*/rendu/
+research/production/longues/*/_frames/
+research/production/longues/*/_clips/
+research/production/longues/*/rendu/
+research/production/longues/*/cartes.js

@@ -1,6 +1,6 @@
 # Vidéo longue n° 2 — « Le Congo ferme le robinet du cobalt »
 
-Statut : **brouillon de script v1**, à valider par vous avant l'enregistrement. Rien n'est produit ni publié.
+Statut : **voix off reçue le 4 décembre 2026, montage v1 réalisé** (voir la section « Montage » en fin de fichier). Rien n'est publié.
 
 - **Pourquoi ce sujet** : c'est l'actualité économique de la RDC en ce moment. L'ARECOMS a annoncé le 23 novembre 2026 la suspension de **toutes** les exportations de cobalt à partir du 30 novembre, sans date de fin.
 - **Angle LUKOJI** : produire beaucoup ne suffit pas, c'est celui qui transforme qui fixe le prix. La leçon s'applique à tout vendeur (fil rouge vers le service vidéo).
@@ -82,3 +82,34 @@ Les sites d'actualité sont bloqués par le réseau de cet environnement. Les fa
 - **Chiffres animés** : les quotas et le calendrier 2025 → 2026 → mars 2027.
 - **Comparaison de la boulangerie** (SEQ-03) : animation en aplats.
 - **SEQ-09** : retour aux visuels produits des Shorts, « brut » contre « mis en valeur ».
+
+## Montage (v1)
+
+- **Production** : `research/production/longues/VL_02/`. Commande : `python3 research/production/longues/VL_02/build_vl02.py <voix_off.wav>`.
+  La sortie `rendu/VL02_cobalt.mp4` n'est pas versionnée.
+- **Format et durée** : 1920 × 1080, 30 i/s.
+  - Voix off : 6 min 35,6 s, posée telle quelle (ni coupe, ni vitesse, ni gain).
+  - Avec la carte slogan : environ 6 min 42 s.
+  - La voix, dite à un débit soutenu, est plus courte que les 8 à 10 min visées. La vidéo n'est pas allongée artificiellement.
+- **Style** : celui des deux références fournies (« Demandez à Studio », tutoriel YouTube sur les revenus publicitaires), dans la charte LUKOJI.
+  - Typographie mot à mot calée sur la transcription.
+  - Cartes photo arrondies qui flottent, étiquettes pleines, texte en écho.
+  - Schémas et cartes qui se tracent.
+  - Alternance fond clair et fond noir à lueur orange.
+  - 50 plans, 8 chapitres numérotés.
+- **Images** :
+  - les 4 photos envoyées (minerai en main, mains d'un creuseur, tas de minerai, cobalt métal) ;
+  - 3 photos de produits reprises du Short n° 1 (séquence « votre produit ») ;
+  - cartes Natural Earth (domaine public).
+  - Aucune image générée par IA.
+- **Chiffres à l'écran** : uniquement ceux du script (≈ 3/4, dates, quotas, 4 mois). Les deux courbes de prix sont marquées « courbe illustrative » : elles ne portent aucune valeur.
+- **Son** :
+  - musique originale synthétisée, environ 11 dB sous la voix, dont l'intensité suit les chapitres ;
+  - effets synthétisés, déclarés dans l'animation, donc synchrones avec l'image, plus discrets que dans les Shorts.
+- **Marque** : logo LUKOJI animé en haut à gauche pendant toute la vidéo (blanc sur fond sombre, noir sur fond clair), puis carte « INNOVER · CRÉER · IMPACTER ».
+
+### À régler avant publication
+
+- **Droits des photos** : la photo des mains d'un creuseur porte la mention « © Michel Lunanga/Getty Images ». La photo du cobalt métal ressemble à une image de Wikimedia Commons, sous licence à vérifier, avec mention d'auteur obligatoire. La source des deux autres photos est à préciser. Sans licence, il faut les remplacer.
+- **Faits** : à confirmer sur une source primaire (voir le tableau « Vérification des faits » ci-dessus).
+- **Mise à jour** : la vidéo dit « Dans quatre mois, on saura… ». Elle doit être publiée rapidement, tant que la suspension est d'actualité.
