@@ -19,7 +19,9 @@ const vide = path.join(out, `_page_${a}.htm`);
 fs.writeFileSync(vide, `<!doctype html><html><head><meta charset="utf-8"></head><body></body></html>`);
 await page.goto("file://" + vide);
 await page.evaluate(([b, f]) => { window.BASE = b; window.FONTS = f; }, ["file://" + HERE, "file://" + path.join(ROOT, "brand/fonts")]);
+await page.evaluate(d => { window.DRAPEAUX = d; }, "file://" + path.join(ROOT, "research/production/3_2/outils/node_modules/flag-icons/flags/4x3"));
 await page.addScriptTag({ path: path.join(HERE, "cartes.js") });
+await page.addScriptTag({ path: path.join(ROOT, "research/production/commun/carte_lukoji.js") });
 await page.addScriptTag({ path: path.join(HERE, "anim_vl02.js") });
 await page.evaluate(async () => {
   await document.fonts.ready;

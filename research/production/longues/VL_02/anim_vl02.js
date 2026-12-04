@@ -201,39 +201,17 @@ img{display:block}
   };
   const curseur = `<svg width="64" height="76" viewBox="0 0 43 50"><path d="M3 2 L3 38 L12 30 L18 45 L25 42 L19 28 L31 28 Z" fill="#fff" stroke="#0B0B0B" stroke-width="3" stroke-linejoin="round"/></svg>`;
 
-  // carte (SVG) : Afrique / RDC / monde, depuis cartes.js
-  function carteAfrique(c, x, y, s, t0) {
-    const A = K.afrique;
-    const e = bloc(c, x, y, `<svg width="${A.w * s}" height="${A.h * s}" viewBox="0 0 ${A.w} ${A.h}">${A.pays.map(d => `<path d="${d}" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.35)" stroke-width="1.2"/>`).join("")}<path class="rdc" d="${A.rdc}" fill="#FF8A00" stroke="#FFD23F" stroke-width="2.5"/></svg>`);
-    anim(c, e, t0, { mode: "fade", d: 0.6 });
-    return e;
+  // cartes : module commun LUKOJI (research/production/commun/carte_lukoji.js), style fixe pour toutes les vidéos
+  function carte(c, nom, focus, t0) {
+    const k = CarteLukoji.creer(c.el, K[nom], { focus });
+    c.el.insertBefore(k.el, c.el.firstChild);
+    k.fond(t0, 0.6);
+    reg(c, t => k.maj(t));
+    son(t0, "whoosh_court");
+    return k;
   }
-  function carteRDC(c, x, y, s, t0, sombre = true) {
-    const R = K.rdc;
-    const e = bloc(c, x, y, `<svg width="${R.w * s}" height="${R.h * s}" viewBox="0 0 ${R.w} ${R.h}"><path class="tr" pathLength="1" d="${R.rdc}" fill="${sombre ? "rgba(255,138,0,.16)" : "rgba(255,138,0,.12)"}" stroke="#FF8A00" stroke-width="5"/></svg>`);
-    trace(c, e, t0, 1.2);
-    anim(c, e, t0, { mode: "fade", d: 0.3 });
-    return e;
-  }
-  function epingle(c, x, y, nom, t0, o = {}) {
-    const e = bloc(c, x - 22, y - 22, `<div style="width:44px;height:44px;border-radius:50%;background:#FF5A00;border:6px solid #fff;box-shadow:0 0 0 10px rgba(255,90,0,.25)"></div><div class="m" style="position:absolute;left:${o.gauche ? "auto" : "58px"};right:${o.gauche ? "58px" : "auto"};top:2px;font-size:30px;white-space:nowrap;color:var(--ink);background:${o.fond || "transparent"};padding:2px 8px;border-radius:8px">${nom}</div>`);
-    son(t0, "pop");
-    return anim(c, e, t0, { mode: "pop", d: 0.45 });
-  }
-  function carteMonde(c, x, y, s, t0) {
-    const M = K.monde;
-    const e = bloc(c, x, y, `<svg width="${M.w * s}" height="${M.h * s}" viewBox="0 0 ${M.w} ${M.h}"><path d="${M.fond}" fill="rgba(255,255,255,.09)" stroke="rgba(255,255,255,.22)" stroke-width="1"/><path class="rdc" d="${M.rdc}" fill="#FF8A00"/><path class="chine" d="${M.chine}" fill="rgba(255,255,255,.09)"/><path class="indo" d="${M.indonesie}" fill="rgba(255,255,255,.09)"/></svg>`);
-    anim(c, e, t0, { mode: "fade", d: 0.6 });
-    return e;
-  }
-  // arc animé entre deux points d'une carte du monde (coordonnées écran)
-  function arc(c, x1, y1, x2, y2, t0, d, coul = "#FFD23F") {
-    const mx = (x1 + x2) / 2, my = Math.min(y1, y2) - 220;
-    const e = bloc(c, 0, 0, `<svg width="${W}" height="${H}"><path class="tr" pathLength="1" d="M${x1} ${y1} Q${mx} ${my} ${x2} ${y2}" stroke="${coul}" stroke-width="7" stroke-dasharray="1 1"/></svg>`);
-    trace(c, e, t0, d);
-    son(t0, "whoosh");
-    return e;
-  }
+  const lieu = (k, nom, x, y, t0, o = {}) => { son(t0, "pop"); return k.lieu(x, y, nom, t0, o); };
+  const drap = (k, iso, x, y, h, t0) => { son(t0, "bloop"); return k.drapeau(iso, x, y, h, t0); };
 
   // ================================================================== SEQ-01 — accroche
   // S01 · « Dans votre poche, il y a un téléphone. »
@@ -253,7 +231,9 @@ img{display:block}
     son(3.24, "pop");
     const rem = bat.querySelector(".rem");
     reg(c, t => rem.style.height = (100 * oC(P(t, 4.5, 0.9))).toFixed(1) + "%");
-    const R = K.rdc, rdc = bloc(c, 855, 470, `<svg width="210" height="210" viewBox="0 0 900 900"><path d="${R.rdc}" fill="#0B0B0B" opacity=".85"/></svg>`);
+    const rdc = bloc(c, 855, 470, `<svg width="210" height="210"><path d="${K.rdc_villes.pays["180"]}" fill="#0B0B0B" opacity=".85"/></svg>`);
+    { const n = K.rdc_villes.pays["180"].match(/-?\d+(\.\d+)?/g).map(Number), xs = n.filter((_, i) => i % 2 === 0), ys = n.filter((_, i) => i % 2 === 1);
+      const x0 = Math.min(...xs), y0 = Math.min(...ys); rdc.firstChild.setAttribute("viewBox", `${x0} ${y0} ${Math.max(...xs) - x0} ${Math.max(...ys) - y0}`); }
     anim(c, rdc, 5.08, { mode: "pop" });
     son(5.08, "scintille");
     txt(c, 100, 420, [[40, "DANS@2.9 SA@3.08 BATTERIE,@3.24", "m"]], { w: 600 });
@@ -346,19 +326,16 @@ img{display:block}
     pill(c, 1180, 420, "SURTOUT", 40.32, { size: 32, bg: "#FF5A00", fg: "#fff" });
   });
   // S09 · « Au Congo, on ne le cherche presque jamais pour lui-même. Il sort de terre avec le cuivre, Katanga, Kolwezi, Lubumbashi. »
-  SC(42.2, 49.6, true, c => {
-    const R = K.rdc, s = 0.95, X = 920, Y = 80;
-    carteRDC(c, X, Y, s, 42.4);
-    const v = R.villes;
-    // région du Katanga (zone indicative autour de Kolwezi et Lubumbashi)
-    const kat = bloc(c, X + (v.kolwezi[0] - 150) * s, Y + (v.kolwezi[1] - 120) * s, `<div style="width:${360 * s}px;height:${230 * s}px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,210,63,.45),rgba(255,210,63,0))"></div>`);
-    anim(c, kat, 47.14, { mode: "pop" });
-    pill(c, X + (v.kolwezi[0] - 120) * s, Y + (v.kolwezi[1] + 120) * s, "KATANGA", 47.14, { size: 34 });
-    epingle(c, X + v.kolwezi[0] * s, Y + v.kolwezi[1] * s, "KOLWEZI", 48.08, { gauche: true });
-    epingle(c, X + v.lubumbashi[0] * s, Y + v.lubumbashi[1] * s, "LUBUMBASHI", 48.76);
+  SC(42.2, 49.6, false, c => {
+    const k = carte(c, "rdc_katanga", { "180": "degrade" }, 42.2), v = K.rdc_katanga.points;
+    k.dessiner("180", 42.5, 1.1);
+    drap(k, "cd", 1180, 330, 84, 42.9);
+    pill(c, v.kolwezi[0] - 230, v.kolwezi[1] - 120, "KATANGA", 47.14, { size: 34, bg: "#0B0B0B", fg: "#FFD23F" });
+    lieu(k, "KOLWEZI", v.kolwezi[0], v.kolwezi[1], 48.08, { important: true, gauche: true, taille: 30 });
+    lieu(k, "LUBUMBASHI", v.lubumbashi[0], v.lubumbashi[1], 48.76, { taille: 30 });
     txt(c, 120, 200, [[44, "AU@42.38 CONGO,@42.6", "m"], [60, "ON@43.3 NE@43.4 LE@43.52 CHERCHE@43.54 PRESQUE@43.66 JAMAIS@43.84 POUR@44.12 LUI-MÊME.@44.44"]], { w: 740 });
     txt(c, 120, 520, [[52, "IL@44.94 SORT@45.08 DE@45.24 TERRE@45.38 AVEC@45.5 LE"], [120, "*CUIVRE.@45.92"]], { w: 740 });
-    photo(c, "photo_3_minerai_tas.jpg", 130, 790, 420, 230, 46.8, { legende: "MINERAI · KATANGA", rot: -2 });
+    photo(c, "photo_3_minerai_tas.jpg", 130, 790, 420, 230, 46.8, { legende: "MINERAI", rot: -2 });
   });
   // S10 · « C'est un sous-produit. Les mines extraient le cuivre et le cobalt vient avec. Retenez bien ce détail. »
   SC(49.6, 58.0, false, c => {
@@ -444,16 +421,15 @@ img{display:block}
     pill(c, 1100, 720, "… ET CHEZ LES ACHETEURS", 82.02, { size: 40, bg: "#0B0B0B", fg: "#FFD23F" });
   });
   // S15 · « Le cobalt congolais part en grande partie brut… surtout vers la Chine, où il est raffiné puis transformé en batteries. »
-  SC(82.9, 90.2, true, c => {
-    const s = 0.98, X = 80, Y = 150, M = K.monde;
-    carteMonde(c, X, Y, s, 82.95);
-    const pr = M.points, px = p => [X + p[0] * s, Y + p[1] * s];
-    const [rx, ry] = px(pr.katanga), [cx, cy] = px(pr.chine);
-    const chi = c.el.querySelector(".chine");
-    reg(c, t => chi.setAttribute("fill", P(t, 87.68, 0.4) > 0.5 ? "#FFD23F" : "rgba(255,255,255,.09)"));
-    arc(c, rx, ry, cx, cy, 86.3, 1.6);
-    epingle(c, rx, ry, "RDC", 83.52, { gauche: true, fond: "rgba(11,11,11,.7)" });
-    epingle(c, cx, cy, "CHINE", 87.68, { fond: "rgba(11,11,11,.7)" });
+  SC(82.9, 90.2, false, c => {
+    const k = carte(c, "monde_chine", { "180": "degrade", "156": "jaune" }, 82.9), v = K.monde_chine.points;
+    k.dessiner("180", 83.0, 0.9).dessiner("156", 87.4, 0.8);
+    k.trajet(v.katanga, v.chine, 86.3, 1.4, { courbe: -0.25 });
+    son(86.3, "whoosh");
+    lieu(k, "RDC", v.katanga[0], v.katanga[1], 83.52, { gauche: true });
+    lieu(k, "CHINE", v.chine[0], v.chine[1], 87.68, { important: true });
+    drap(k, "cd", v.katanga[0] - 190, v.katanga[1] + 40, 60, 83.7);
+    drap(k, "cn", v.chine[0] + 40, v.chine[1] + 30, 60, 87.9);
     pill(c, 120, 820, "BRUT", 84.78, { size: 40, bg: "#9A9A9A", fg: "#0B0B0B" });
     pill(c, 300, 820, "→ RAFFINÉ", 88.32, { size: 40 });
     pill(c, 590, 820, "→ BATTERIES", 89.42, { size: 40, bg: "#FF5A00", fg: "#fff" });
@@ -523,21 +499,19 @@ img{display:block}
     txt(c, 140, 900, [[40, "C'EST@112.34 EXACTEMENT@112.68 CE@113.28 QUI@113.52 EST@113.58 ARRIVÉ.@113.64", "m"]], { w: 1200 });
   });
   // S20 · « Des fabricants de batteries cherchent à utiliser moins de cobalt. Et l'Indonésie monte en puissance comme nouveau producteur. »
-  SC(114.4, 121.4, true, c => {
+  SC(114.4, 121.4, false, c => {
     txt(c, 120, 170, [[40, "À@114.58 CELA@114.94 S'AJOUTENT…", "m"]], { w: 900 });
-    const bat = bloc(c, 140, 300, `<div style="color:#fff">${I.batterie(460, 4)}</div>`);
+    const bat = bloc(c, 140, 300, I.batterie(460, 4));
     anim(c, bat, 115.66, { mode: "up" });
     const moins = bloc(c, 470, 300, `<div class="t" style="font-size:80px;background:#2F6FB3;color:#fff;border-radius:50%;width:170px;height:170px;display:flex;align-items:center;justify-content:center">−Co</div>`);
     anim(c, moins, 117.14, { mode: "pop" });
     son(117.14, "pop");
     txt(c, 140, 560, [[44, "DES@115.48 FABRICANTS@115.66 DE@116.0 BATTERIES", "m"], [70, "*MOINS@117.14 DE@117.54 COBALT@117.68"]], { w: 800 });
-    const s = 0.58, X = 820, Y = 230, M = K.monde;
-    const cm = bloc(c, X, Y, `<svg width="${M.w * s}" height="${M.h * s}" viewBox="0 0 ${M.w} ${M.h}"><path d="${M.fond}" fill="rgba(255,255,255,.09)" stroke="rgba(255,255,255,.2)" stroke-width="1.5"/><path d="${M.rdc}" fill="#FF8A00"/><path class="indo" d="${M.indonesie}" fill="rgba(255,255,255,.09)"/></svg>`);
-    anim(c, cm, 118.3, { mode: "fade", d: 0.5 });
-    const ind = cm.querySelector(".indo");
-    reg(c, t => ind.setAttribute("fill", P(t, 118.72, 0.3) > 0.5 ? "#4FB3FF" : "rgba(255,255,255,.09)"));
-    epingle(c, X + M.points.indonesie[0] * s, Y + M.points.indonesie[1] * s, "INDONÉSIE", 118.72, { gauche: true, fond: "rgba(11,11,11,.7)" });
-    pill(c, 1100, 830, "NOUVEAU PRODUCTEUR", 120.16, { size: 40, bg: "#4FB3FF", fg: "#0B0B0B" });
+    const k = carte(c, "monde_indonesie", { "180": "degrade", "360": "orange" }, 118.0), v = K.monde_indonesie.points;
+    k.dessiner("180", 118.1, 0.6).dessiner("360", 118.6, 0.8);
+    lieu(k, "INDONÉSIE", v.indonesie[0], v.indonesie[1], 118.72, { important: true, gauche: true });
+    drap(k, "id", v.indonesie[0] - 130, v.indonesie[1] + 40, 60, 119.0);
+    pill(c, 1100, 830, "NOUVEAU PRODUCTEUR", 120.16, { size: 40, bg: "#0B0B0B", fg: "#FFD23F" });
   });
   // S21 · boulangerie 2 : « obligée de cuire du pain chaque fois qu'elle cuit des gâteaux… le pain s'entasse… le brader »
   SC(121.4, 133.6, false, c => {
@@ -563,7 +537,7 @@ img{display:block}
   });
   // S22 · « Le Congo s'est retrouvé dans une situation étrange. Le plus gros vendeur du marché, mais incapable d'empêcher son prix de chuter. »
   SC(133.6, 140.3, true, c => {
-    photo(c, "photo_3_minerai_tas.jpg", 1060, 200, 720, 520, 133.8, { rot: 2, legende: "MINERAI DE CUIVRE ET DE COBALT" });
+    photo(c, "photo_3_minerai_tas.jpg", 1060, 200, 720, 520, 133.8, { rot: 2, legende: "MINERAI" });
     txt(c, 120, 200, [[44, "UNE@134.7 SITUATION@134.84", "m"], [110, "*ÉTRANGE.@135.16"]], { w: 900 });
     pill(c, 130, 470, "LE PLUS GROS VENDEUR", 136.44, { size: 44 });
     const fl = bloc(c, 140, 600, I.fleche(220, true));
@@ -684,15 +658,17 @@ img{display:block}
     son(209.14, "boom");
   });
   // S29 · « Les quotas attribués mais pas encore utilisés ne seront pas reportés… ce qui n'est pas sorti avant le 30 novembre reste au pays. »
-  SC(210.2, 222.0, true, c => {
+  SC(210.2, 222.0, false, c => {
     txt(c, 140, 170, [[44, "AUTRE@210.36 DÉTAIL@210.72 QUI", "m"], [90, "*PIQUE.@211.14"]], { w: 900 });
     const q = bloc(c, 140, 420, `<div class="carte" style="width:640px;padding:28px 34px;border-radius:20px"><div class="m" style="font-size:24px;color:#555">QUOTA ATTRIBUÉ</div><div style="height:40px;background:#eee;border-radius:10px;margin:18px 0;overflow:hidden;display:flex"><div style="width:45%;background:#9A9A9A"></div><div class="nu" style="width:55%;background:${GR}"></div></div><div style="display:flex;justify-content:space-between" class="m"><span style="font-size:22px;color:#555">UTILISÉ</span><span style="font-size:22px;color:#FF5A00">PAS ENCORE UTILISÉ</span></div></div>`);
     anim(c, q, 211.9, { mode: "up" });
     const nu = q.querySelector(".nu");
     reg(c, t => nu.style.opacity = (1 - 0.8 * P(t, 215.08, 0.6)).toFixed(2));
     pill(c, 260, 700, "PAS REPORTÉ AUTOMATIQUEMENT", 215.08, { size: 40, bg: "#FF5A00", fg: "#fff", mode: "stamp", sfx: "boom" });
-    carteRDC(c, 1060, 120, 0.82, 217.3);
-    const cad = bloc(c, 1390, 400, `<div style="color:#fff">${I.cadenas(150)}</div>`);
+    const k = carte(c, "rdc_bloquee", { "180": "degrade" }, 217.0);
+    k.dessiner("180", 217.3, 1.0);
+    drap(k, "cd", 1140, 200, 72, 217.8);
+    const cad = bloc(c, 1370, 400, I.cadenas(150));
     anim(c, cad, 220.66, { mode: "pop" });
     son(220.66, "clic");
     txt(c, 140, 820, [[40, "CE@218.84 QUI@218.94 N'EST@219.04 PAS@219.16 SORTI@219.3 AVANT@219.56 LE@219.68 30@219.78 NOVEMBRE…@219.88", "m"], [80, "*RESTE_AU_PAYS.@220.66"]], { w: 1400 });
@@ -737,17 +713,14 @@ img{display:block}
     son(241.54, "bloop_bas");
     pill(c, 140, 760, "PUISER DANS LES STOCKS", 241.54, { size: 36 });
     pill(c, 140, 850, "CHERCHER AILLEURS", 242.78, { size: 36, bg: "#0B0B0B", fg: "#FFD23F" });
-    const s = 0.55, X = 800, Y = 480, M = K.monde;
-    const cm = bloc(c, X, Y, `<svg width="${M.w * s}" height="${M.h * s}" viewBox="0 0 ${M.w} ${M.h}"><path d="${M.fond}" fill="#E4E4DE" stroke="#fff" stroke-width="1.5"/><path d="${M.rdc}" fill="#FF8A00"/><path class="indo" d="${M.indonesie}" fill="#E4E4DE"/></svg>`);
-    anim(c, cm, 243.0, { mode: "fade", d: 0.5 });
-    const ind = cm.querySelector(".indo");
-    reg(c, t => ind.setAttribute("fill", P(t, 246.14, 0.3) > 0.5 ? "#2F6FB3" : "#E4E4DE"));
-    epingle(c, X + M.points.indonesie[0] * s, Y + M.points.indonesie[1] * s, "INDONÉSIE", 246.14, { gauche: true, fond: "rgba(255,255,255,.85)" });
+    const k = carte(c, "monde_acheteurs", { "180": "degrade", "360": "orange" }, 243.0), v = K.monde_acheteurs.points;
+    k.dessiner("180", 243.1, 0.6).dessiner("360", 245.9, 0.7);
+    lieu(k, "INDONÉSIE", v.indonesie[0], v.indonesie[1], 246.14, { important: true, gauche: true, taille: 30 });
     txt(c, 820, 400, [[36, "CERTAINS@244.2 GROUPES@244.56 : UNE@245.06 PARTIE@245.1 VIENT@245.8 DÉJÀ@245.96 D'INDONÉSIE.@246.14", "m"]], { w: 1000 });
   });
   // S33 · « Et les mines ? Elles continuent de produire du cuivre, donc du cobalt. Mais ce cobalt doit attendre, stocké, sans être payé. »
   SC(247.3, 254.9, true, c => {
-    photo(c, "photo_3_minerai_tas.jpg", 960, 170, 840, 450, 247.4, { rot: 2, legende: "MINERAI STOCKÉ" });
+    photo(c, "photo_3_minerai_tas.jpg", 960, 170, 840, 450, 247.4, { rot: 2, legende: "MINERAI" });
     txt(c, 140, 200, [[44, "ET@247.4 LES", "m"], [120, "*MINES@247.66 ?"]], { w: 760 });
     txt(c, 140, 450, [[40, "ELLES@248.42 CONTINUENT@248.62 DE@248.9 PRODUIRE@249.02", "m"], [40, "DU@249.2 CUIVRE,@249.32 DONC@249.9 DU@250.0 COBALT.@250.16", "m"]], { w: 760 });
     const hor = bloc(c, 140, 700, `<div style="display:flex;align-items:center;gap:30px;color:#fff">${I.horloge(150)}<div><div class="t" style="font-size:60px">LE COBALT <span class="g">ATTEND</span></div><div class="m" style="font-size:32px;color:#BDBDBD;margin-top:10px">STOCKÉ · SANS ÊTRE PAYÉ</div></div></div>`);
@@ -834,11 +807,11 @@ img{display:block}
   SC(304.5, 310.6, false, c => {
     pill(c, 140, 170, "08 · ET VOUS ?", 304.62, { size: 30, bg: "#0B0B0B", fg: "#FFD23F" });
     txt(c, 140, 250, [[54, "PARCE@304.62 QUE@304.88 VOUS,@305.0"], [110, "*ENTREPRENEUR@305.58"]], { w: 1000 });
-    const R = K.rdc, s = 0.88, X = 1060, Y = 110;
-    const cr = bloc(c, X, Y, `<svg width="${R.w * s}" height="${R.h * s}" viewBox="0 0 ${R.w} ${R.h}"><path d="${R.rdc}" fill="#ECECE6" stroke="#0B0B0B" stroke-width="4"/></svg>`);
-    anim(c, cr, 305.3, { mode: "fade", d: 0.4 });
-    epingle(c, X + R.villes.kinshasa[0] * s, Y + R.villes.kinshasa[1] * s, "KINSHASA", 306.1);
-    epingle(c, X + R.villes.lubumbashi[0] * s, Y + R.villes.lubumbashi[1] * s, "LUBUMBASHI", 306.94, { gauche: true });
+    const k = carte(c, "rdc_villes", { "180": "degrade" }, 304.6), v = K.rdc_villes.points;
+    k.dessiner("180", 304.8, 1.0);
+    drap(k, "cd", 1640, 300, 72, 305.4);
+    lieu(k, "KINSHASA", v.kinshasa[0], v.kinshasa[1], 306.1, { important: true });
+    lieu(k, "LUBUMBASHI", v.lubumbashi[0], v.lubumbashi[1], 306.94, { gauche: true });
     pill(c, 1540, 180, "… OU AILLEURS", 307.68, { size: 34 });
     txt(c, 140, 600, [[44, "VOUS@308.54 ÊTES@308.6 PEUT-ÊTRE@308.72 DANS", "m"], [64, "LA@309.18 MÊME@309.28 SITUATION@309.42"], [64, "QUE@309.72 LE@309.94 *COBALT.@310.0"]], { w: 900 });
   });

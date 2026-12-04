@@ -52,3 +52,6 @@ Faire comprendre aux entrepreneurs **pourquoi la vidéo et la communication font
 | 6 | En ligne | Votre page Facebook est votre vitrine | « Une vitrine sale fait fuir les clients. La vôtre est en ligne. » |
 | 7 | Vente directe | Répondre à « c'est trop cher » | « Quand un client dit "c'est trop cher", il ne dit pas non. » |
 | 8 | Art oratoire | Raconter plutôt que lister | « Personne ne se souvient d'une liste. Tout le monde se souvient d'une histoire. » |
+
+- **Cartes** (demande du 04/12) : toute carte d'un Short reprend exactement le style des vidéos longues, celui du pilote M-Pesa.
+  Le style est décrit dans `docs/CHARTE_MONTAGE_LUKOJI.md` et passe par le module commun `research/production/commun/`. Il ne change pas, même si le montage change.

@@ -1,0 +1,116 @@
+// Cartes LUKOJI — rendu et animation dans la page (navigateur), communs à TOUTES les vidéos, longues et courtes.
+// Style fixe, repris du pilote M-Pesa (thème « chaine », docs/CHARTE_MONTAGE_LUKOJI.md) :
+//   - pays voisins en aplat gris clair #E2E1DC, frontières #BDBDBD fines ;
+//   - pays mis en avant : dégradé jaune → orange (#FFD23F → #FF5A00), cerné de noir (3,5 px) ; le contour se dessine
+//     trait par trait, puis le pays se remplit et « respire » légèrement ;
+//   - pays secondaires : aplat jaune #FFD23F ou orange #FF8A00, cernés de noir ;
+//   - lieux : point noir, ou point jaune à halo pour le lieu important ; noms en IBM Plex Mono 600, encre #0B0B0B ;
+//   - trajets : trait noir qui se trace puis « coule » ; ligne de repère orange ;
+//   - drapeaux flag-icons 4:3, liseré blanc et ombre, arrivée en rebond puis léger flottement.
+// Utilisation : const k = CarteLukoji.creer(parent, vue, { focus: {"180": "degrade"}, ... }) puis k.maj(t) à chaque image.
+(function () {
+  const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+  const P = (t, a, d) => cl((t - a) / d);
+  const oC = x => 1 - Math.pow(1 - x, 3);
+  const ioC = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+  const oB = x => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
+  const S = {
+    autre: "#E2E1DC", frontiere: "#BDBDBD", encre: "#0B0B0B", jaune: "#FFD23F", orange: "#FF8A00", rouge: "#FF5A00",
+    trait: 3.5, police: "PX",
+  };
+  let n = 0;
+  function creer(parent, v, o = {}) {
+    const id = "dg" + (++n);
+    const remp = f => f === "degrade" ? `url(#${id})` : f === "jaune" ? S.jaune : f === "orange" ? S.orange : f;
+    let s = `<svg width="${v.w}" height="${v.h}" viewBox="0 0 ${v.w} ${v.h}" style="position:absolute;left:0;top:0;overflow:visible"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${S.jaune}"/><stop offset="1" stop-color="${S.rouge}"/></linearGradient></defs><g class="fond">`;
+    const focus = o.focus || {};
+    for (const [pid, d] of Object.entries(v.pays)) if (!(pid in focus)) s += `<path d="${d}" fill="${S.autre}" stroke="${S.frontiere}" stroke-width="1.2"/>`;
+    s += `</g>`;
+    for (const [pid, f] of Object.entries(focus)) s += `<path class="focus" data-id="${pid}" pathLength="1" d="${v.pays[pid]}" fill="${remp(f)}" stroke="${S.encre}" stroke-width="${S.trait}" stroke-linejoin="round" style="fill-opacity:0;stroke-dasharray:1 1;stroke-dashoffset:1"/>`;
+    s += `<g class="sur"></g></svg>`;
+    const el = document.createElement("div");
+    el.className = "carte-lukoji";
+    el.style.cssText = `position:absolute;left:0;top:0;width:${v.w}px;height:${v.h}px`;
+    el.innerHTML = s;
+    parent.appendChild(el);
+    const sur = el.querySelector(".sur"), ups = [];
+    const k = {
+      el, v, ups,
+      // le pays se dessine (contour) puis se remplit, à partir de t0
+      dessiner(pid, t0, d = 1.0) {
+        const p = el.querySelector(`.focus[data-id="${pid}"]`);
+        ups.push(t => {
+          const q = P(t, t0, d);
+          p.style.strokeDashoffset = (1 - ioC(q)).toFixed(4);
+          p.style.visibility = q > 0.003 ? "visible" : "hidden";
+          p.style.fillOpacity = oC(P(t, t0 + d * 0.75, 0.5)).toFixed(3);
+          const b = cl((t - t0 - d * 0.75) / 0.6);
+          p.style.transformOrigin = "center"; p.style.transformBox = "fill-box";
+          p.style.transform = `scale(${(1 + 0.03 * Math.sin(Math.PI * b)).toFixed(4)})`;
+        });
+        return k;
+      },
+      // apparition du fond de carte (fondu)
+      fond(t0, d = 0.6) { const g = el.querySelector(".fond"); ups.push(t => g.style.opacity = oC(P(t, t0, d)).toFixed(3)); return k; },
+      // lieu : point noir (ou jaune à halo) + nom
+      lieu(x, y, nom, t0, opt = {}) {
+        const coul = opt.important ? S.jaune : S.encre;
+        const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+        g.innerHTML = (opt.important ? `<circle cx="${x}" cy="${y}" r="40" fill="${S.jaune}" opacity=".2"/><circle cx="${x}" cy="${y}" r="22" fill="${S.jaune}" opacity=".35"/>` : "")
+          + `<circle cx="${x}" cy="${y}" r="${opt.important ? 11 : 9}" fill="${coul}" stroke="${opt.important ? S.encre : "none"}" stroke-width="2"/>`;
+        sur.appendChild(g);
+        const lb = document.createElement("div");
+        const dx = opt.gauche ? -24 : 24;
+        lb.style.cssText = `position:absolute;top:${y - 22}px;${opt.gauche ? `right:${v.w - x - dx}px;text-align:right` : `left:${x + dx}px`};font-family:${S.police};font-weight:600;font-size:${opt.taille || 34}px;color:${S.encre};white-space:nowrap;letter-spacing:1px`;
+        lb.textContent = nom;
+        el.appendChild(lb);
+        ups.push(t => {
+          const q = P(t, t0, 0.45);
+          g.style.transformOrigin = `${x}px ${y}px`;
+          g.style.transform = `scale(${q <= 0 ? 0 : oB(q).toFixed(3)})`;
+          if (opt.important) g.firstChild.style.opacity = (0.2 * (0.7 + 0.3 * Math.sin(t * 3.2))).toFixed(3);
+          const r = P(t, t0 + 0.12, 0.4);
+          lb.style.opacity = r.toFixed(3);
+          lb.style.transform = `translateX(${((1 - oC(r)) * (opt.gauche ? 20 : -20)).toFixed(1)}px)`;
+        });
+        return k;
+      },
+      // trajet : trait noir courbe qui se trace puis coule
+      trajet(a, b, t0, d = 1.2, opt = {}) {
+        const bend = opt.courbe ?? 0.25;
+        const mx = (a[0] + b[0]) / 2 - (b[1] - a[1]) * bend, my = (a[1] + b[1]) / 2 + (b[0] - a[0]) * bend;
+        const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+        p.setAttribute("d", `M${a[0]},${a[1]} Q${mx},${my} ${b[0]},${b[1]}`);
+        p.setAttribute("fill", "none"); p.setAttribute("stroke", opt.couleur || S.encre);
+        p.setAttribute("stroke-width", opt.epaisseur || 5); p.setAttribute("stroke-linecap", "round");
+        sur.insertBefore(p, sur.firstChild);
+        const L = p.getTotalLength();
+        ups.push(t => {
+          const q = ioC(P(t, t0, d));
+          if (q < 1) { p.style.strokeDasharray = L; p.style.strokeDashoffset = L * (1 - q); }
+          else { p.style.strokeDasharray = "14 12"; p.style.strokeDashoffset = -(t - t0 - d) * 60; }
+          p.style.visibility = q > 0.003 ? "visible" : "hidden";
+        });
+        return k;
+      },
+      // drapeau (rebond puis flottement)
+      drapeau(iso, x, y, h, t0) {
+        const e = document.createElement("div");
+        e.style.cssText = `position:absolute;left:${x}px;top:${y}px;width:${Math.round(h * 4 / 3)}px;height:${h}px`;
+        e.innerHTML = `<img src="${window.DRAPEAUX}/${iso}.svg" style="width:100%;height:100%;display:block;border-radius:${Math.max(4, h / 10)}px;box-shadow:0 6px 18px rgba(0,0,0,.28);outline:3px solid #FFFFFF">`;
+        el.appendChild(e);
+        const ph = n * 1.7;
+        ups.push(t => {
+          const q = P(t, t0, 0.7), a = t - t0;
+          e.style.opacity = oC(cl(q * 1.6)).toFixed(3);
+          e.style.transformOrigin = "left center";
+          e.style.transform = q <= 0 ? "scale(0)" : `perspective(600px) scale(${oB(q).toFixed(3)}) rotate(${((1 - oC(q)) * -12).toFixed(2)}deg) rotateY(${(Math.sin(a * 2.6 + ph) * 9).toFixed(2)}deg) skewY(${(Math.sin(a * 3.1 + ph) * 1.6).toFixed(2)}deg)`;
+        });
+        return k;
+      },
+      maj(t) { for (const f of ups) f(t); },
+    };
+    return k;
+  }
+  window.CarteLukoji = { creer, STYLE: S };
+})();
