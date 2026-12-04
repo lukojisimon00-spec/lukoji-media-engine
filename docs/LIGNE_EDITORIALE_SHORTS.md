@@ -2,7 +2,8 @@
 
 Décision de l'utilisateur du 03/12/2026. Les vidéos courtes (YouTube Shorts, Reels Instagram et Facebook,
 TikTok) n'ont **pas les mêmes sujets** que les vidéos longues. Les vidéos longues restent sur la thématique
-actuelle (histoires d'innovation et d'entrepreneuriat, sourcées).
+actuelle (histoires d'innovation et d'entrepreneuriat, sourcées), à laquelle s'ajoutent depuis le 04/12/2026 les tops,
+les histoires de fortunes et l'actualité (voir `LIGNE_EDITORIALE_LONGUES.md`). **Les vidéos courtes ne changent pas.**
 
 ## Objectif
 
