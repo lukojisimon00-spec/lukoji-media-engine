@@ -39,7 +39,8 @@ SLOGAN = ROOT / "brand/animations/intro_slogan_vertical_1080x1920.mp4"
 DUREE_SLOGAN = 5.5
 TOTAL = DUREE_ANIM + DUREE_SLOGAN
 FILIGRANE = v3.FILIGRANE_ANIME
-FILI_ECHELLE, FILI_X, FILI_Y = 0.5, 46, 58
+FILI_ECHELLE, FILI_X, FILI_Y = 0.75, 28, 36   # logo bien visible (≈ 300 px), affiché dès la 1re image
+FILI_DEBUT = 1.25                              # le symbole est déjà dessiné à cet instant de l'animation
 BLANC = [(0.0, 9.95), (20.9, 27.15), (32.38, 37.5)]   # fonds sombres : filigrane blanc ; ailleurs noir
 FRAMES = HERE / "_frames"
 TMP = HERE / "_clips"
@@ -159,7 +160,7 @@ def main(wav: str) -> int:
     blanc = "+".join(f"between(t,{a},{b})" for a, b in BLANC)
     w = round(720 * FILI_ECHELLE)
     vf = (f"[0:v]fps={FPS},format=yuv420p,setsar=1[an];[1:v]fps={FPS},format=yuv420p,setsar=1[sl];[an][sl]concat=n=2:v=1:a=0[base];"
-          f"[2:v]fps={FPS},chromakey=0x00FF00:0.28:0.06,despill=type=green,format=rgba,scale={w}:-1,"
+          f"[2:v]trim=start={FILI_DEBUT},setpts=PTS-STARTPTS,fps={FPS},chromakey=0x00FF00:0.28:0.06,despill=type=green,format=rgba,scale={w}:-1,"
           f"tpad=stop_mode=clone:stop_duration={TOTAL},colorchannelmixer=aa=0.92,split[lb][l0];[l0]lutrgb=r=0:g=0:b=0[ln];"
           f"[base][ln]overlay={FILI_X}:{FILI_Y}:enable='not({blanc})*lt(t,{DUREE_ANIM})'[a];"
           f"[a][lb]overlay={FILI_X}:{FILI_Y}:enable='({blanc})*lt(t,{DUREE_ANIM})'[v];"

@@ -35,6 +35,9 @@ Faire comprendre aux entrepreneurs **pourquoi la vidéo et la communication font
   - effets sonores denses qui collent à chaque animation, comme dans les vidéos de référence (montées, basses,
     glitchs, clics, frappe…) ;
   - le tout synthétisé par `research/production/shorts/son_shorts.py`.
+- **Logo** (demande du 04/12) : le logo LUKOJI est toujours affiché en haut à gauche, dès la première image et en
+  grand (environ 300 px de large sur 1080). Il est blanc sur les fonds sombres, noir sur les fonds clairs et orange.
+  On utilise le filigrane animé à partir de 1,25 s, quand le symbole est déjà dessiné.
 - **Publication** : vers les 4 comptes (routage de `docs/COMPTES_SOCIAUX.md`), jamais sans autorisation explicite.
 
 ## Premier calendrier (8 vidéos courtes)
