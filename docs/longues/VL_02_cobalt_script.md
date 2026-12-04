@@ -113,3 +113,50 @@ Les sites d'actualité sont bloqués par le réseau de cet environnement. Les fa
 - **Droits des photos** : la photo des mains d'un creuseur porte la mention « © Michel Lunanga/Getty Images ». La photo du cobalt métal ressemble à une image de Wikimedia Commons, sous licence à vérifier, avec mention d'auteur obligatoire. La source des deux autres photos est à préciser. Sans licence, il faut les remplacer.
 - **Faits** : à confirmer sur une source primaire (voir le tableau « Vérification des faits » ci-dessus).
 - **Mise à jour** : la vidéo dit « Dans quatre mois, on saura… ». Elle doit être publiée rapidement, tant que la suspension est d'actualité.
+
+## Publication YouTube (proposition, non publiée)
+### Titres (≤ 70 caractères)
+1. Le Congo ferme le robinet du cobalt : pourquoi ? (recommandé)
+2. Pourquoi la RDC bloque son cobalt (et la leçon pour vous)
+3. 3/4 du cobalt mondial… mais le Congo ne fixait pas le prix
+4. Cobalt : le pari risqué du Congo
+5. Celui qui transforme décide : la leçon du cobalt congolais
+
+### Description
+```
+Depuis le 30 novembre 2026, plus un kilo de cobalt ne sort de RDC, jusqu'à nouvel ordre. Pourquoi un pays qui produit environ les trois quarts du cobalt mondial couperait-il lui-même sa propre source de revenus ?
+
+Dans cette vidéo, on explique simplement :
+• pourquoi le cobalt est indispensable aux batteries (téléphones, ordinateurs, voitures électriques) ;
+• pourquoi le Congo, premier producteur mondial, ne fixait pas le prix ;
+• le piège du sous-produit : quand le cuivre tourne à plein, le cobalt s'entasse ;
+• février 2025, quotas d'octobre 2025, puis suspension totale annoncée par l'ARECOMS le 23 novembre 2026 ;
+• qui gagne, qui perd : l'État, les acheteurs, les mines, les creuseurs artisanaux ;
+• la leçon pour tout vendeur : celui qui transforme décide, celui qui vend brut subit.
+
+00:00 Le Congo ferme le robinet
+00:25 01 · Un métal discret
+00:58 02 · Le géant qui ne fixe pas le prix
+01:35 03 · Le piège du sous-produit
+02:20 04 · Février 2025 : le premier coup
+02:59 05 · Novembre 2026 : le robinet fermé
+03:42 06 · Gagnants et perdants
+04:33 07 · La leçon : produire ne suffit pas
+05:04 08 · Et vous ? Votre produit, c'est votre cobalt
+05:45 Récapitulatif
+
+💬 Et vous, le Congo a-t-il raison de bloquer son cobalt ? Dites-le-nous en commentaire.
+
+🔔 Abonnez-vous à LUKOJI : chaque semaine, une histoire africaine décortiquée pour en tirer une leçon de business.
+
+🎬 Votre produit est vendu « brut » ? Écrivez-nous en message privé : nous créons des vidéos qui donnent de la valeur à ce que vous vendez.
+
+Sources : annonce de l'ARECOMS (23 novembre 2026), ACP, Agence internationale de l'énergie (fiche sur les mesures de la RDC), presse spécialisée. Informations à la date de la vidéo ; la situation peut évoluer.
+Cartes : Natural Earth (domaine public).
+
+LUKOJI — Innover · Créer · Impacter
+
+#RDC #Cobalt #Congo #Business #Entrepreneuriat #Afrique #Kinshasa #Lubumbashi #ARECOMS
+```
+
+Mots-clés (tags) : cobalt, RDC, Congo, cobalt RDC, ARECOMS, exportations cobalt, suspension cobalt, Kolwezi, Katanga, batteries, voitures électriques, économie RDC, entrepreneur Kinshasa, business Afrique, valeur ajoutée, LUKOJI
