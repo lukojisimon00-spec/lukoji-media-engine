@@ -331,6 +331,8 @@ img{display:block}
     k.dessiner("180", 42.5, 1.1);
     drap(k, "cd", 1180, 330, 84, 42.9);
     pill(c, v.kolwezi[0] - 230, v.kolwezi[1] - 120, "KATANGA", 47.14, { size: 34, bg: "#0B0B0B", fg: "#FFD23F" });
+    k.camera(v.kolwezi[0], v.kolwezi[1], 44.0, 49.6, 1.08);
+    k.repere([560, 700], [v.kolwezi[0] - 6, v.kolwezi[1] - 4], 46.0, 0.8);
     lieu(k, "KOLWEZI", v.kolwezi[0], v.kolwezi[1], 48.08, { important: true, gauche: true, taille: 30 });
     lieu(k, "LUBUMBASHI", v.lubumbashi[0], v.lubumbashi[1], 48.76, { taille: 30 });
     txt(c, 120, 200, [[44, "AU@42.38 CONGO,@42.6", "m"], [60, "ON@43.3 NE@43.4 LE@43.52 CHERCHE@43.54 PRESQUE@43.66 JAMAIS@43.84 POUR@44.12 LUI-MÊME.@44.44"]], { w: 740 });
@@ -425,9 +427,10 @@ img{display:block}
     const k = carte(c, "monde_chine", { "180": "degrade", "156": "jaune" }, 82.9), v = K.monde_chine.points;
     k.dessiner("180", 83.0, 0.9).dessiner("156", 87.4, 0.8);
     k.trajet(v.katanga, v.chine, 86.3, 1.4, { courbe: -0.25 });
+    k.camera((v.katanga[0] + v.chine[0]) / 2, (v.katanga[1] + v.chine[1]) / 2, 83.0, 90.2, 1.06);
     son(86.3, "whoosh");
-    lieu(k, "RDC", v.katanga[0], v.katanga[1], 83.52, { gauche: true });
-    lieu(k, "CHINE", v.chine[0], v.chine[1], 87.68, { important: true });
+    lieu(k, "RDC", v.katanga[0], v.katanga[1], 83.52, { gauche: true, hauteur: 125 });
+    lieu(k, "CHINE", v.chine[0], v.chine[1], 87.68, { important: true, hauteur: 125 });
     drap(k, "cd", v.katanga[0] - 190, v.katanga[1] + 40, 60, 83.7);
     drap(k, "cn", v.chine[0] + 40, v.chine[1] + 30, 60, 87.9);
     pill(c, 120, 820, "BRUT", 84.78, { size: 40, bg: "#9A9A9A", fg: "#0B0B0B" });
@@ -509,7 +512,7 @@ img{display:block}
     txt(c, 140, 560, [[44, "DES@115.48 FABRICANTS@115.66 DE@116.0 BATTERIES", "m"], [70, "*MOINS@117.14 DE@117.54 COBALT@117.68"]], { w: 800 });
     const k = carte(c, "monde_indonesie", { "180": "degrade", "360": "orange" }, 118.0), v = K.monde_indonesie.points;
     k.dessiner("180", 118.1, 0.6).dessiner("360", 118.6, 0.8);
-    lieu(k, "INDONÉSIE", v.indonesie[0], v.indonesie[1], 118.72, { important: true, gauche: true });
+    lieu(k, "INDONÉSIE", v.indonesie[0], v.indonesie[1], 118.72, { important: true, gauche: true, hauteur: 115 });
     drap(k, "id", v.indonesie[0] - 130, v.indonesie[1] + 40, 60, 119.0);
     pill(c, 1100, 830, "NOUVEAU PRODUCTEUR", 120.16, { size: 40, bg: "#0B0B0B", fg: "#FFD23F" });
   });
@@ -666,7 +669,7 @@ img{display:block}
     reg(c, t => nu.style.opacity = (1 - 0.8 * P(t, 215.08, 0.6)).toFixed(2));
     pill(c, 260, 700, "PAS REPORTÉ AUTOMATIQUEMENT", 215.08, { size: 40, bg: "#FF5A00", fg: "#fff", mode: "stamp", sfx: "boom" });
     const k = carte(c, "rdc_bloquee", { "180": "degrade" }, 217.0);
-    k.dessiner("180", 217.3, 1.0);
+    k.dessiner("180", 217.3, 1.0).camera(1440, 500, 217.0, 222.0, 1.05);
     drap(k, "cd", 1140, 200, 72, 217.8);
     const cad = bloc(c, 1370, 400, I.cadenas(150));
     anim(c, cad, 220.66, { mode: "pop" });
@@ -715,7 +718,7 @@ img{display:block}
     pill(c, 140, 850, "CHERCHER AILLEURS", 242.78, { size: 36, bg: "#0B0B0B", fg: "#FFD23F" });
     const k = carte(c, "monde_acheteurs", { "180": "degrade", "360": "orange" }, 243.0), v = K.monde_acheteurs.points;
     k.dessiner("180", 243.1, 0.6).dessiner("360", 245.9, 0.7);
-    lieu(k, "INDONÉSIE", v.indonesie[0], v.indonesie[1], 246.14, { important: true, gauche: true, taille: 30 });
+    lieu(k, "INDONÉSIE", v.indonesie[0], v.indonesie[1], 246.14, { important: true, gauche: true, taille: 30, hauteur: 115 });
     txt(c, 820, 400, [[36, "CERTAINS@244.2 GROUPES@244.56 : UNE@245.06 PARTIE@245.1 VIENT@245.8 DÉJÀ@245.96 D'INDONÉSIE.@246.14", "m"]], { w: 1000 });
   });
   // S33 · « Et les mines ? Elles continuent de produire du cuivre, donc du cobalt. Mais ce cobalt doit attendre, stocké, sans être payé. »
@@ -810,6 +813,7 @@ img{display:block}
     const k = carte(c, "rdc_villes", { "180": "degrade" }, 304.6), v = K.rdc_villes.points;
     k.dessiner("180", 304.8, 1.0);
     drap(k, "cd", 1640, 300, 72, 305.4);
+    k.camera(1440, 600, 304.6, 310.6, 1.06);
     lieu(k, "KINSHASA", v.kinshasa[0], v.kinshasa[1], 306.1, { important: true });
     lieu(k, "LUBUMBASHI", v.lubumbashi[0], v.lubumbashi[1], 306.94, { gauche: true });
     pill(c, 1540, 180, "… OU AILLEURS", 307.68, { size: 34 });

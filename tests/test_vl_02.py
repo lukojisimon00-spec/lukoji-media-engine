@@ -35,3 +35,13 @@ def test_cartes_style_commun_lukoji():
     a = (D / "anim_vl02.js").read_text(encoding="utf-8")
     assert "CarteLukoji.creer" in a and "../../commun/cartes_lukoji.mjs" in (D / "cartes.mjs").read_text(encoding="utf-8")
     assert "carte_lukoji.js" in (D / "rendre_images.mjs").read_text(encoding="utf-8")
+
+
+def test_epingle_symbole_officiel():
+    """l'épingle des lieux est le symbole officiel LUKOJI, géométrie intacte"""
+    import re
+    svg = (ROOT / "brand/originals/symbole_officiel.svg").read_text()
+    js = (ROOT / "research/production/commun/carte_lukoji.js").read_text()
+    officiel = re.search(r'd="([^"]+)"', svg).group(1)
+    assert f'const SYMBOLE = "{officiel}"' in js
+    assert "CarteLukoji" in js and "lieu(" in js
