@@ -56,3 +56,24 @@ Logo animé en haut à gauche.
 - **La voix off** (WAV).
 - **Des vidéos de référence en motion design**, si vous en avez de nouvelles.
 - **Des images**, si possible : une vraie boutique, des écrans de pages, des produits clients.
+
+## Montage (04/12/2026)
+
+- **Voix off reçue** : 44,05 s, conforme au texte, posée telle quelle. Calage mot à mot par transcription locale.
+- **Vidéo** : 1080 × 1920, 30 i/s, 50,0 s. Le logo animé est en haut à gauche, blanc sur les fonds sombres et noir
+  sur les fonds clairs et orange. La vidéo finit sur la carte « INNOVER · CRÉER · IMPACTER ».
+- **Références de l'utilisateur, adaptées à la charte** :
+  - démo SKUVE : produits qui flottent autour de la barre de recherche, recherche qui se tape, cases qui se cochent ;
+  - tutoriel YouTube Ads : mot répété en contour qui s'efface (« PAS. »), arc qui tourne autour de l'épingle.
+- **Médias de l'utilisateur** :
+  - la publicité Yaped est la vidéo montrée sur « une vidéo ». Elle passe dans la carte, s'agrandit, puis sert de
+    couverture vidéo à « votre page » pendant la nuit (`medias/video_yaped.mp4`, ré-encodée en 720p sans le son) ;
+  - les photos sont celles des produits du Short n° 1.
+- **Son** : musique rythmée environ 10 dB sous la voix, plus douce pendant la nuit, sans batterie pendant « faites le
+  test ». 90 effets calés sur l'image. Niveau intégré −18,9 LUFS, crête à −1,2 dBFS.
+- **Fichiers** :
+  - `research/production/shorts/SHORT_02/anim_short02.js` ;
+  - `rendre_images.mjs` ;
+  - `build_short02.py` ;
+  - `montage_short02.json` ;
+  - test : `tests/test_short_02.py`.

@@ -1,0 +1,54 @@
+{
+  "projet": "SHORT_02",
+  "titre_de_travail": "Votre client vous cherche… et trouve votre concurrent",
+  "format": "1080x1920, 30 i/s",
+  "duree_voix_s": 44.05,
+  "duree_animation_s": 44.5,
+  "duree_totale_s": 50.0,
+  "voix_off": "posée telle quelle à t = 0 (ni coupe, ni vitesse, ni gain)",
+  "animation": "anim_short02.js, rendu image par image",
+  "marque": {
+    "filigrane": "brand/animations/filigrane_anime_fond_vert_720x240.mp4",
+    "fonds_sombres_filigrane_blanc": [
+      [
+        0.0,
+        9.95
+      ],
+      [
+        20.9,
+        27.15
+      ],
+      [
+        32.38,
+        37.5
+      ]
+    ],
+    "carte_finale": "brand/animations/intro_slogan_vertical_1080x1920.mp4"
+  },
+  "effets_sonores": {
+    "origine": "research/production/shorts/son_shorts.py (synthèse)",
+    "nombre": 90,
+    "par_type": {
+      "texte": 8,
+      "whoosh_court": 7,
+      "frappe": 3,
+      "glitch": 15,
+      "bloop": 6,
+      "pop": 14,
+      "riser": 4,
+      "boom": 7,
+      "clic": 2,
+      "whoosh": 10,
+      "scintille": 5,
+      "bloop_bas": 2,
+      "compteur": 2,
+      "notif": 4,
+      "retour": 1
+    },
+    "crete_dbfs": -12.0
+  },
+  "musique": {
+    "origine": "research/production/shorts/son_shorts.py (composition originale, 116 BPM, mi mineur)",
+    "niveau_lufs_avant_attenuation": -28.0
+  }
+}
