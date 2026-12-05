@@ -263,6 +263,21 @@ img{display:block}
     boule: w => `<svg width="${w}" height="${w}" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#fff" stroke="#0B0B0B" stroke-width="5"/><path d="M20 40 Q40 30 56 44 M30 68 Q50 58 74 70" fill="none" stroke="#BDBDBD" stroke-width="5" stroke-linecap="round"/></svg>`,
   };
   const DPHOTO = (x, y, w, h, img, t0, c, o = {}) => photo(c, img, x, y, w, h, t0, o);
+  // extrait vidéo (images extraites par build_vl03.py dans _clips/vframes/<nom>/, 30 i/s) dessiné sur un canvas :
+  // rendu déterministe, image n° floor((t − t0) × 30). Son de l'extrait non utilisé (seule la voix off parle).
+  function video(c, nom, n, x, y, w, h, t0, o = {}) {
+    const e = add(c.el, `<div class="a carte" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;border:${o.bord ?? 8}px solid #fff;background:#000"><canvas width="${w}" height="${h}" style="width:100%;height:100%;display:block"></canvas>${o.legende ? `<div class="a m" style="left:18px;bottom:16px;font-size:18px;color:#fff;background:rgba(11,11,11,.72);padding:6px 12px;border-radius:8px">${o.legende}</div>` : ""}<div class="ims" style="display:none">${Array.from({ length: n }, (_, i) => `<img src="${B}/_clips/vframes/${nom}/f_${String(i + 1).padStart(4, "0")}.jpg">`).join("")}</div></div>`);
+    const cv = e.querySelector("canvas"), ctx = cv.getContext("2d"), ims = e.querySelectorAll(".ims img");
+    let der = -1;
+    reg(c, t => {
+      const i = Math.max(0, Math.min(n - 1, Math.floor((t - t0) * 30)));
+      if (i === der) return; der = i;
+      const im = ims[i], r = Math.max(w / im.naturalWidth, h / im.naturalHeight), iw = im.naturalWidth * r, ih = im.naturalHeight * r;
+      ctx.drawImage(im, (w - iw) / 2, (h - ih) / 2, iw, ih);
+    });
+    son(t0, "whoosh_court");
+    return anim(c, e, t0, { mode: o.mode || "up", d: 0.6, out: o.out, base: o.rot ? `rotate(${o.rot}deg)` : "", float: o.float ?? 6 });
+  }
 
   // ================================================================== SEQ-01 — accroche
   // S01 · « Le 1er décembre 2026, Berkshire Hathaway a annoncé la mort de Warren Buffett, à 96 ans. »
@@ -282,7 +297,8 @@ img{display:block}
     txt(c, 960, 270, [[70, "LE@9.68 PLUS@9.86 GRAND"], [150, "*INVESTISSEUR@10.34"], [64, "DE@11.04 TOUS@11.16 LES@11.3 TEMPS.@11.42"]], { align: "center", w: 1800, cls: "lum", out: 12.0 });
     echo(c, 960, 340, "INVESTISSEUR", 150, 10.5, { n: 2, out: 12.0 });
     etincelle(c, 1660, 330, 90, 10.4);
-    photo(c, "b14.jpg", 300, 300, 560, 450, 12.1, { rot: -3 });
+    photo(c, "maison_blanche.jpg", 120, 560, 420, 315, 12.0, { rot: -6, legende: "MAISON-BLANCHE" });
+    video(c, "a", 84, 300, 300, 600, 338, 12.1, { rot: -2, legende: "2011 · MÉDAILLE PRÉSIDENTIELLE DE LA LIBERTÉ" });
     txt(c, 920, 380, [[54, "UN@12.08 HOMME@12.24 PARMI@12.44"], [96, "LES@12.8 PLUS@12.92 *RICHES@13.08"], [54, "DE@13.44 LA@13.62 PLANÈTE.@13.74"]], { w: 900 });
   });
   // S03 · « Et pourtant, il a commencé comme vous et moi, en vendant des chewing-gums et des journaux… »
@@ -757,7 +773,7 @@ img{display:block}
   });
   // S40 · « Pour Buffett, l'argent était un outil. Pas un trophée. »
   SC(298.5, 303.5, true, c => {
-    photo(c, "b07.jpg", 160, 230, 760, 428, 298.6, { rot: -2 });
+    video(c, "b", 160, 160, 230, 760, 428, 298.6, { rot: -2, legende: "ENTRETIEN · MAISON-BLANCHE, 2011" });
     txt(c, 1000, 250, [[44, "POUR@298.86 BUFFETT,", "m"], [80, "L'ARGENT@299.86 ÉTAIT"], [120, "UN@300.52 *OUTIL.@300.7"], [80, "PAS@301.84 UN@301.98 ~TROPHÉE.@302.12"]], { w: 880, cls: "lum" });
   });
 
@@ -789,7 +805,7 @@ img{display:block}
   });
   // S43 · « C'est peut-être la plus belle preuve de son travail. L'entreprise ne dépendait plus de lui. »
   SC(331.2, 336.4, false, c => {
-    photo(c, "b13.jpg", 1200, 200, 600, 488, 331.3, { rot: 3 });
+    video(c, "c", 160, 1180, 220, 640, 360, 331.3, { rot: 3, legende: "ENTRETIEN · MAISON-BLANCHE, 2011" });
     txt(c, 120, 220, [[44, "LA@331.94 PLUS@332.06 BELLE@332.18 PREUVE@332.44 DE@332.72 SON@332.82 TRAVAIL :", "m"], [80, "L'ENTREPRISE@333.92"], [110, "*NE_DÉPENDAIT@334.58"], [110, "*PLUS_DE_LUI.@335.16"]], { w: 1050 });
     etincelle(c, 1180, 230, 80, 335.4);
   });
@@ -853,7 +869,7 @@ img{display:block}
     pill(c, 130, 320, "VOTRE RÉPUTATION", 380.5, { size: 44 });
     pill(c, 130, 430, "VOTRE IMAGE", 381.56, { size: 44, bg: "#FF8A00", fg: "#fff" });
     pill(c, 130, 540, "VOTRE PRÉSENTATION", 383.0, { size: 44, bg: "#0B0B0B", fg: "#fff" });
-    const prod = bloc(c, 1240, 140, `<div class="carte" style="width:480px;height:470px;padding:20px;border-radius:24px"><div style="width:440px;height:330px;border-radius:14px;overflow:hidden;position:relative"><img class="im" src="${IMG("produit_5.jpg")}" style="width:100%;height:100%;object-fit:cover"><div class="pl" style="position:absolute;left:170px;top:115px;opacity:0">${I.play(100)}</div></div><div class="lb t" style="font-size:40px;margin-top:22px;color:#9A9A9A">BRUT</div></div>`);
+    const prod = bloc(c, 1240, 140, `<div class="carte" style="width:480px;height:470px;padding:20px;border-radius:24px"><div style="width:440px;height:330px;border-radius:14px;overflow:hidden;position:relative"><img class="im" src="${IMG("produit_jus.jpg")}" style="width:100%;height:100%;object-fit:contain;background:#fff"><div class="pl" style="position:absolute;left:170px;top:115px;opacity:0">${I.play(100)}</div></div><div class="lb t" style="font-size:40px;margin-top:22px;color:#9A9A9A">BRUT</div></div>`);
     anim(c, prod, 381.0, { mode: "up", float: 5 });
     const im = prod.querySelector(".im"), pl = prod.querySelector(".pl"), lb = prod.querySelector(".lb");
     reg(c, t => { const k = P(t, 383.6, 0.5); im.style.filter = `grayscale(${(1 - k).toFixed(2)})`; pl.style.opacity = k; lb.innerHTML = k > 0.5 ? `<span class="g">MIS EN VALEUR</span>` : "BRUT"; });
@@ -929,9 +945,12 @@ img{display:block}
   });
   // S54 · « Et si vous voulez que votre marque inspire confiance, écrivez-nous en message privé… »
   SC(437.3, 444.9, true, c => {
-    const prod = bloc(c, 160, 230, `<div class="carte" style="width:440px;height:520px;padding:20px;border-radius:24px"><div style="width:400px;height:380px;border-radius:14px;overflow:hidden;position:relative"><img class="im" src="${IMG("produit_5.jpg")}" style="width:100%;height:100%;object-fit:cover"><div class="pl" style="position:absolute;left:150px;top:140px;opacity:0">${I.play(100)}</div></div><div class="lb t" style="font-size:40px;margin-top:22px;color:#9A9A9A">BRUT</div></div>`);
+    const prod = bloc(c, 160, 230, `<div class="carte" style="width:440px;height:520px;padding:20px;border-radius:24px"><div class="ims" style="width:400px;height:380px;border-radius:14px;overflow:hidden;position:relative;background:#fff">${["produit_serum.jpg", "produit_lotion.jpg", "produit_telephone.jpg"].map((f, i) => `<img class="im${i}" src="${IMG(f)}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:${i ? 0 : 1}">`).join("")}<div class="pl" style="position:absolute;left:150px;top:140px;opacity:0">${I.play(100)}</div></div><div class="lb t" style="font-size:40px;margin-top:22px;color:#9A9A9A">BRUT</div></div>`);
     anim(c, prod, 437.5, { mode: "up" });
-    const im = prod.querySelector(".im"), pl = prod.querySelector(".pl"), lb = prod.querySelector(".lb");
+    const ims = [0, 1, 2].map(i => prod.querySelector(".im" + i));
+    reg(c, t => ims.forEach((m, i) => { const k = i === 0 ? 1 : P(t, 438.54 + 2.0 * i, 0.4); m.style.opacity = (i === 2 ? k : Math.min(k, 1 - P(t, 438.54 + 2.0 * (i + 1), 0.4))).toFixed(3); }));
+    [1, 2].forEach(i => son(438.54 + 2.0 * i, "whoosh_court"));
+    const im = prod.querySelector(".ims"), pl = prod.querySelector(".pl"), lb = prod.querySelector(".lb");
     reg(c, t => { const k = P(t, 438.54, 0.5); im.style.filter = `grayscale(${(1 - k).toFixed(2)})`; pl.style.opacity = k; lb.innerHTML = k > 0.5 ? `<span class="g">CONFIANCE</span>` : "BRUT"; });
     son(438.54, "scintille");
     txt(c, 740, 230, [[44, "ET@437.48 SI@437.56 VOUS@437.64 VOULEZ@437.76 QUE@437.92 VOTRE@438.0 MARQUE", "m"], [70, "INSPIRE@438.54 *CONFIANCE…@439.1"]], { w: 1100 });

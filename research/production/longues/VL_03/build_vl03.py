@@ -50,6 +50,9 @@ FRAMES = HERE / "_frames"
 TMP = HERE / "_clips"
 OUT = HERE / "rendu"
 WORKERS = 4
+# (nom, début en s, nombre d'images) dans medias/video_maison_blanche_2011.mp4 (« Presidential Medal of Freedom Recipient -
+# Warren Buffett », The White House, 2011 : œuvre du gouvernement fédéral américain, domaine public)
+EXTRAITS = [("a", 9.0, 84), ("b", 40.0, 160), ("c", 95.0, 160)]
 SFX_DB = -16.0          # crête des effets : audibles mais plus discrets que dans les Shorts (−12)
 MUSIQUE_LUFS = -30.0    # la voix est à −18,7 LUFS
 
@@ -102,6 +105,13 @@ def main(wav: str) -> int:
         raise SystemExit(f"ARRÊT : voix off de {vo:.2f} s, l'animation est calée sur {VOIX_S} s")
     for d in (FRAMES, TMP, OUT):
         d.mkdir(exist_ok=True)
+    # extraits de la vidéo de la Maison-Blanche (domaine public) : images 30 i/s pour l'animation
+    for nom, debut, n in EXTRAITS:
+        d = TMP / "vframes" / nom
+        if len(list(d.glob("f_*.jpg"))) < n:
+            d.mkdir(parents=True, exist_ok=True)
+            v3.run(["ffmpeg", "-v", "error", "-y", "-ss", str(debut), "-i", str(HERE / "medias/video_maison_blanche_2011.mp4"),
+                    "-vf", "fps=30,scale=960:-2", "-frames:v", str(n), "-q:v", "3", str(d / "f_%04d.jpg")])
     if not (HERE / "cartes.js").exists():
         v3.run(["node", str(HERE / "cartes.mjs")])
     n = round(DUREE_ANIM * FPS)
@@ -152,7 +162,7 @@ def main(wav: str) -> int:
         "projet": "VL_03", "titre_de_travail": "Warren Buffett : de vendeur de journaux à légende",
         "format": "1920x1080, 30 i/s", "duree_voix_s": round(vo, 2), "duree_animation_s": DUREE_ANIM,
         "duree_totale_s": TOTAL, "voix_off": "posée telle quelle à t = 0 (ni coupe, ni vitesse, ni gain)",
-        "animation": "anim_vl03.js, rendu image par image ; cartes Natural Earth (domaine public) via cartes.mjs ; aucune vidéo tierce (téléchargement bloqué)",
+        "animation": "anim_vl03.js, rendu image par image ; cartes Natural Earth (domaine public) via cartes.mjs ; extraits muets de la vidéo de la Maison-Blanche (2011, domaine public)",
         "photos": sorted(p.name for p in (HERE / "medias").glob("*.jpg")),
         "marque": {"filigrane": "brand/animations/filigrane_anime_fond_vert_720x240.mp4", "fonds_sombres_filigrane_blanc": blancs,
                    "carte_finale": "brand/animations/intro_slogan_1920x1080.mp4"},
