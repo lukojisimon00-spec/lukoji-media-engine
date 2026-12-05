@@ -1,0 +1,56 @@
+{
+  "projet": "SHORT_03",
+  "titre_de_travail": "Le live qui vend",
+  "modele_motion_design": "vidéo de marque Supahub (référence de l'utilisateur)",
+  "medias": "banque commune research/production/commun/produits/ (eau, chips, biscuits)",
+  "format": "1080x1920, 30 i/s",
+  "duree_voix_s": 49.51,
+  "duree_animation_s": 50.0,
+  "duree_totale_s": 55.5,
+  "voix_off": "posée telle quelle à t = 0 (ni coupe, ni vitesse, ni gain)",
+  "animation": "anim_short03.js, rendu image par image",
+  "marque": {
+    "filigrane": "brand/animations/filigrane_anime_fond_vert_720x240.mp4",
+    "fonds_sombres_filigrane_blanc": [
+      [
+        0.0,
+        4.3
+      ],
+      [
+        11.3,
+        16.4
+      ],
+      [
+        29.4,
+        37.4
+      ]
+    ],
+    "carte_finale": "brand/animations/intro_slogan_vertical_1080x1920.mp4"
+  },
+  "effets_sonores": {
+    "origine": "research/production/shorts/son_shorts.py (synthèse)",
+    "nombre": 118,
+    "par_type": {
+      "boom": 7,
+      "notif": 9,
+      "texte": 16,
+      "whoosh_court": 9,
+      "glitch": 7,
+      "retour": 2,
+      "whoosh": 18,
+      "riser": 4,
+      "caisse": 3,
+      "bloop_bas": 3,
+      "pop": 21,
+      "compteur": 2,
+      "bloop": 5,
+      "scintille": 5,
+      "clic": 7
+    },
+    "crete_dbfs": -12.0
+  },
+  "musique": {
+    "origine": "research/production/shorts/son_shorts.py (composition originale, 116 BPM, mi mineur)",
+    "niveau_lufs_avant_attenuation": -28.0
+  }
+}

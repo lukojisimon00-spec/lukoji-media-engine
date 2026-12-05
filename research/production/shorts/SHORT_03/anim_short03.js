@@ -145,14 +145,14 @@ img{display:block}
   }
   // vendeur stylisé (silhouette), sans visage
   const VENDEUR = (c = "#FFD23F") => `<svg width="260" height="300" viewBox="0 0 260 300"><circle cx="130" cy="80" r="56" fill="${c}"/><path d="M20 300 C20 190 60 150 130 150 C200 150 240 190 240 300 Z" fill="${c}"/></svg>`;
-  const badge = (parent, n) => add(parent, `<div class="a" style="left:70px;top:150px;width:130px;height:130px;border-radius:50%;background:${GR};display:flex;align-items:center;justify-content:center;font-family:AB;font-size:84px;color:#0B0B0B;box-shadow:0 18px 40px rgba(255,90,0,.35)">${n}</div>`);
+  const badge = (parent, n) => add(parent, `<div class="a" style="left:70px;top:230px;width:130px;height:130px;border-radius:50%;background:${GR};display:flex;align-items:center;justify-content:center;font-family:AB;font-size:84px;color:#0B0B0B;box-shadow:0 18px 40px rgba(255,90,0,.35)">${n}</div>`);
   function badgeR(el, t, t0) { pop(el, P(t, t0, 0.4), `rotate(${(-8 * (1 - P(t, t0, 0.5))).toFixed(1)}deg)`); }
   const bulle = (parent, x, y, w, html, sombre) => add(parent, `<div class="a" style="left:${x}px;top:${y}px;width:${w}px;padding:16px 22px;border-radius:24px;background:${sombre ? "#0B0B0B" : "#fff"};color:${sombre ? "#fff" : "#0B0B0B"};font-family:PX;font-weight:600;font-size:26px;line-height:1.3;box-shadow:0 10px 26px rgba(0,0,0,.28)">${html}</div>`);
 
   // ================================================================== S1 — accroche (0 → 4,3 s), fond sombre
   const s1 = scene("s1");
-  const direct1 = add(s1, `<div class="a pill" style="left:330px;top:170px;width:420px;height:110px;background:#E8202A;color:#fff;font-size:52px;box-shadow:0 0 60px rgba(232,32,42,.6)"><span id="pt1" style="width:26px;height:26px;border-radius:50%;background:#fff;display:inline-block"></span>EN DIRECT</div>`);
-  const s1a = bloc(s1, 360, [[80, [["UN", 0.0], ["LIVE,", 0.18, "g"]]], [64, [["CE", 0.58], ["N'EST", 1.04], ["PAS", 1.22], ["UNE", 1.58]]]], "lum");
+  const direct1 = add(s1, `<div class="a pill" style="left:330px;top:230px;width:420px;height:110px;background:#E8202A;color:#fff;font-size:52px;box-shadow:0 0 60px rgba(232,32,42,.6)"><span id="pt1" style="width:26px;height:26px;border-radius:50%;background:#fff;display:inline-block"></span>EN DIRECT</div>`);
+  const s1a = bloc(s1, 400, [[80, [["UN", 0.0], ["LIVE,", 0.18, "g"]]], [64, [["CE", 0.58], ["N'EST", 1.04], ["PAS", 1.22], ["UNE", 1.58]]]], "lum");
   const tv1 = add(s1, `<div class="a" style="left:0;right:0;top:620px;text-align:center"><div style="display:inline-block;position:relative">
     <svg width="560" height="400" viewBox="0 0 560 400"><rect x="20" y="20" width="520" height="320" rx="30" fill="none" stroke="#fff" stroke-width="14"/><path d="M200 395 H360 M280 340 V395" stroke="#fff" stroke-width="14" stroke-linecap="round"/>
     <path d="M240 130 L340 180 L240 230 Z" fill="#fff"/></svg>
@@ -247,7 +247,7 @@ img{display:block}
   // ================================================================== S5 — règle 1 : annoncez votre live (16,4 → 21,85 s), fond clair
   const s5 = scene("s5");
   const b5 = badge(s5, 1);
-  const s5a = bloc(s5, 160, [[78, [["ANNONCEZ", 17.3]]], [62, [["VOTRE", 17.7], ["LIVE", 17.82, "g"]]], [62, [["À", 18.16], ["L'AVANCE.", 18.46, "g"]]]]);
+  const s5a = bloc(s5, 240, [[78, [["ANNONCEZ", 17.3]]], [62, [["VOTRE", 17.7], ["LIVE", 17.82, "g"]]], [62, [["À", 18.16], ["L'AVANCE.", 18.46, "g"]]]]);
   s5a.d.style.left = "230px"; s5a.d.style.textAlign = "left";
   const affiche5 = add(s5, `<div class="a carte" style="left:250px;top:620px;width:580px;height:800px;background:#0B0B0B;border:8px solid #fff">
     <div class="a pill" style="left:36px;top:36px;height:64px;padding:0 24px;background:#E8202A;color:#fff;font-size:34px">● LIVE</div>
@@ -287,7 +287,7 @@ img{display:block}
   // ================================================================== S6 — règle 2 : montrez le produit (21,85 → 29,4 s), fond clair
   const s6 = scene("s6");
   const b6 = badge(s6, 2);
-  const s6a = bloc(s6, 160, [[70, [["MONTREZ", 22.88], ["LE", 23.12]]], [70, [["PRODUIT", 23.26, "g"]]], [46, [["DÈS", 23.64], ["LA", 23.94], ["1RE", 24.08], ["MINUTE.", 24.36]], "m"]]);
+  const s6a = bloc(s6, 240, [[70, [["MONTREZ", 22.88], ["LE", 23.12]]], [70, [["PRODUIT", 23.26, "g"]]], [46, [["DÈS", 23.64], ["LA", 23.94], ["1RE", 24.08], ["MINUTE.", 24.36]], "m"]]);
   s6a.d.style.left = "230px"; s6a.d.style.textAlign = "left";
   const s6b = bloc(s6, 180, [[84, [["LE", 27.42], ["CLIENT", 27.5], ["VEUT", 27.74]]], [120, [["VOIR,", 27.9, "g"]]], [60, [["PAS", 28.44], ["ATTENDRE.", 28.68]], "m"]]);
   const tel6 = liveTel(s6, 290, 620, 500, 1000, "l6");
@@ -322,7 +322,7 @@ img{display:block}
   // ================================================================== S7 — règle 3 : répondez par leur nom (29,35 → 37,4 s), fond sombre
   const s7 = scene("s7");
   const b7 = badge(s7, 3);
-  const s7a = bloc(s7, 160, [[70, [["RÉPONDEZ", 30.66]]], [52, [["AUX", 30.96], ["CLIENTS", 31.14]], "m"], [70, [["PAR", 31.42], ["LEUR", 31.72], ["NOM.", 31.88, "g"]]]], "lum");
+  const s7a = bloc(s7, 240, [[70, [["RÉPONDEZ", 30.66]]], [52, [["AUX", 30.96], ["CLIENTS", 31.14]], "m"], [70, [["PAR", 31.42], ["LEUR", 31.72], ["NOM.", 31.88, "g"]]]], "lum");
   s7a.d.style.left = "230px"; s7a.d.style.textAlign = "left";
   const s7b = bloc(s7, 180, [[72, [["UN", 35.06], ["CLIENT", 35.22], ["QUI", 35.5]]], [72, [["SE", 35.68], ["SENT", 35.84], ["VU,", 36.0, "g"]]], [140, [["ACHÈTE.", 36.3, "g"]]]], "lum");
   const tel7 = liveTel(s7, 290, 600, 500, 1000, "l7");
@@ -363,7 +363,7 @@ img{display:block}
   const tel8 = liveTel(s8, 290, 560, 500, 1000, "l8");
   add($("l8sc"), `<div class="a" style="left:110px;top:420px">${VENDEUR()}</div><div class="a" style="left:0;right:0;top:720px;height:280px;background:#5a3d28"></div>
     <div class="a carte" style="left:150px;top:140px;width:200px;height:240px;border-radius:18px;background:#fff"><img src="${IMG("biscuits.jpg")}" style="width:100%;height:100%;object-fit:contain"></div>
-    <div id="ban8" class="a pill" style="left:24px;right:24px;bottom:40px;height:110px;font-size:36px;background:${GR};color:#0B0B0B">COMMANDEZ ICI →</div>`);
+    <div id="ban8" class="a pill" style="left:24px;right:24px;bottom:40px;height:110px;font-size:32px;white-space:nowrap;background:${GR};color:#0B0B0B">COMMANDEZ ICI →</div>`);
   const pouce8 = add(s8, `<div class="a" style="left:0;top:0;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.6);border:6px solid #0B0B0B"></div>`);
   const onde8 = onde(s8);
   function S8(t) {
