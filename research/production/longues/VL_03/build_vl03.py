@@ -52,6 +52,8 @@ OUT = HERE / "rendu"
 WORKERS = 4
 # (nom, début en s, nombre d'images) dans medias/video_maison_blanche_2011.mp4 (« Presidential Medal of Freedom Recipient -
 # Warren Buffett », The White House, 2011 : œuvre du gouvernement fédéral américain, domaine public)
+# logo « WH.GOV » (coin haut droit) flouté
+FLOU_LOGO = ("fps=30,scale=960:-2,split[a][b];[b]crop=100:90:840:8,boxblur=12:3[f];[a][f]overlay=840:8")
 EXTRAITS = [("a", 9.0, 84), ("b", 40.0, 160), ("c", 95.0, 160)]
 SFX_DB = -16.0          # crête des effets : audibles mais plus discrets que dans les Shorts (−12)
 MUSIQUE_LUFS = -30.0    # la voix est à −18,7 LUFS
@@ -108,10 +110,11 @@ def main(wav: str) -> int:
     # extraits de la vidéo de la Maison-Blanche (domaine public) : images 30 i/s pour l'animation
     for nom, debut, n in EXTRAITS:
         d = TMP / "vframes" / nom
-        if len(list(d.glob("f_*.jpg"))) < n:
+        if not (d / ".flou").exists():
             d.mkdir(parents=True, exist_ok=True)
             v3.run(["ffmpeg", "-v", "error", "-y", "-ss", str(debut), "-i", str(HERE / "medias/video_maison_blanche_2011.mp4"),
-                    "-vf", "fps=30,scale=960:-2", "-frames:v", str(n), "-q:v", "3", str(d / "f_%04d.jpg")])
+                    "-vf", FLOU_LOGO, "-frames:v", str(n), "-q:v", "3", str(d / "f_%04d.jpg")])
+            (d / ".flou").touch()
     if not (HERE / "cartes.js").exists():
         v3.run(["node", str(HERE / "cartes.mjs")])
     n = round(DUREE_ANIM * FPS)
