@@ -60,3 +60,19 @@ effets denses (`research/production/shorts/son_shorts.py`), voix off non modifi�
 - **La voix off** (WAV).
 - Si possible : une capture ou une courte vidéo d'un de tes lives (ou d'un client), sinon le live est dessiné en
   motion design avec les produits de la banque d'images.
+
+## Montage (05/12/2026)
+
+- **Voix off reçue** : 49,51 s, conforme au texte, posée telle quelle (ni coupe, ni vitesse, ni gain). Calage mot à
+  mot par transcription locale.
+- **Modèle de motion design choisi** : la vidéo de marque Supahub (référence de l'utilisateur), adaptée au vertical
+  et à la charte LUKOJI : typographie cinétique floue → nette, écrans d'application en direct (pastille « EN DIRECT »,
+  compteur de spectateurs, chrono, commentaires), pastilles numérotées des 3 règles, compteurs, clics.
+- **Scènes** : EN DIRECT / « émission » barrée → vendeur qui attend (sablier, « bonjour, bonjour… ») → clients qui
+  entrent et ressortent → « 3 règles » → affiche « live ce soir 20 h » et rappels, boutique vide → produit montré en
+  main, de près, en action → commentaires, réponse à Grâce, « Grâce a commandé » → bouton « commandez ici » →
+  vitrine orange et récapitulatif ANNONCER · MONTRER · RÉPONDRE · FAIRE COMMANDER → LUKOJI, « écrivez-nous en privé ».
+- **Médias** : banque commune `research/production/commun/produits/` (bouteilles d'eau, chips, biscuits). Marques
+  réelles visibles (Lay's, McVitie's, Sobisco) : droits à vérifier avant publication.
+- **Fichiers** : `research/production/shorts/SHORT_03/anim_short03.js`, `rendre_images.mjs`, `build_short03.py`,
+  `montage_short03.json`.
