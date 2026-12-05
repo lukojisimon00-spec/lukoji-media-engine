@@ -6,7 +6,7 @@
   "duree_animation_s": 446.6,
   "duree_totale_s": 452.1,
   "voix_off": "posée telle quelle à t = 0 (ni coupe, ni vitesse, ni gain)",
-  "animation": "anim_vl03.js, rendu image par image ; cartes Natural Earth (domaine public) via cartes.mjs ; aucune vidéo tierce (téléchargement bloqué)",
+  "animation": "anim_vl03.js, rendu image par image ; cartes Natural Earth (domaine public) via cartes.mjs ; extraits muets de la vidéo de la Maison-Blanche (2011, domaine public)",
   "photos": [
     "b01.jpg",
     "b02.jpg",
@@ -27,7 +27,12 @@
     "b17.jpg",
     "b18.jpg",
     "b19.jpg",
-    "produit_5.jpg"
+    "maison_blanche.jpg",
+    "produit_5.jpg",
+    "produit_jus.jpg",
+    "produit_lotion.jpg",
+    "produit_serum.jpg",
+    "produit_telephone.jpg"
   ],
   "marque": {
     "filigrane": "brand/animations/filigrane_anime_fond_vert_720x240.mp4",
@@ -125,11 +130,11 @@
   },
   "effets_sonores": {
     "origine": "research/production/shorts/son_shorts.py (synthèse)",
-    "nombre": 478,
+    "nombre": 479,
     "par_type": {
       "pop": 119,
-      "texte": 146,
-      "whoosh_court": 21,
+      "texte": 145,
+      "whoosh_court": 23,
       "bloop": 84,
       "whoosh": 54,
       "scintille": 16,
