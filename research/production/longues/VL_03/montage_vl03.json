@@ -1,0 +1,152 @@
+{
+  "projet": "VL_03",
+  "titre_de_travail": "Warren Buffett : de vendeur de journaux à légende",
+  "format": "1920x1080, 30 i/s",
+  "duree_voix_s": 446.07,
+  "duree_animation_s": 446.6,
+  "duree_totale_s": 452.1,
+  "voix_off": "posée telle quelle à t = 0 (ni coupe, ni vitesse, ni gain)",
+  "animation": "anim_vl03.js, rendu image par image ; cartes Natural Earth (domaine public) via cartes.mjs ; aucune vidéo tierce (téléchargement bloqué)",
+  "photos": [
+    "b01.jpg",
+    "b02.jpg",
+    "b03.jpg",
+    "b04.jpg",
+    "b05.jpg",
+    "b06.jpg",
+    "b07.jpg",
+    "b08.jpg",
+    "b09.jpg",
+    "b10.jpg",
+    "b11.jpg",
+    "b12.jpg",
+    "b13.jpg",
+    "b14.jpg",
+    "b15.jpg",
+    "b16.jpg",
+    "b17.jpg",
+    "b18.jpg",
+    "b19.jpg",
+    "produit_5.jpg"
+  ],
+  "marque": {
+    "filigrane": "brand/animations/filigrane_anime_fond_vert_720x240.mp4",
+    "fonds_sombres_filigrane_blanc": [
+      [
+        0,
+        14.6
+      ],
+      [
+        22.3,
+        36.4
+      ],
+      [
+        45.4,
+        51.8
+      ],
+      [
+        59.9,
+        63.8
+      ],
+      [
+        71.4,
+        76.5
+      ],
+      [
+        101.3,
+        108.8
+      ],
+      [
+        115.2,
+        122.3
+      ],
+      [
+        128.4,
+        136.7
+      ],
+      [
+        145.9,
+        151.5
+      ],
+      [
+        166.9,
+        176.3
+      ],
+      [
+        181.6,
+        190
+      ],
+      [
+        198.6,
+        208
+      ],
+      [
+        213.4,
+        220
+      ],
+      [
+        233.9,
+        241.8
+      ],
+      [
+        250.3,
+        264.9
+      ],
+      [
+        273.9,
+        279.8
+      ],
+      [
+        291.3,
+        303.5
+      ],
+      [
+        322,
+        331.2
+      ],
+      [
+        343,
+        356.9
+      ],
+      [
+        369.4,
+        379.4
+      ],
+      [
+        390.4,
+        425.2
+      ],
+      [
+        437.3,
+        446.6
+      ]
+    ],
+    "carte_finale": "brand/animations/intro_slogan_1920x1080.mp4"
+  },
+  "effets_sonores": {
+    "origine": "research/production/shorts/son_shorts.py (synthèse)",
+    "nombre": 478,
+    "par_type": {
+      "pop": 119,
+      "texte": 146,
+      "whoosh_court": 21,
+      "bloop": 84,
+      "whoosh": 54,
+      "scintille": 16,
+      "clic": 9,
+      "boom": 12,
+      "compteur": 2,
+      "riser": 5,
+      "caisse": 2,
+      "notif": 2,
+      "retour": 1,
+      "glitch": 3,
+      "frappe": 2
+    },
+    "crete_dbfs": -16.0
+  },
+  "musique": {
+    "origine": "research/production/shorts/son_shorts.py (composition originale)",
+    "niveau_lufs_avant_attenuation": -30.0
+  }
+}
