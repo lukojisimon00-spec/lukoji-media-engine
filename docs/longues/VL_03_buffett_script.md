@@ -1,5 +1,5 @@
 # Vidéo longue n° 3 — « Warren Buffett : de vendeur de journaux à légende »
-Statut : **script v1, en attente de la voix off.** Rien n'est publié.
+Statut : **voix off reçue, montage v2 rendu.** Rien n'est publié.
 
 - **Thématique** : 3, l'actualité (vidéo réactive), traitée comme l'histoire d'une fortune (thématique 2).
   Voir `docs/LIGNE_EDITORIALE_LONGUES.md`.
@@ -92,3 +92,53 @@ du décès (non communiquée) ; les détails de la succession de ses actions (no
   transforme en holding ; les 4 règles en cartes.
 - **Logos de marques** (Coca-Cola, See's) : à éviter ou à remplacer par des pictogrammes neutres (bouteille,
   boîte de chocolats), pour ne pas utiliser de marques déposées sans autorisation.
+
+## Publication YouTube (proposition, non publiée)
+À ne publier qu'après la confirmation des faits (tableau ci-dessus) et des droits des photos.
+
+### Titres (≤ 70 caractères)
+1. Warren Buffett : de vendeur de journaux à légende (recommandé)
+2. Warren Buffett est parti : ses 4 règles pour votre business
+3. Il vendait des journaux, il est devenu une légende : Warren Buffett
+4. Les 4 règles de Warren Buffett pour un petit commerce
+5. Warren Buffett (1930-2026) : la leçon d'une vie
+
+### Description
+```
+Le 1er décembre 2026, Berkshire Hathaway a annoncé la mort de Warren Buffett, à 96 ans. Pour beaucoup, c'était le plus grand investisseur de tous les temps. Pourtant, il a commencé en vendant des chewing-gums et des journaux dans les rues d'Omaha.
+
+Dans cette vidéo, on raconte simplement :
+• le petit commerçant d'Omaha : chewing-gums, bouteilles de Coca-Cola, journaux, flippers chez les coiffeurs ;
+• sa première action à 11 ans, vendue trop tôt, et la leçon de la patience ;
+• Benjamin Graham : une action, c'est un morceau d'une vraie entreprise ;
+• Berkshire Hathaway, l'usine textile devenue empire grâce à l'assurance ;
+• Charlie Munger, See's Candies, Coca-Cola : la force d'une marque aimée ;
+• une vie simple, une fortune promise aux autres, une succession préparée ;
+• les 4 règles de Buffett pour un entrepreneur à Kinshasa, à Lubumbashi ou ailleurs.
+
+00:00 Warren Buffett est parti
+00:36 01 · Le petit commerçant d'Omaha
+01:24 02 · La première leçon : la patience
+01:55 03 · Le maître : une action, c'est une entreprise
+02:38 04 · Berkshire Hathaway : l'erreur devenue empire
+03:33 05 · Charlie Munger et les entreprises formidables
+04:24 06 · Le milliardaire qui vivait simplement
+05:03 07 · La succession préparée
+05:36 08 · Ce que Buffett apprend à un entrepreneur d'ici
+06:38 Récapitulatif
+
+💬 Et vous, quelle règle de Buffett allez-vous appliquer dès cette semaine ? Dites-le-nous en commentaire.
+
+🔔 Abonnez-vous à LUKOJI : chaque semaine, une histoire de business, et une leçon pour la vôtre.
+
+🎬 Vous voulez que votre marque inspire confiance ? Écrivez-nous en message privé : nous créons des vidéos qui donnent de la valeur à ce que vous vendez.
+
+Sources : communiqué de Berkshire Hathaway (1er décembre 2026) et presse internationale ; biographies et lettres annuelles de Berkshire Hathaway. Informations à la date de la vidéo.
+Images : extraits de la vidéo « Presidential Medal of Freedom » de la Maison-Blanche (2011, domaine public) ; photos : [crédits à compléter]. Cartes : Natural Earth (domaine public).
+
+LUKOJI — Innover · Créer · Impacter
+
+#WarrenBuffett #Business #Entrepreneuriat #Investissement #BerkshireHathaway #Afrique #Kinshasa #Lubumbashi
+```
+
+Mots-clés (tags) : Warren Buffett, Buffett, mort de Warren Buffett, Berkshire Hathaway, Charlie Munger, investissement, investir, patience, Benjamin Graham, See's Candies, Coca-Cola, Giving Pledge, Greg Abel, entrepreneur Kinshasa, business Afrique, petit commerce, LUKOJI
