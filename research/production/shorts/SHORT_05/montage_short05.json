@@ -1,0 +1,55 @@
+{
+  "projet": "SHORT_05",
+  "titre_de_travail": "Votre meilleur vendeur peut travailler la nuit",
+  "modele_motion_design": "démo SKUVE (référence de l'utilisateur)",
+  "medias": "banque commune research/production/commun/produits/ (eau, chips, biscuits)",
+  "format": "1080x1920, 30 i/s",
+  "duree_voix_s": 48.4,
+  "duree_animation_s": 48.9,
+  "duree_totale_s": 54.4,
+  "voix_off": "posée telle quelle à t = 0 (ni coupe, ni vitesse, ni gain)",
+  "animation": "anim_short05.js, rendu image par image",
+  "marque": {
+    "filigrane": "brand/animations/filigrane_anime_fond_vert_720x240.mp4",
+    "fonds_sombres_filigrane_blanc": [
+      [
+        0.0,
+        10.3
+      ],
+      [
+        26.4,
+        32.8
+      ],
+      [
+        36.7,
+        43.3
+      ]
+    ],
+    "carte_finale": "brand/animations/intro_slogan_vertical_1080x1920.mp4"
+  },
+  "effets_sonores": {
+    "origine": "research/production/shorts/son_shorts.py (synthèse)",
+    "nombre": 95,
+    "par_type": {
+      "whoosh_court": 7,
+      "scintille": 7,
+      "glitch": 5,
+      "texte": 11,
+      "boom": 11,
+      "whoosh": 14,
+      "pop": 19,
+      "bloop": 4,
+      "riser": 4,
+      "caisse": 2,
+      "notif": 6,
+      "bloop_bas": 1,
+      "compteur": 1,
+      "clic": 3
+    },
+    "crete_dbfs": -12.0
+  },
+  "musique": {
+    "origine": "research/production/shorts/son_shorts.py (composition originale, 116 BPM, mi mineur)",
+    "niveau_lufs_avant_attenuation": -28.0
+  }
+}

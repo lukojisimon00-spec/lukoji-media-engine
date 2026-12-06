@@ -135,3 +135,11 @@ s'enchaînent comme un livre d'images ; schéma QUELQU'UN → PROBLÈME → SOLU
   « une question qui touche » qui se tape, frise « 0–3 s / la suite », phrase réécrite et barrée, barre « 3 s / le reste ».
 - **Fichiers** : `research/production/shorts/SHORT_04/` (`anim_short04.js`, `rendre_images.mjs`, `build_short04.py`,
   `montage_short04.json`).
+
+## Montage du Short n° 5 (06/12/2026)
+
+- Modèle motion design : démo SKUVE (fiche produit animée, interface téléphone, cartes réponses).
+- Voix off : `research/production/shorts/SHORT_05/_clips/voix_off.wav` (48,4 s), non modifiée (apad seulement).
+- Scènes : nuit + badge « employé du mois » ; vidéo sur téléphone ; vendeur qui court entre boutique, marché, téléphone et WhatsApp ; « SI. » + 4 mini-vidéos ; téléphone + cartes questions/réponses (prix affiché, tous formats, livraison à domicile — aucun prix inventé) ; batterie 100 % et compteur ×1000 ; clap et jours LUN–DIM ; horloge 23:58 → 00:00, notification « Nouveau client », « QUI LUI PARLE ? » ; CTA LUKOJI.
+- Rendu : `rendu/SHORT05_vendeur_de_nuit.mp4`, 1080×1920, 30 i/s, 54,4 s avec la carte slogan, −16,3 LUFS intégrés (voix d'origine à −15,9 LUFS), crête −0,1 dBFS.
+- Droits : produits de la banque commune (marques réelles visibles, dont Lay's) — à vérifier avant publication.
