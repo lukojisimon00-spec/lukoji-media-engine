@@ -8,3 +8,4 @@ audio/effets.wav
 audio/mixage_final.wav
 audio/_premix.wav
 __pycache__/
+*.tmp
