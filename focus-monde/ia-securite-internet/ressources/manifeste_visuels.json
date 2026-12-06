@@ -394,5 +394,23 @@
   "description": "Enigma-K machine of the Swiss Army. Cryptography collection of the Swiss Army headquarters",
   "source": "Wikimedia Commons",
   "date_telechargement": "2026-12-06"
+ },
+ "terminal_paiement": {
+  "id": "terminal_paiement",
+  "titre": "File:Ingenico iPP350 payment terminal.jpg",
+  "fichier": "ressources/images/terminal_paiement.jpg",
+  "usage": "Argent / paiements moins fiables",
+  "url_page": "https://commons.wikimedia.org/wiki/File%3AIngenico_iPP350_payment_terminal.jpg",
+  "url_original": "https://upload.wikimedia.org/wikipedia/commons/2/27/Ingenico_iPP350_payment_terminal.jpg",
+  "url_telechargee": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Ingenico_iPP350_payment_terminal.jpg/1920px-Ingenico_iPP350_payment_terminal.jpg",
+  "w_original": 3480,
+  "h_original": 4640,
+  "w_fichier": 1920,
+  "h_fichier": 2560,
+  "licence": "CC0",
+  "auteur": "User:Daylon124",
+  "description": "An Ingenico iPP350 credit/debit card terminal in use. This photo was taken in the United Kingdom.",
+  "source": "Wikimedia Commons",
+  "date_telechargement": "2026-12-06"
  }
 }
