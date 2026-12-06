@@ -127,3 +127,11 @@ Chez LUKOJI, on crée vos vidéos de A à Z. Écrivez-nous en message privé.
 s'enchaînent comme un livre d'images ; schéma QUELQU'UN → PROBLÈME → SOLUTION ; « INFORMER » contre « FAIRE ACHETER ».
 
 **Note** : l'histoire du savon est un exemple inventé pour illustrer la méthode ; elle n'est présentée comme vraie nulle part.
+
+## Montage du Short n° 4 (06/12/2026)
+- **Voix off reçue** : 45,32 s, posée telle quelle. Vidéo 1080 × 1920, 51,3 s avec la carte finale, −18,9 LUFS.
+- **Modèle de motion design** : le tutoriel « YouTube Ads » (référence de l'utilisateur) : chrono 3-2-1-0 en anneau,
+  mots en écho, fil de vidéos qui défile au pouce, sous-titre « Bonjour à tous… » balayé par « TROP TARD », carte
+  « une question qui touche » qui se tape, frise « 0–3 s / la suite », phrase réécrite et barrée, barre « 3 s / le reste ».
+- **Fichiers** : `research/production/shorts/SHORT_04/` (`anim_short04.js`, `rendre_images.mjs`, `build_short04.py`,
+  `montage_short04.json`).
