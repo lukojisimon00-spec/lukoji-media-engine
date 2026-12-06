@@ -9,3 +9,5 @@ audio/mixage_final.wav
 audio/_premix.wav
 __pycache__/
 *.tmp
+# vidéo finale (353 Mo, au-delà de la limite GitHub de 100 Mo) : se régénère, voir README
+exports/focus_monde_ia_securite_internet.mp4

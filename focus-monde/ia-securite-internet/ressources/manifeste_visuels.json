@@ -466,5 +466,23 @@
   "description": "Princess Alexandra Hospital",
   "source": "Wikimedia Commons",
   "date_telechargement": "2026-12-06"
+ },
+ "bourse_francfort": {
+  "id": "bourse_francfort",
+  "titre": "File:Frankfurt Stock Exchange (Ank Kumar) 01.jpg",
+  "fichier": "ressources/images/bourse_francfort.jpg",
+  "usage": "Économie numérique mondiale",
+  "url_page": "https://commons.wikimedia.org/wiki/File%3AFrankfurt_Stock_Exchange_%28Ank_Kumar%29_01.jpg",
+  "url_original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Frankfurt_Stock_Exchange_%28Ank_Kumar%29_01.jpg",
+  "url_telechargee": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Frankfurt_Stock_Exchange_%28Ank_Kumar%29_01.jpg/1920px-Frankfurt_Stock_Exchange_%28Ank_Kumar%29_01.jpg",
+  "w_original": 6000,
+  "h_original": 4000,
+  "w_fichier": 1920,
+  "h_fichier": 1280,
+  "licence": "CC BY-SA 4.0",
+  "auteur": "Ank Kumar",
+  "description": "Frankfurt Stock Exchange  (Ank Kumar)",
+  "source": "Wikimedia Commons",
+  "date_telechargement": "2026-12-06"
  }
 }
