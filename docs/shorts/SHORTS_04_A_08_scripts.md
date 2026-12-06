@@ -88,10 +88,10 @@ vide) qui se transforme en page « après » ; trois cases qui se cochent ; cale
 
 Quand un client dit « c'est trop cher », il ne dit pas non.
 Souvent, il dit : « Je ne vois pas encore pourquoi ça vaut ce prix. »
-Alors, n'enlevez pas tout de suite mille francs. Si vous baissez à la première question, vous lui apprenez que votre prix n'était pas sérieux.
+Ne baissez pas tout de suite. Sinon, il comprend que votre prix n'était pas sérieux.
 Posez plutôt une question : « Trop cher par rapport à quoi ? »
-Écoutez la réponse. Puis montrez ce qu'il ne voit pas : la qualité, la durée, la garantie, le service après la vente.
-Comparez avec ce que coûte le mauvais choix : un produit qui casse, qu'il faut racheter.
+Puis montrez ce qu'il ne voit pas : la qualité, la durée, la garantie, le service.
+Rappelez ce que coûte un produit qui casse et qu'il faut racheter.
 Et si vraiment le budget est trop serré, proposez autre chose : un modèle plus simple, ou un paiement en deux fois.
 Le prix, c'est ce qu'on paie. La valeur, c'est ce qu'on reçoit. Montrez la valeur.
 Chez LUKOJI, on crée vos vidéos de A à Z. Écrivez-nous en message privé.
@@ -102,8 +102,6 @@ dit comme une vraie question, sans agressivité.
 **Idées d'image** : bulle « C'EST TROP CHER » qui se traduit en « JE NE VOIS PAS LA VALEUR » ; étiquette de prix qu'on
 s'apprête à barrer, puis la main s'arrête ; balance PRIX / VALEUR qui penche ; cartes QUALITÉ · DURÉE · GARANTIE ·
 SERVICE ; produit cassé et racheté.
-
-**Note** : « mille francs » est un exemple générique ; l'adapter à la devise du public visé si besoin.
 
 ---
 
