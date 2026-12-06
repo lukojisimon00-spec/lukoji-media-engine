@@ -22,10 +22,11 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fm_anims as AN  # noqa: E402
 import fm_edito as ED  # noqa: E402
+import fm_kinetic as KI  # noqa: E402
 import fm_visuels as VI  # noqa: E402
 from fm_style import (ARDOISE, FPS, H, IVOIRE, NUIT, NUIT_PROFOND, OR, RACINE, W, blit, bug_chaine, clamp01, credit,  # noqa: E402
                       degrade_vertical, etiquette_lieu, fenetre, filet, lisse, rect, sortie, texte, titre_bloc)
-from montage import CHAPITRES, DUREE_TOTALE, PLANS, SUBSTITUTS  # noqa: E402
+from montage import BEATS, CHAPITRES, DUREE_TOTALE, PLANS, SUBSTITUTS  # noqa: E402
 
 RENDU = os.path.join(RACINE, "rendu")
 MANIFESTE = os.path.join(RACINE, "ressources", "manifeste_visuels.json")
@@ -36,6 +37,7 @@ RENDUS = {
     "maths": AN.anim_maths, "verif": AN.anim_verif, "chrono": AN.anim_chrono, "flux": AN.anim_flux,
     "quantique": AN.anim_quantique, "comparaison": AN.anim_comparaison, "pqc": AN.anim_pqc, "carte": AN.anim_carte,
     "facteurs": AN.anim_facteurs, "cadenas": AN.anim_cadenas, "fin": AN.anim_fin,
+    "fond": lambda p, t: AN.fond_anim(t),
 }
 
 
@@ -181,31 +183,86 @@ def image_plan(i, t_abs):
 
 
 FONDU = 0.5
+D_TR = 0.44  # durée des transitions dynamiques (zoom flouté / fouetté), façon références
+
+
+def type_transition(j):
+    """Transition à l'entrée du plan j : explicite, sinon alternance zoom / fouetté latéral."""
+    q = PLANS[j]
+    return q.get("transition") or ("glisse" if j % 3 == 2 else "zoom")
+
+
+def _transforme(img, s=1.0, dx=0.0, flou=0.0, flou_h=0.0):
+    if abs(s - 1) > 1e-3 or abs(dx) > 0.5:
+        M = np.array([[s, 0, W / 2 * (1 - s) + dx], [0, s, H / 2 * (1 - s)]], np.float32)
+        img = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    if flou > 0.6 or flou_h > 1.5:
+        petit = cv2.resize(img, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
+        if flou > 0.6:
+            petit = cv2.GaussianBlur(petit, (0, 0), flou / 4)
+        if flou_h > 1.5:
+            k = max(3, int(flou_h / 4) | 1)
+            petit = cv2.blur(petit, (k, 1))
+        img = cv2.resize(petit, (W, H), interpolation=cv2.INTER_LINEAR)
+    return img
+
+
+def _transition(tr, img_out, img_in, k):
+    if tr == "zoom":
+        a = _transforme(img_out, 1 + 0.16 * k, 0, 22 * k)
+        b = _transforme(img_in, 0.86 + 0.14 * k, 0, 22 * (1 - k))
+        m = lisse((k - 0.2) / 0.6)
+        return a * (1 - m) + b * m
+    # fouetté latéral avec flou de mouvement
+    fl = 220 * np.sin(np.pi * k)
+    a = _transforme(img_out, 1.0, -W * 0.45 * sortie_c(k), 0, fl)
+    b = _transforme(img_in, 1.0, W * 0.45 * (1 - sortie_c(k)), 0, fl)
+    m = lisse((k - 0.25) / 0.5)
+    return a * (1 - m) + b * m
+
+
+def sortie_c(x):
+    x = clamp01(x)
+    return x * x * (3 - 2 * x)
 
 
 def image(t):
     i = index_plan(t)
     p = PLANS[i]
-    img = image_plan(i, t)
+    img = None
     # transition avec le plan suivant / précédent
     if i + 1 < len(PLANS):
-        q = PLANS[i + 1]
-        b = q["t0"]
-        tr = q.get("transition", "fondu")
-        if tr == "fondu" and t > b - FONDU / 2:
+        b = PLANS[i + 1]["t0"]
+        tr = type_transition(i + 1)
+        if tr in ("zoom", "glisse") and t > b - D_TR / 2:
+            img = _transition(tr, image_plan(i, t), image_plan(i + 1, t), (t - (b - D_TR / 2)) / D_TR)
+        elif tr == "fondu" and t > b - FONDU / 2:
             k = lisse((t - (b - FONDU / 2)) / FONDU)
-            img = img * (1 - k) + image_plan(i + 1, t) * k
+            img = image_plan(i, t) * (1 - k) + image_plan(i + 1, t) * k
         elif tr == "noir" and t > b - 0.4:
-            img = img * (1 - 0.92 * lisse((t - (b - 0.4)) / 0.4)) + NUIT_PROFOND * 0.92 * lisse((t - (b - 0.4)) / 0.4)
-    if i > 0:
-        tr = p.get("transition", "fondu")
+            k = lisse((t - (b - 0.4)) / 0.4)
+            img = _transforme(image_plan(i, t), 1 + 0.08 * k, 0, 14 * k) * (1 - 0.92 * k) + NUIT_PROFOND * 0.92 * k
+    if img is None and i > 0:
+        tr = type_transition(i)
         b = p["t0"]
-        if tr == "fondu" and t < b + FONDU / 2:
+        if tr in ("zoom", "glisse") and t < b + D_TR / 2:
+            img = _transition(tr, image_plan(i - 1, t), image_plan(i, t), (t - (b - D_TR / 2)) / D_TR)
+        elif tr == "fondu" and t < b + FONDU / 2:
             k = lisse((t - (b - FONDU / 2)) / FONDU)
-            img = image_plan(i - 1, t) * (1 - k) + img * k
+            img = image_plan(i - 1, t) * (1 - k) + image_plan(i, t) * k
         elif tr == "noir" and t < b + 0.5:
             k = 1 - lisse((t - b) / 0.5)
-            img = img * (1 - 0.92 * k) + NUIT_PROFOND * 0.92 * k
+            img = _transforme(image_plan(i, t), 0.94 + 0.06 * (1 - k), 0, 14 * k) * (1 - 0.92 * k) + NUIT_PROFOND * 0.92 * k
+    if img is None:
+        img = image_plan(i, t)
+    img = np.ascontiguousarray(img, dtype=np.float32)
+    # calque cinétique global (textes synchronisés sur la voix)
+    for o in BEATS:
+        if o["t"] - 0.1 <= t <= o["fin"]:
+            if "chapitre" in o:
+                KI.chapitre(img, t, o)
+            else:
+                KI.beat(img, t, o)
     # ouverture au noir
     if t < 0.8:
         img = img * lisse(t / 0.8)

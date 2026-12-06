@@ -27,8 +27,9 @@ audio/        voix_off.wav (fichier fourni, intact) · musique_originale · effe
 analyse/      transcription Whisper (mots horodatés), requêtes de recherche d'images, journal de téléchargement
 scripts/      transcrire.py · commons.py · telecharger.py · musique.py · sources_visuels.py
 src/          montage.py   ← LE fichier à modifier : découpage plan par plan
-              rendu.py     moteur : assemble les plans, transitions, textes, export
-              fm_edito.py  textes éditoriaux animés (centre, gauche/droite, carte, graisse, date)
+              rendu.py     moteur : assemble les plans, transitions (zoom, fouetté), textes, export
+              fm_kinetic.py motion design : mots-clés animés, capsules, bulles photo, barre de recherche, chapitres
+              fm_edito.py  anciens styles de textes (conservés pour compatibilité)
               fm_style.py  charte (couleurs, polices, titres, capsules, filets)
               fm_visuels.py photos (travelling), cadres arrondis, mosaïques, vidéo
               fm_globe.py  globe 3D, cartes (Natural Earth), arcs, cadenas
@@ -56,24 +57,38 @@ calés sur la voix off (voir `analyse/transcription.log`).
 # photo avec travelling : zoom 1.0 -> 1.12, du point (0.5, 0.45) de l'image
 P(71.6, 77.0, "paiement_sans_contact", 1.0, 1.12, (0.5, 0.45), cadre=True, pos=0.66, lieu="…"),
 # animation originale
-A(25.5, 27.2, "ia", textes=[dict(type="edito", style="poids", t=25.55, fin=27.3, txt="L'INTELLIGENCE\n*ARTIFICIELLE*")]),
-# texte éditorial à gauche, révélé par masque, avec surtitre or
-dict(type="edito", style="gauche", t=78.3, fin=84.1, txt="LE CHIFFREMENT\n*NUMÉRIQUE*", sur="La cryptographie")
+A(25.5, 27.2, "ia"),
+```
+
+Les textes à l'écran ne sont pas liés aux plans : ils sont dans la liste **`BEATS`** (même fichier), calée mot à mot sur
+la voix grâce à la transcription.
+
+```python
+# mot-clé : chaque mot arrive en fouetté (flou de mouvement), les *mots en or* reçoivent un halo et un surlignage
+B(76.94, 84.1, align="gauche", lead="une technologie appelée cryptographie", mot="LE CHIFFREMENT\n*NUMÉRIQUE*",
+  dit="cryptographie", icone=("cadenas", "cryptographie"), taille=92),
+# capsules qui s'ouvrent depuis un cercle, déclenchées par un mot prononcé
+B(4.34, 8.3, align="gauche", lead="vos conversations privées", pills=[
+    ("conversations", "✓", "Conversations privées"), ("informations", "✓", "Informations de millions d'entreprises")]),
+# bulles photo, compteur, barre de recherche tapée, remplacement de texte (swap)
+B(350.48, …, chiffre="3", t_chiffre=351.7, barre=True, sous="normes post-quantiques déjà publiées",
+  note="NIST · FIPS 203, 204 et 205 · août 2024"),
+# carton de chapitre
+CH(61.2, 66.9, "01", "LA SÉCURITÉ\nD'*INTERNET*"),
 ```
 
 - **Changer une image** : déposez `ressources/images/mon_image.jpg` et remplacez son identifiant dans le plan.
   Ajoutez sa source dans `ressources/manifeste_visuels.json` pour que le crédit s'affiche et figure dans
   `SOURCES-VISUELS.md`.
-- **Textes à l'écran** : le film n'a **aucun sous-titre**. Seuls des textes éditoriaux courts apparaissent, au moment
-  où l'idée est dite. La clé `textes` accepte :
-  - `edito`, avec `style` = `centre` (zoom lent), `gauche` ou `droite` (lignes révélées par masque, voile latéral),
-    `carte` (carte d'information qui glisse, avec option `chiffre` pour un compteur animé), `poids` (passage d'une
-    graisse fine à une graisse noire) ou `date` (chiffres qui défilent) ;
-  - `titre` (révélé mot à mot), `mots`, `liste` et `chapitre`.
-
-  Les `*mots entre astérisques*` s'affichent en or champagne. N'utilisez un chiffre que s'il est vérifié.
-- **Transitions** : `transition="fondu"` (par défaut), `"noir"` (passage au bleu nuit, avec souffle et impact sonores)
-  ou `"coupe"`.
+- **Textes à l'écran** : le film n'a **aucun sous-titre** et ne retranscrit jamais la voix. Seuls des mots-clés
+  courts apparaissent, au moment exact où ils sont dits (`dit="mot"`), puis sortent par un zoom flou. Toutes les clés
+  d'un beat sont décrites en tête de `src/fm_kinetic.py`. Les `*mots entre astérisques*` s'affichent en or champagne.
+  N'utilisez un chiffre que s'il est vérifié.
+- **Style** : il mélange trois vidéos de référence : apparition en « pop » avec rebond, capsules et icônes rondes,
+  bulles photo ; phrases d'accroche en italique et transitions en zoom flou ; mots qui arrivent en fouetté avec flou de
+  mouvement, surlignage lumineux, remplacement de mot et barre de recherche tapée.
+- **Transitions** : par défaut, alternance entre zoom flou et fouetté latéral. `transition="noir"` (chapitres),
+  `"fondu"` ou `"coupe"` forcent un autre type. Chaque transition a son souffle sonore, et chaque mot-clé son impact.
 - **Charte** : les couleurs et les polices sont en tête de `src/fm_style.py`. Les grands titres sont en Montserrat et les
   textes secondaires en Inter.
 

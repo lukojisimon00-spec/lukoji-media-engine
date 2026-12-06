@@ -16,7 +16,8 @@ from scipy.signal import butter, sosfilt
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fm_style import RACINE  # noqa: E402
-from montage import DUREE_TOTALE, PLANS  # noqa: E402
+from montage import BEATS, DUREE_TOTALE, PLANS  # noqa: E402
+import fm_kinetic as KI  # noqa: E402
 
 SR = 48000
 RNG = np.random.default_rng(5)
@@ -105,31 +106,19 @@ def ajoute(buf, sig, t0, gain, pan=0.5):
 
 
 def evenements():
+    """Sons calés sur l'image : souffle à chaque transition, impact au mot-clé, clics sur les capsules."""
     ev = []  # (t, type)
-    for i, p in enumerate(PLANS):
-        if p.get("transition") == "noir" and i > 0:
+    for j, p in enumerate(PLANS):
+        tr = p.get("transition") or ("glisse" if j % 3 == 2 else "zoom")
+        if j == 0:
+            continue
+        if tr == "noir":
             ev.append((p["t0"] - 0.9, "souffle"))
             ev.append((p["t0"] + 0.15, "impact"))
-        for o in p.get("textes", []):
-            if o["type"] == "edito" and o.get("style") == "carte":
-                ev.append((o["t"], "clic_grave"))
-            elif o["type"] in ("titre", "mots", "edito"):
-                ev.append((o["t"], "impact_doux"))
-            elif o["type"] == "liste":
-                for (tt, _) in o["items"]:
-                    ev.append((tt, "clic"))
-            elif o["type"] == "tag":
-                ev.append((o["t"], "clic_grave"))
-        if p["type"] == "verif":
-            for it in p["items"]:
-                ev.append((it["t"], "clic" if it["ok"] else "clic_grave"))
+        elif tr in ("zoom", "glisse"):
+            ev.append((p["t0"] - 0.3, "souffle_court"))
         if p["type"] == "flux":
-            for (tt, _) in p["acteurs"]:
-                ev.append((tt, "clic"))
             ev.append((p["t_faille"], "glitch"))
-        if p["type"] == "facteurs":
-            for (tt, _) in p["facteurs"]:
-                ev.append((tt, "clic"))
         if p["type"] == "analyse":
             ev.append((p["t0"] + p["t_trouve"], "carillon"))
         if p["type"] == "globe" and p.get("variante") == "fissure":
@@ -137,13 +126,31 @@ def evenements():
         if p["type"] == "chiffrement":
             ev.append((p["t0"] + 6.4, "brouillage"))
             ev.append((p["t0"] + 10.3, "carillon"))
-        if p["type"] == "carte":
-            for (_, tt, _, _) in p.get("villes", []):
-                ev.append((tt, "clic"))
         if p["type"] == "fin":
             ev.append((p["t0"] + 1.0, "impact"))
+    for o in BEATS:
+        t0 = o["t"]
+        if "chapitre" in o:
+            ev.append((t0 + 0.35, "clic_grave"))
+            continue
+        if o.get("mot"):
+            if "t_mot" in o:
+                tm = o["t_mot"]
+            elif o.get("dit"):
+                tm = KI.t_mot(o["dit"], t0)
+            else:
+                tm = t0 + 0.4
+            ev.append((tm, "impact_doux"))
+        if o.get("swap"):
+            ev.append((KI._quand(o["swap"][0], t0), "impact_doux"))
+        for it in o.get("pills", []) or []:
+            ev.append((KI._quand(it[0], t0), "clic"))
+        if o.get("pill_haut") or o.get("icone"):
+            ev.append((t0 + 0.1, "clic_grave"))
+        if o.get("recherche"):
+            ev.append((KI._quand(o["recherche"][0], t0), "clic"))
     ev.append((0.1, "souffle_long"))
-    return sorted(ev)
+    return sorted(e for e in ev if 0 <= e[0] < DUREE_TOTALE)
 
 
 def effets():
@@ -152,6 +159,8 @@ def effets():
         pan = 0.5 + RNG.uniform(-0.15, 0.15)
         if typ == "souffle":
             ajoute(buf, souffle(1.1), t, 0.20, pan)
+        elif typ == "souffle_court":
+            ajoute(buf, souffle(0.55), t, 0.09, pan)
         elif typ == "souffle_long":
             ajoute(buf, souffle(2.6), t, 0.16)
         elif typ == "impact":
