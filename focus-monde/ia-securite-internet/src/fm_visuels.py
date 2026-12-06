@@ -86,7 +86,7 @@ def plan_cadre(p, t):
     """Image portrait : fond flouté + image nette encadrée, légère dérive."""
     d = p["t1"] - p["t0"]
     fondf = _flou(p["img"])
-    dx = int(60 * (t / max(d, 1e-3)))
+    dx = int(np.clip(60 * (t / max(d, 1e-3)), 0, 119))
     img = fondf[35:35 + H, dx:dx + W].copy()
     src = source(p["img"], contenir=True)
     z = 1.0 + 0.06 * lisse(t / max(d, 1e-3))

@@ -225,6 +225,12 @@ def _segment(args):
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
            "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", "-threads", "2",
            "-x264-params", "keyint=60:min-keyint=30", sortie_seg]
+    if os.path.exists(sortie_seg):  # reprise : segment déjà complet
+        r = subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v:0", "-show_entries",
+                            "stream=nb_read_packets", "-of", "csv=p=0", sortie_seg], capture_output=True, text=True)
+        if r.stdout.strip() == str(f1 - f0):
+            print(f"[seg {k}] déjà rendu", flush=True)
+            return sortie_seg
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     t_dep = time.time()
     for n in range(f0, f1):
