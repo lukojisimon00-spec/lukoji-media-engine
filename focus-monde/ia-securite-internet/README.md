@@ -89,6 +89,12 @@ CH(61.2, 66.9, "01", "LA SÉCURITÉ\nD'*INTERNET*"),
   mouvement, surlignage lumineux, remplacement de mot et barre de recherche tapée.
 - **Transitions** : par défaut, alternance entre zoom flou et fouetté latéral. `transition="noir"` (chapitres),
   `"fondu"` ou `"coupe"` forcent un autre type. Chaque transition a son souffle sonore, et chaque mot-clé son impact.
+- **Son** : la musique originale (`scripts/musique.py`) suit une pulsation fixe de 100 BPM et relance une section à
+  chaque chapitre. `src/audio.py` crée un silence d'environ 0,5 s avant chaque chapitre (montée puis impact), creuse
+  la musique avant les questions clés (`drop=True` dans `BEATS`) et cale les effets sur les animations : souffle aux
+  transitions, petit fouet quand les mots arrivent, « pop » sur les mots en or et les capsules, touches de clavier
+  sur la barre de recherche. La musique reste environ 19 dB sous la voix et se résout sur un accord final.
+  `python3 src/audio.py --musique` régénère aussi la musique.
 - **Charte** : les couleurs et les polices sont en tête de `src/fm_style.py`. Les grands titres sont en Montserrat et les
   textes secondaires en Inter.
 
