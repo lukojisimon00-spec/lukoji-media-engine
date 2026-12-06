@@ -30,9 +30,9 @@ def main():
     grad = np.clip(np.linspace(-0.4, 1.0, W, dtype=np.float32), 0, 1)[None, :, None] * 0.85
     f = f * (1 - grad) + NUIT_PROFOND * grad
     x = 1010
-    blit(f, texte("L'IA PEUT-ELLE", "disp_b", 96, tuple(IVOIRE), ombre=8), x, 250)
-    blit(f, texte("MENACER", "disp_b", 128, tuple(IVOIRE), ombre=8), x, 370)
-    blit(f, texte("INTERNET ?", "disp_b", 128, tuple(OR), ombre=8), x, 530)
+    blit(f, texte("L'IA PEUT-ELLE", "titre_noir", 84, tuple(IVOIRE), ombre=8), x, 250)
+    blit(f, texte("MENACER", "titre_noir", 116, tuple(IVOIRE), ombre=8), x, 370)
+    blit(f, texte("INTERNET ?", "titre_noir", 116, tuple(OR), ombre=8), x, 530)
     filet(f, x + 10, 735, 140, 1.0, 6)
     logo_focus(f, x + 46, 850, 0.55, 1.0, 0)
     blit(f, texte("FOCUS MONDE", "sans_b", 36, tuple(IVOIRE), esp=8), x + 100, 828)

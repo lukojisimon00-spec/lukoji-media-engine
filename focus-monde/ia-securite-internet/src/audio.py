@@ -111,7 +111,9 @@ def evenements():
             ev.append((p["t0"] - 0.9, "souffle"))
             ev.append((p["t0"] + 0.15, "impact"))
         for o in p.get("textes", []):
-            if o["type"] in ("titre", "mots"):
+            if o["type"] == "edito" and o.get("style") == "carte":
+                ev.append((o["t"], "clic_grave"))
+            elif o["type"] in ("titre", "mots", "edito"):
                 ev.append((o["t"], "impact_doux"))
             elif o["type"] == "liste":
                 for (tt, _) in o["items"]:

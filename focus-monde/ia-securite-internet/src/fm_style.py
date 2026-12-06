@@ -32,9 +32,14 @@ def c255(c, a=255):
 
 # ---------------------------------------------------------------- polices
 FICHIERS = {
-    "titre": ("PlayfairDisplay.ttf", "Bold"),
-    "titre_noir": ("PlayfairDisplay.ttf", "Black"),
-    "titre_reg": ("PlayfairDisplay.ttf", "Regular"),
+    # grands titres : Montserrat (variable) ; textes secondaires : Inter
+    "titre": ("Montserrat.ttf", "ExtraBold"),
+    "titre_noir": ("Montserrat.ttf", "Black"),
+    "titre_reg": ("Montserrat.ttf", "SemiBold"),
+    "titre_leger": ("Montserrat.ttf", "Light"),
+    "mont_b": ("Montserrat.ttf", "Bold"),
+    "mont_sb": ("Montserrat.ttf", "SemiBold"),
+    "mont_m": ("Montserrat.ttf", "Medium"),
     "sans": ("Inter-Regular.otf", None),
     "sans_m": ("Inter-Medium.otf", None),
     "sans_sb": ("Inter-SemiBold.otf", None),
@@ -301,7 +306,7 @@ def bug_chaine(fond, alpha=1.0):
 
 def titre_bloc(fond, t, lignes, t_in=0.3, t_out=None, x=None, y=None, taille=84, sur=None,
                align="centre", fond_voile=0.0, nom="titre", pas_mot=0.075):
-    """Grand titre (Playfair) révélé mot par mot, surtitre en capitales or et filet animé.
+    """Grand titre (Montserrat, capitales) révélé mot par mot, surtitre en capitales or et filet animé.
     align : "centre" ou "gauche" (x = bord gauche)."""
     a = fenetre(t, t_in, t_out, 0.25, 0.6)
     if a <= 0:
@@ -312,24 +317,35 @@ def titre_bloc(fond, t, lignes, t_in=0.3, t_out=None, x=None, y=None, taille=84,
     asc, desc = fo.getmetrics()
     lh = int((asc + desc) * 1.08)
     esp_mot = fo.getlength(" ")
-    lignes_l = lignes.split("\n")
+    lignes_l = lignes.upper().split("\n")
     ombre = 6
     pad = int(8 + ombre * 3)
-    largeurs = [fo.getlength(l) for l in lignes_l]
     hb = lh * (len(lignes_l) - 1) + asc + desc
     x = W / 2 if x is None else x
     y = H / 2 - hb / 2 if y is None else y
+    largeurs = [fo.getlength(l.replace("*", "")) for l in lignes_l]
     k = 0
+    acc = False
     for i, l in enumerate(lignes_l):
         xx = x - largeurs[i] / 2 if align == "centre" else x
         for mot in l.split(" "):
             if not mot:
                 xx += esp_mot
                 continue
+            debut_acc = mot.startswith("*")
+            acc = acc or debut_acc
+            nu = mot.replace("*", "")
+            coul = OR if acc else IVOIRE
+            if mot.endswith("*") and (len(mot) > 1 or not debut_acc):
+                acc_suivant = False
+            else:
+                acc_suivant = acc
             tm = t - t_in - k * pas_mot
             am = lisse(tm / 0.45) * a
+            mot = nu
+            acc = acc_suivant
             if am > 0:
-                sp = texte(mot, nom, taille, tuple(IVOIRE), ombre=ombre)
+                sp = texte(mot, nom, taille, tuple(coul), ombre=ombre)
                 dy = (1 - sortie(tm / 0.7)) * 26
                 blit(fond, sp, xx - pad, y + i * lh - pad + dy, am)
             xx += fo.getlength(mot) + esp_mot

@@ -12,7 +12,6 @@ service payant. Chaque image du film est calculée par le code. Il n'y a pas de 
 |---|---|
 | Vidéo finale 1920×1080, 30 i/s, H.264 + AAC | `exports/focus_monde_ia_securite_internet.mp4` |
 | Aperçu léger (960×540) | `exports/apercu_540p.mp4` |
-| Sous-titres français | `exports/sous-titres_fr.srt` |
 | Miniature YouTube | `exports/miniature_youtube.jpg` (1280×720) et `exports/miniature_youtube_1920x1080.png` |
 | Sources et licences des visuels | `SOURCES-VISUELS.md` |
 | Photos téléchargées | `ressources/images/` (métadonnées : `ressources/manifeste_visuels.json`) |
@@ -28,7 +27,8 @@ audio/        voix_off.wav (fichier fourni, intact) · musique_originale · effe
 analyse/      transcription Whisper (mots horodatés), requêtes de recherche d'images, journal de téléchargement
 scripts/      transcrire.py · commons.py · telecharger.py · musique.py · sources_visuels.py
 src/          montage.py   ← LE fichier à modifier : découpage plan par plan
-              rendu.py     moteur : assemble les plans, transitions, sous-titres, export
+              rendu.py     moteur : assemble les plans, transitions, textes, export
+              fm_edito.py  textes éditoriaux animés (centre, gauche/droite, carte, graisse, date)
               fm_style.py  charte (couleurs, polices, titres, capsules, filets)
               fm_visuels.py photos (travelling), cadres arrondis, mosaïques, vidéo
               fm_globe.py  globe 3D, cartes (Natural Earth), arcs, cadenas
@@ -56,19 +56,26 @@ calés sur la voix off (voir `analyse/transcription.log`).
 # photo avec travelling : zoom 1.0 -> 1.12, du point (0.5, 0.45) de l'image
 P(71.6, 77.0, "paiement_sans_contact", 1.0, 1.12, (0.5, 0.45), cadre=True, pos=0.66, lieu="…"),
 # animation originale
-A(25.5, 27.2, "ia", textes=[dict(type="titre", t=25.6, fin=27.4, txt="L'intelligence\nartificielle", taille=92)]),
+A(25.5, 27.2, "ia", textes=[dict(type="edito", style="poids", t=25.55, fin=27.3, txt="L'INTELLIGENCE\n*ARTIFICIELLE*")]),
+# texte éditorial à gauche, révélé par masque, avec surtitre or
+dict(type="edito", style="gauche", t=78.3, fin=84.1, txt="LE CHIFFREMENT\n*NUMÉRIQUE*", sur="La cryptographie")
 ```
 
 - **Changer une image** : déposez `ressources/images/mon_image.jpg` et remplacez son identifiant dans le plan.
   Ajoutez sa source dans `ressources/manifeste_visuels.json` pour que le crédit s'affiche et figure dans
   `SOURCES-VISUELS.md`.
-- **Textes à l'écran** : la clé `textes` accepte `titre` (révélé mot à mot), `mots`, `tag` (capsule), `liste`
-  et `chapitre`.
+- **Textes à l'écran** : le film n'a **aucun sous-titre**. Seuls des textes éditoriaux courts apparaissent, au moment
+  où l'idée est dite. La clé `textes` accepte :
+  - `edito`, avec `style` = `centre` (zoom lent), `gauche` ou `droite` (lignes révélées par masque, voile latéral),
+    `carte` (carte d'information qui glisse, avec option `chiffre` pour un compteur animé), `poids` (passage d'une
+    graisse fine à une graisse noire) ou `date` (chiffres qui défilent) ;
+  - `titre` (révélé mot à mot), `mots`, `liste` et `chapitre`.
+
+  Les `*mots entre astérisques*` s'affichent en or champagne. N'utilisez un chiffre que s'il est vérifié.
 - **Transitions** : `transition="fondu"` (par défaut), `"noir"` (passage au bleu nuit, avec souffle et impact sonores)
   ou `"coupe"`.
-- **Sous-titres** : `CORRECTIONS` corrige l'orthographe de la transcription, sans changer la voix. `MOTS_CLES` liste
-  les mots surlignés en or.
-- **Charte** : les couleurs et les polices sont en tête de `src/fm_style.py`.
+- **Charte** : les couleurs et les polices sont en tête de `src/fm_style.py`. Les grands titres sont en Montserrat et les
+  textes secondaires en Inter.
 
 Pour vérifier une modification sans tout rendre, calculez des images fixes :
 
@@ -92,10 +99,9 @@ python3 src/rendu.py video --travaux 4                            # -> rendu/vid
 ffmpeg -i rendu/video_sans_son.mp4 -i audio/mixage_final.wav -map 0:v -map 1:a \
        -c:v copy -c:a aac -b:a 320k -ar 48000 -movflags +faststart -shortest \
        exports/focus_monde_ia_securite_internet.mp4
-# 5. aperçu, sous-titres, miniature, sources
+# 5. aperçu, miniature, sources
 ffmpeg -i exports/focus_monde_ia_securite_internet.mp4 -vf scale=960:540 -c:v libx264 -crf 26 \
        -c:a aac -b:a 128k exports/apercu_540p.mp4
-python3 src/rendu.py srt exports/sous-titres_fr.srt
 python3 src/miniature.py
 python3 scripts/sources_visuels.py
 ```
@@ -105,13 +111,11 @@ utilise une image de remplacement listée dans `SUBSTITUTS` (`montage.py`) ou, �
 substitution s'affiche dans la console et est consignée dans `SOURCES-VISUELS.md`. Pour réessayer les images
 manquantes, lancez `python3 scripts/telecharger.py`, qui ignore les fichiers déjà présents.
 
-Les sous-titres sont rendus dans l'image pour garantir le style FOCUS MONDE : surlignage or, deux lignes au maximum.
-Pour une version sans sous-titres incrustés, à utiliser avec le fichier SRT sur YouTube, ajoutez `--sans-sous-titres`
-à l'étape 3.
-
 ## Principes éditoriaux
 
 - La voix off fournie est utilisée telle quelle. Elle n'est ni coupée, ni accélérée, ni réécrite.
+- Aucun sous-titre et aucune transcription à l'écran : la transcription Whisper (`analyse/`) sert uniquement à caler
+  le montage sur la voix.
 - Les photos sont réelles et sous licence libre, et leur source est vérifiée. Aucune n'est présentée comme une image
   de l'annonce elle-même. Les schémas et les animations portent la mention « ILLUSTRATION ».
 - Aucune statistique n'est inventée. Les cartes utilisent des frontières (Natural Earth) et des coordonnées de villes

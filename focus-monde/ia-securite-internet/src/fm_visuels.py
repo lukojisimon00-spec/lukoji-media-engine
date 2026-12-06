@@ -125,8 +125,12 @@ def plan_mosaique(p, t):
     gap = 18
     marge = 70
     pw = (W - 2 * marge - gap * (n - 1)) / n
-    ph = H * 0.62
-    y0 = (H - ph) / 2 - 40
+    if p.get("decale"):  # place laissée en haut pour un titre
+        ph = H * 0.50
+        y0 = 340
+    else:
+        ph = H * 0.62
+        y0 = (H - ph) / 2 - 40
     d = p["t1"] - p["t0"]
     for i, pan in enumerate(panneaux):
         t_in = pan.get("t", p["t0"] + i * 0.6) - p["t0"]
@@ -141,7 +145,7 @@ def plan_mosaique(p, t):
         yy = int(y0 + dy)
         _carte_arrondie(img, vue, int(x0), yy, rayon=22, alpha=a)
         rect(img, x0, yy + ph + 22, x0 + 40 * a, yy + ph + 25, OR, a)
-        sp = texte(pan["legende"].upper(), "sans_sb", 26, tuple(IVOIRE), esp=3)
+        sp = texte(pan["legende"].upper(), "mont_sb", 26, tuple(IVOIRE), esp=3)
         blit(img, sp, x0 - 6, yy + ph + 36, a)
     return img * vignette(0.4)
 
