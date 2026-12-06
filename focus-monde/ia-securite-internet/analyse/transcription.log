@@ -1,0 +1,275 @@
+[   0.00-   4.10] Imaginez un instant que les systèmes qui protègent vos comptes bancaires,
+[   4.34-   8.34] vos conversations privées et les informations de millions d'entreprises
+[   8.34-  12.70] reposent sur des calculs mathématiques que même les ordinateurs les plus puissants
+[  12.70-  14.90] ont longtemps eu du mal à résoudre.
+[  15.10-  20.20] Pendant des années, cette complexité a constitué l'une des principales protections du monde numérique.
+[  20.90-  25.04] Mais aujourd'hui, une nouvelle technologie change progressivement les règles du jeu.
+[  25.60-  27.14] L'intelligence artificielle.
+[  27.14-  31.92] Le 5 décembre 2026, deux des plus grandes entreprises du secteur,
+[  32.04-  36.72] OpenAI et Anthropic, ont publié une annonce qui a attiré l'attention du monde technologique
+[  36.72-  38.26] et des autorités de sécurité.
+[  39.04-  42.00] Leurs chercheurs ont découvert indépendamment des faiblesses
+[  42.00-  45.30] dans certains systèmes cryptographiques utilisés pour protéger Internet.
+[  46.12-  48.20] Cette annonce soulève une question importante.
+[  48.94-  52.18] L'intelligence artificielle est-elle désormais capable de remettre en cause
+[  52.18-  55.14] les fondations de notre sécurité numérique ?
+[  55.14-  58.26] Et surtout, devons-nous commencer à nous inquiéter pour nos données,
+[  58.58-  61.12] notre argent et nos communications ?
+[  61.12-  62.86] Pour comprendre ce qui se passe réellement,
+[  63.12-  67.08] il faut d'abord comprendre comment fonctionne la protection de notre monde numérique.
+[  67.40-  71.26] Chaque jour, des milliards de personnes utilisent Internet pour envoyer des messages,
+[  71.68-  73.90] effectuer des paiements, consulter leur compte bancaire
+[  73.90-  76.78] ou transmettre des informations confidentielles.
+[  76.94-  81.86] Pour protéger ces échanges, les entreprises utilisent une technologie appelée cryptographie.
+[  82.06-  83.66] Son principe est relativement simple.
+[  84.28-  86.86] Imaginez que vous envoyez un message à quelqu'un.
+[  86.98-  89.98] Vous ne voulez pas qu'une personne étrangère puisse le lire pendant son trajet.
+[  90.68-  92.54] La cryptographie transforme alors ce message
+[  92.54-  94.60] en une série de données incompréhensibles
+[  94.60-  97.20] pour toute personne qui ne possède pas la bonne clé.
+[  97.44- 101.40] C'est ce mécanisme qui contribue à protéger les transactions bancaires,
+[ 101.80- 106.48] les mots de passe, les communications privées et de nombreux services numériques.
+[ 106.78- 107.66] Sans cette protection,
+[ 108.06- 111.54] la confiance que nous accordons à Internet serait profondément fragilisée.
+[ 112.34- 116.50] Mais cette sécurité repose sur des problèmes mathématiques extrêmement complexes.
+[ 117.12- 120.96] Pendant longtemps, leur résolution a été considérée comme suffisamment difficile
+[ 120.96- 123.46] pour protéger les informations numériques.
+[ 123.78- 125.14] C'est précisément sur ce terrain
+[ 125.14- 129.12] que les progrès de l'intelligence artificielle commencent à attirer l'attention.
+[ 130.28- 132.10] Dans leur déclaration commune du 5 décembre,
+[ 132.50- 136.58] OpenAI et Anthropic expliquent que leurs équipes ont découvert des faiblesses
+[ 136.58- 138.60] dans certains mécanismes cryptographiques
+[ 138.60- 141.12] en testant des modèles d'intelligence artificielle
+[ 141.12- 142.82] qui ne sont pas encore commercialisés.
+[ 143.82- 145.56] Il faut bien comprendre ce que cela signifie.
+[ 146.14- 149.52] Les entreprises n'ont pas annoncé que l'ensemble d'Internet avait été piraté.
+[ 149.90- 152.16] Elles n'ont pas non plus affirmé que les comptes bancaires
+[ 152.16- 155.30] ou les conversations de millions de personnes avaient été compromis.
+[ 156.00- 158.68] Elles expliquent avoir identifié des faiblesses mathématiques
+[ 158.68- 161.40] qui existaient déjà dans certains systèmes.
+[ 161.68- 165.98] Autrement dit, l'intelligence artificielle n'a pas nécessairement créé un nouveau problème.
+[ 166.48- 168.88] Elle a permis de mieux détecter des faiblesses
+[ 168.88- 170.42] qui étaient présentes depuis longtemps.
+[ 171.42- 173.66] Et c'est là que se trouve le véritable changement.
+[ 174.24- 177.32] L'intelligence artificielle ne sert plus seulement à rédiger des textes,
+[ 177.48- 179.72] générer des images ou répondre à des questions.
+[ 180.42- 182.52] Elle devient également un outil de recherche
+[ 182.52- 185.28] capable d'aider les spécialistes à analyser
+[ 185.28- 188.26] des problèmes scientifiques et informatiques particulièrement complexes.
+[ 189.12- 192.92] Cette capacité peut représenter une avancée considérable pour la sécurité mondiale.
+[ 193.32- 195.66] Mais elle peut aussi devenir préoccupante
+[ 195.66- 198.66] si des acteurs malveillants utilisent des technologies similaires
+[ 198.66- 201.90] pour rechercher des failles et tenter de les exploiter.
+[ 202.42- 204.16] C'est pourquoi OpenAI et Anthropic
+[ 204.16- 207.40] affirment avoir signalé leur découverte aux autorités américaines
+[ 207.40- 210.86] et renforcé les protections autour de leurs modèles les plus avancés.
+[ 211.28- 213.98] Les deux entreprises ont également annoncé qu'elles accéléreraient
+[ 213.98- 215.74] la migration de leur propre système
+[ 215.74- 217.66] vers de nouvelles méthodes de protection,
+[ 218.08- 220.78] avec un objectif situé au premier semestre 2027.
+[ 221.86- 224.80] Cette décision montre que le sujet est pris au sérieux,
+[ 224.80- 227.50] même si les entreprises insistent sur le fait que leur découverte
+[ 227.50- 229.94] ne représente pas une menace immédiate pour le grand public.
+[ 230.92- 233.34] Mais pourquoi cette annonce dépasse-t-elle largement
+[ 233.34- 235.86] le monde de l'intelligence artificielle ?
+[ 235.86- 239.24] Parce que la cryptographie ne protège pas seulement les conversations sur Internet.
+[ 239.92- 242.52] Elle se trouve au cœur de l'économie numérique mondiale.
+[ 243.18- 245.70] Les banques, les administrations, les hôpitaux,
+[ 246.08- 248.50] les plateformes de commerce et les infrastructures stratégiques
+[ 248.50- 251.28] dépendent de systèmes capables de protéger leurs informations.
+[ 252.30- 255.52] Une faiblesse dans les technologies utilisées pour sécuriser ces échanges
+[ 255.52- 259.12] peut donc avoir des conséquences importantes si elle est exploitée.
+[ 259.50- 260.88] Imaginez les conséquences possibles
+[ 260.88- 263.18] si des systèmes de paiement devenaient moins fiables,
+[ 263.46- 265.78] si des informations confidentielles étaient exposées
+[ 265.78- 267.64] ou si les entreprises perdaient la capacité
+[ 267.64- 269.94] de garantir la confidentialité de leurs échanges.
+[ 270.86- 273.64] Ce n'est pas ce qui vient d'être annoncé par OpenAI et Anthropic,
+[ 274.06- 275.76] mais c'est précisément le type de risque
+[ 275.76- 278.24] que les spécialistes de la cybersécurité cherchent à prévenir.
+[ 279.50- 282.66] Un autre élément rend cette situation particulièrement intéressante,
+[ 282.86- 284.68] la question de l'informatique quantique.
+[ 284.68- 286.66] Depuis plusieurs années,
+[ 286.96- 289.50] les chercheurs travaillent sur des ordinateurs quantiques,
+[ 289.94- 292.46] des machines qui utilisent des principes de la physique
+[ 292.46- 294.00] pour effectuer certains calculs
+[ 294.00- 296.80] d'une manière très différente des ordinateurs traditionnels.
+[ 297.54- 299.48] À terme, certains de ces ordinateurs
+[ 299.48- 300.72] pourraient remettre en question
+[ 300.72- 303.92] des méthodes de cryptographie actuellement utilisées.
+[ 304.32- 306.34] Cependant, il ne faut pas confondre
+[ 306.34- 308.26] les progrès de l'intelligence artificielle
+[ 308.26- 310.32] et ceux de l'informatique quantique.
+[ 310.60- 312.40] Ce sont deux technologies différentes.
+[ 312.90- 315.38] L'intelligence artificielle peut aider les chercheurs
+[ 315.38- 317.08] à découvrir des faiblesses mathématiques
+[ 317.08- 319.40] et à analyser des systèmes complexes.
+[ 320.08- 321.92] L'informatique quantique, elle,
+[ 322.12- 324.62] pourrait offrir de nouvelles capacités de calculs
+[ 324.62- 327.58] susceptibles de fragiliser certaines protections actuelles.
+[ 327.96- 329.80] Les deux domaines peuvent se croiser,
+[ 329.90- 331.64] mais ils ne sont pas interchangeables.
+[ 332.42- 334.48] C'est justement pour anticiper ces évolutions
+[ 334.48- 335.80] que les spécialistes développent
+[ 335.80- 337.58] une nouvelle génération de protections
+[ 337.58- 340.32] appelée cryptographie postquantique.
+[ 340.32- 342.92] L'objectif est de créer des systèmes de sécurité
+[ 342.92- 345.34] reposant sur des principes mathématiques différents,
+[ 345.80- 347.96] capables de résister aux capacités de calcul
+[ 347.96- 349.64] des futurs ordinateurs quantiques.
+[ 350.48- 351.50] Les autorités américaines
+[ 351.50- 353.62] encouragent désormais une transition plus rapide
+[ 353.62- 354.98] vers ces nouvelles normes.
+[ 355.24- 356.44] OpenAI et Anthropiq
+[ 356.44- 358.70] ont également affirmé soutenir cette évolution.
+[ 359.52- 361.08] Le véritable enjeu n'est donc pas
+[ 361.08- 362.94] uniquement de découvrir les faiblesses
+[ 362.94- 363.94] des systèmes actuels.
+[ 364.44- 367.10] Il est aussi de préparer les infrastructures numériques
+[ 367.10- 369.18] qui seront utilisées pendant les prochaines décennies.
+[ 369.18- 371.74] Et cette transition pourrait représenter
+[ 371.74- 373.58] un immense chantier technologique.
+[ 374.24- 376.50] Des banques, aux entreprises de télécommunication,
+[ 376.90- 378.28] en passant par les administrations
+[ 378.28- 380.00] et les grandes plateformes numériques,
+[ 380.26- 381.54] de nombreux acteurs devront
+[ 381.54- 383.34] progressivement adapter leurs systèmes.
+[ 383.96- 385.12] Cela nécessitera du temps,
+[ 385.50- 386.24] des investissements
+[ 386.24- 388.20] et une coordination internationale.
+[ 388.62- 390.16] Car l'internat ne s'arrête pas
+[ 390.16- 391.32] aux frontières d'un pays.
+[ 391.98- 393.86] Une transaction peut être effectuée
+[ 393.86- 394.94] depuis Kinshasa,
+[ 395.42- 397.54] traitée par une entreprise installée en Europe
+[ 397.54- 399.88] et transitée par des infrastructures
+[ 399.88- 402.22] situées dans plusieurs autres régions du monde.
+[ 402.90- 404.36] La sécurité de cet ensemble
+[ 404.36- 406.74] dépend donc de nombreux acteurs.
+[ 407.04- 408.86] Aucun pays ne peut, à lui seul,
+[ 409.38- 410.40] garantir la protection
+[ 410.40- 411.96] de l'ensemble du réseau mondial.
+[ 412.60- 413.86] Cette situation pose également
+[ 413.86- 415.06] une question stratégique.
+[ 415.58- 417.20] Qui maîtrisera les technologies
+[ 417.20- 419.64] capables de protéger ou de fragiliser
+[ 419.64- 421.94] les infrastructures numériques de demain ?
+[ 421.94- 423.96] Les grandes puissances investissent déjà
+[ 423.96- 425.92] massivement dans l'intelligence artificielle.
+[ 425.92- 427.38] Les semi-conducteurs,
+[ 427.58- 428.88] les infrastructures informatiques
+[ 428.88- 429.92] et la cybersécurité.
+[ 430.58- 431.96] La maîtrise de ces technologies
+[ 431.96- 434.20] devient progressivement un enjeu économique,
+[ 434.60- 436.06] scientifique et géopolitique.
+[ 436.64- 438.06] Les États-Unis, la Chine
+[ 438.06- 439.80] et les grandes puissances technologiques
+[ 439.80- 441.62] ont tous intérêt à ne pas dépendre
+[ 441.62- 443.34] entièrement des capacités de leurs concurrents
+[ 443.34- 444.22] dans ces domaines.
+[ 444.56- 446.26] La sécurité numérique devient ainsi
+[ 446.26- 447.74] une question de souveraineté.
+[ 448.38- 449.88] Et les pays qui ne disposent pas
+[ 449.88- 451.24] de suffisamment de compétences
+[ 451.24- 452.42] ou d'infrastructures
+[ 452.42- 453.90] pourraient se retrouver davantage
+[ 453.90- 455.86] dépendant des technologies développées ailleurs.
+[ 456.50- 457.42] Pour les pays africains,
+[ 457.60- 458.76] cette évolution mérite également
+[ 458.76- 460.46] une attention particulière.
+[ 460.78- 462.00] Les services bancaires mobiles,
+[ 462.30- 463.36] les plateformes de paiement,
+[ 463.64- 464.48] les télécommunications
+[ 464.48- 466.16] et les services publics numériques
+[ 466.16- 467.60] prennent une place croissante
+[ 467.60- 468.76] dans les économies africaines.
+[ 469.34- 471.18] À mesure que ces services se développent,
+[ 471.38- 473.12] leur sécurité devient essentielle.
+[ 473.64- 474.80] La transformation numérique
+[ 474.80- 476.28] ne consiste donc pas seulement
+[ 476.28- 477.74] à connecter davantage de personnes
+[ 477.74- 478.26] à Internet.
+[ 478.86- 480.16] Elle consiste aussi à construire
+[ 480.16- 481.90] des systèmes capables de protéger
+[ 481.90- 483.40] leurs données, leurs transactions
+[ 483.40- 484.50] et leur confiance.
+[ 485.08- 486.04] Pendant ce temps,
+[ 486.32- 487.96] une autre conséquence de ces inquiétudes
+[ 487.96- 489.82] est apparue sur les marchés financiers.
+[ 490.20- 492.14] Le bitcoin et d'autres crypto-monnaies
+[ 492.14- 494.00] ont subi une forte pression
+[ 494.00- 495.16] au début du mois de décembre,
+[ 495.48- 497.04] dans un contexte de préoccupation
+[ 497.04- 498.98] concernant la sécurité cryptographique
+[ 498.98- 500.56] et les capacités futures
+[ 500.56- 501.88] de l'intelligence artificielle.
+[ 502.68- 504.32] Certains investisseurs se sont interrogés
+[ 504.32- 506.04] sur la résistance à long terme
+[ 506.04- 507.18] de certaines technologies
+[ 507.18- 509.04] utilisées dans les crypto-monnaies.
+[ 509.66- 510.70] Mais il faut rester prudent.
+[ 511.18- 512.16] Les mouvements du bitcoin
+[ 512.16- 513.62] ne peuvent pas être expliqués
+[ 513.62- 514.74] par une seule annonce.
+[ 515.02- 516.00] Les marchés des crypto-monnaies
+[ 516.00- 518.30] sont influencés par de nombreux facteurs,
+[ 518.50- 520.34] notamment les anticipations économiques,
+[ 520.52- 521.82] les liquidations de position
+[ 521.82- 523.86] et le comportement des investisseurs.
+[ 524.62- 525.86] Il serait donc incorrecte
+[ 525.86- 527.64] d'affirmer que l'intelligence artificielle
+[ 527.64- 529.84] a déjà cassé la sécurité du bitcoin
+[ 529.84- 532.98] ou rendu toutes les crypto-monnaies vulnérables.
+[ 533.16- 534.48] La question est plutôt de savoir
+[ 534.48- 536.44] comment ces technologies pourront évoluer
+[ 536.44- 538.14] pour faire face aux nouveaux risques.
+[ 538.62- 539.56] Et c'est peut-être là
+[ 539.56- 541.24] que se trouve la leçon la plus importante
+[ 541.24- 542.30] de cette actualité.
+[ 543.00- 543.58] Pendant longtemps,
+[ 543.82- 545.64] nous avons considéré la sécurité informatique
+[ 545.64- 547.42] comme une protection presque invisible,
+[ 547.96- 549.52] un ensemble de mécanismes techniques
+[ 549.52- 550.98] qui fonctionnaient en arrière-plan.
+[ 551.80- 553.80] Mais les progrès de l'intelligence artificielle
+[ 553.80- 555.02] nous rappellent que les technologies
+[ 555.02- 557.12] sur lesquelles repose notre monde
+[ 557.12- 559.06] peuvent devoir être réévaluées.
+[ 559.38- 560.48] Une protection considérée
+[ 560.48- 562.58] comme suffisamment solide aujourd'hui
+[ 562.58- 564.48] peut nécessiter de nouvelles méthodes de main.
+[ 565.22- 566.00] Cela ne signifie pas
+[ 566.00- 567.64] que nous devons abandonner Internet,
+[ 567.98- 569.48] cesser d'utiliser les banques en ligne
+[ 569.48- 571.90] ou avoir peur de chaque nouvelle intelligence artificielle.
+[ 572.50- 573.86] Cela signifie que les entreprises,
+[ 574.32- 575.94] les gouvernements et les chercheurs
+[ 575.94- 577.68] doivent anticiper les risques
+[ 577.68- 579.46] au lieu d'attendre qu'ils deviennent des crises.
+[ 580.30- 581.32] L'intelligence artificielle
+[ 581.32- 583.10] peut aider à trouver des failles.
+[ 583.46- 585.98] Elle peut aussi aider à construire de meilleures protections.
+[ 586.64- 589.20] Tout dépendra des capacités développées,
+[ 589.38- 590.52] des règles mises en place
+[ 590.52- 592.34] et de la manière dont les États
+[ 592.34- 594.74] et les entreprises choisiront de les utiliser.
+[ 595.28- 596.46] Nous entrons dans une période
+[ 596.46- 597.96] où la puissance technologique
+[ 597.96- 599.72] ne se mesurera plus uniquement
+[ 599.72- 602.54] à la capacité de créer les outils les plus performants.
+[ 602.98- 604.36] Elle se mesurera également
+[ 604.36- 606.32] à la capacité de les contrôler
+[ 606.32- 608.34] et de protéger les infrastructures
+[ 608.34- 610.00] qui font fonctionner notre société.
+[ 610.78- 612.84] La question n'est donc pas simplement de savoir
+[ 612.84- 614.62] si l'intelligence artificielle
+[ 614.62- 615.96] peut menacer Internet.
+[ 616.50- 618.52] La véritable question est de savoir
+[ 618.52- 621.72] si le monde sera capable de renforcer sa sécurité
+[ 621.72- 624.90] aussi rapidement que l'intelligence artificielle progresse.
+[ 625.28- 626.42] Car dans les années à venir,
+[ 626.42- 629.42] la confiance numérique pourrait devenir l'un des enjeux
+[ 629.42- 631.36] les plus importants de notre économie
+[ 631.36- 632.74] et de notre sécurité collective.
+[ 633.66- 635.16] Vous regardez Focus Monde,
+[ 635.66- 637.36] l'actualité au-delà des titres.

@@ -1,0 +1,10575 @@
+{
+ "duree": 637.59,
+ "segments": [
+  {
+   "debut": 0.0,
+   "fin": 4.1,
+   "texte": "Imaginez un instant que les systèmes qui protègent vos comptes bancaires,",
+   "mots": [
+    {
+     "m": " Imaginez",
+     "d": 0.0,
+     "f": 0.94
+    },
+    {
+     "m": " un",
+     "d": 0.94,
+     "f": 1.16
+    },
+    {
+     "m": " instant",
+     "d": 1.16,
+     "f": 1.54
+    },
+    {
+     "m": " que",
+     "d": 1.54,
+     "f": 1.8
+    },
+    {
+     "m": " les",
+     "d": 1.8,
+     "f": 2.18
+    },
+    {
+     "m": " systèmes",
+     "d": 2.18,
+     "f": 2.52
+    },
+    {
+     "m": " qui",
+     "d": 2.52,
+     "f": 2.92
+    },
+    {
+     "m": " protègent",
+     "d": 2.92,
+     "f": 3.2
+    },
+    {
+     "m": " vos",
+     "d": 3.2,
+     "f": 3.4
+    },
+    {
+     "m": " comptes",
+     "d": 3.4,
+     "f": 3.68
+    },
+    {
+     "m": " bancaires,",
+     "d": 3.68,
+     "f": 4.1
+    }
+   ]
+  },
+  {
+   "debut": 4.34,
+   "fin": 8.34,
+   "texte": "vos conversations privées et les informations de millions d'entreprises",
+   "mots": [
+    {
+     "m": " vos",
+     "d": 4.34,
+     "f": 4.52
+    },
+    {
+     "m": " conversations",
+     "d": 4.52,
+     "f": 5.06
+    },
+    {
+     "m": " privées",
+     "d": 5.06,
+     "f": 5.62
+    },
+    {
+     "m": " et",
+     "d": 5.62,
+     "f": 5.92
+    },
+    {
+     "m": " les",
+     "d": 5.92,
+     "f": 6.22
+    },
+    {
+     "m": " informations",
+     "d": 6.22,
+     "f": 6.72
+    },
+    {
+     "m": " de",
+     "d": 6.72,
+     "f": 7.12
+    },
+    {
+     "m": " millions",
+     "d": 7.12,
+     "f": 7.48
+    },
+    {
+     "m": " d",
+     "d": 7.48,
+     "f": 7.68
+    },
+    {
+     "m": "'entreprises",
+     "d": 7.68,
+     "f": 8.34
+    }
+   ]
+  },
+  {
+   "debut": 8.34,
+   "fin": 12.7,
+   "texte": "reposent sur des calculs mathématiques que même les ordinateurs les plus puissants",
+   "mots": [
+    {
+     "m": " reposent",
+     "d": 8.34,
+     "f": 8.98
+    },
+    {
+     "m": " sur",
+     "d": 8.98,
+     "f": 9.16
+    },
+    {
+     "m": " des",
+     "d": 9.16,
+     "f": 9.46
+    },
+    {
+     "m": " calculs",
+     "d": 9.46,
+     "f": 9.9
+    },
+    {
+     "m": " mathématiques",
+     "d": 9.9,
+     "f": 10.36
+    },
+    {
+     "m": " que",
+     "d": 10.36,
+     "f": 10.78
+    },
+    {
+     "m": " même",
+     "d": 10.78,
+     "f": 11.08
+    },
+    {
+     "m": " les",
+     "d": 11.08,
+     "f": 11.3
+    },
+    {
+     "m": " ordinateurs",
+     "d": 11.3,
+     "f": 11.78
+    },
+    {
+     "m": " les",
+     "d": 11.78,
+     "f": 11.98
+    },
+    {
+     "m": " plus",
+     "d": 11.98,
+     "f": 12.22
+    },
+    {
+     "m": " puissants",
+     "d": 12.22,
+     "f": 12.7
+    }
+   ]
+  },
+  {
+   "debut": 12.7,
+   "fin": 14.9,
+   "texte": "ont longtemps eu du mal à résoudre.",
+   "mots": [
+    {
+     "m": " ont",
+     "d": 12.7,
+     "f": 13.0
+    },
+    {
+     "m": " longtemps",
+     "d": 13.0,
+     "f": 13.34
+    },
+    {
+     "m": " eu",
+     "d": 13.34,
+     "f": 13.5
+    },
+    {
+     "m": " du",
+     "d": 13.5,
+     "f": 13.64
+    },
+    {
+     "m": " mal",
+     "d": 13.64,
+     "f": 13.78
+    },
+    {
+     "m": " à",
+     "d": 13.78,
+     "f": 13.92
+    },
+    {
+     "m": " résoudre.",
+     "d": 13.92,
+     "f": 14.9
+    }
+   ]
+  },
+  {
+   "debut": 15.1,
+   "fin": 20.2,
+   "texte": "Pendant des années, cette complexité a constitué l'une des principales protections du monde numérique.",
+   "mots": [
+    {
+     "m": " Pendant",
+     "d": 15.1,
+     "f": 15.42
+    },
+    {
+     "m": " des",
+     "d": 15.42,
+     "f": 15.82
+    },
+    {
+     "m": " années,",
+     "d": 15.82,
+     "f": 16.12
+    },
+    {
+     "m": " cette",
+     "d": 16.48,
+     "f": 16.64
+    },
+    {
+     "m": " complexité",
+     "d": 16.64,
+     "f": 17.32
+    },
+    {
+     "m": " a",
+     "d": 17.32,
+     "f": 17.58
+    },
+    {
+     "m": " constitué",
+     "d": 17.58,
+     "f": 18.02
+    },
+    {
+     "m": " l",
+     "d": 18.02,
+     "f": 18.12
+    },
+    {
+     "m": "'une",
+     "d": 18.12,
+     "f": 18.2
+    },
+    {
+     "m": " des",
+     "d": 18.2,
+     "f": 18.5
+    },
+    {
+     "m": " principales",
+     "d": 18.5,
+     "f": 19.06
+    },
+    {
+     "m": " protections",
+     "d": 19.06,
+     "f": 19.38
+    },
+    {
+     "m": " du",
+     "d": 19.38,
+     "f": 19.58
+    },
+    {
+     "m": " monde",
+     "d": 19.58,
+     "f": 19.74
+    },
+    {
+     "m": " numérique.",
+     "d": 19.74,
+     "f": 20.2
+    }
+   ]
+  },
+  {
+   "debut": 20.9,
+   "fin": 25.04,
+   "texte": "Mais aujourd'hui, une nouvelle technologie change progressivement les règles du jeu.",
+   "mots": [
+    {
+     "m": " Mais",
+     "d": 20.9,
+     "f": 21.12
+    },
+    {
+     "m": " aujourd",
+     "d": 21.12,
+     "f": 21.46
+    },
+    {
+     "m": "'hui,",
+     "d": 21.46,
+     "f": 21.7
+    },
+    {
+     "m": " une",
+     "d": 22.02,
+     "f": 22.16
+    },
+    {
+     "m": " nouvelle",
+     "d": 22.16,
+     "f": 22.44
+    },
+    {
+     "m": " technologie",
+     "d": 22.44,
+     "f": 23.06
+    },
+    {
+     "m": " change",
+     "d": 23.06,
+     "f": 23.48
+    },
+    {
+     "m": " progressivement",
+     "d": 23.48,
+     "f": 24.28
+    },
+    {
+     "m": " les",
+     "d": 24.28,
+     "f": 24.44
+    },
+    {
+     "m": " règles",
+     "d": 24.44,
+     "f": 24.7
+    },
+    {
+     "m": " du",
+     "d": 24.7,
+     "f": 24.84
+    },
+    {
+     "m": " jeu.",
+     "d": 24.84,
+     "f": 25.04
+    }
+   ]
+  },
+  {
+   "debut": 25.6,
+   "fin": 27.14,
+   "texte": "L'intelligence artificielle.",
+   "mots": [
+    {
+     "m": " L",
+     "d": 25.6,
+     "f": 25.82
+    },
+    {
+     "m": "'intelligence",
+     "d": 25.82,
+     "f": 26.38
+    },
+    {
+     "m": " artificielle.",
+     "d": 26.38,
+     "f": 27.14
+    }
+   ]
+  },
+  {
+   "debut": 27.14,
+   "fin": 31.92,
+   "texte": "Le 5 décembre 2026, deux des plus grandes entreprises du secteur,",
+   "mots": [
+    {
+     "m": " Le",
+     "d": 27.14,
+     "f": 28.02
+    },
+    {
+     "m": " 5",
+     "d": 28.02,
+     "f": 28.42
+    },
+    {
+     "m": " décembre",
+     "d": 28.42,
+     "f": 28.94
+    },
+    {
+     "m": " 2026,",
+     "d": 28.94,
+     "f": 29.62
+    },
+    {
+     "m": " deux",
+     "d": 29.94,
+     "f": 30.16
+    },
+    {
+     "m": " des",
+     "d": 30.16,
+     "f": 30.32
+    },
+    {
+     "m": " plus",
+     "d": 30.32,
+     "f": 30.54
+    },
+    {
+     "m": " grandes",
+     "d": 30.54,
+     "f": 30.82
+    },
+    {
+     "m": " entreprises",
+     "d": 30.82,
+     "f": 31.2
+    },
+    {
+     "m": " du",
+     "d": 31.2,
+     "f": 31.38
+    },
+    {
+     "m": " secteur,",
+     "d": 31.38,
+     "f": 31.92
+    }
+   ]
+  },
+  {
+   "debut": 32.04,
+   "fin": 36.72,
+   "texte": "OpenAI et Anthropic, ont publié une annonce qui a attiré l'attention du monde technologique",
+   "mots": [
+    {
+     "m": " OpenAI",
+     "d": 32.04,
+     "f": 32.5
+    },
+    {
+     "m": " et",
+     "d": 32.5,
+     "f": 32.8
+    },
+    {
+     "m": " Anthropic,",
+     "d": 32.8,
+     "f": 33.26
+    },
+    {
+     "m": " ont",
+     "d": 33.66,
+     "f": 33.8
+    },
+    {
+     "m": " publié",
+     "d": 33.8,
+     "f": 34.16
+    },
+    {
+     "m": " une",
+     "d": 34.16,
+     "f": 34.34
+    },
+    {
+     "m": " annonce",
+     "d": 34.34,
+     "f": 34.62
+    },
+    {
+     "m": " qui",
+     "d": 34.62,
+     "f": 34.76
+    },
+    {
+     "m": " a",
+     "d": 34.76,
+     "f": 35.12
+    },
+    {
+     "m": " attiré",
+     "d": 35.12,
+     "f": 35.42
+    },
+    {
+     "m": " l",
+     "d": 35.42,
+     "f": 35.5
+    },
+    {
+     "m": "'attention",
+     "d": 35.5,
+     "f": 35.8
+    },
+    {
+     "m": " du",
+     "d": 35.8,
+     "f": 35.94
+    },
+    {
+     "m": " monde",
+     "d": 35.94,
+     "f": 36.16
+    },
+    {
+     "m": " technologique",
+     "d": 36.16,
+     "f": 36.72
+    }
+   ]
+  },
+  {
+   "debut": 36.72,
+   "fin": 38.26,
+   "texte": "et des autorités de sécurité.",
+   "mots": [
+    {
+     "m": " et",
+     "d": 36.72,
+     "f": 37.1
+    },
+    {
+     "m": " des",
+     "d": 37.1,
+     "f": 37.34
+    },
+    {
+     "m": " autorités",
+     "d": 37.34,
+     "f": 37.7
+    },
+    {
+     "m": " de",
+     "d": 37.7,
+     "f": 37.94
+    },
+    {
+     "m": " sécurité.",
+     "d": 37.94,
+     "f": 38.26
+    }
+   ]
+  },
+  {
+   "debut": 39.04,
+   "fin": 42.0,
+   "texte": "Leurs chercheurs ont découvert indépendamment des faiblesses",
+   "mots": [
+    {
+     "m": " Leurs",
+     "d": 39.04,
+     "f": 39.3
+    },
+    {
+     "m": " chercheurs",
+     "d": 39.3,
+     "f": 39.64
+    },
+    {
+     "m": " ont",
+     "d": 39.64,
+     "f": 39.86
+    },
+    {
+     "m": " découvert",
+     "d": 39.86,
+     "f": 40.38
+    },
+    {
+     "m": " indépendamment",
+     "d": 40.38,
+     "f": 41.18
+    },
+    {
+     "m": " des",
+     "d": 41.18,
+     "f": 41.56
+    },
+    {
+     "m": " faiblesses",
+     "d": 41.56,
+     "f": 42.0
+    }
+   ]
+  },
+  {
+   "debut": 42.0,
+   "fin": 45.3,
+   "texte": "dans certains systèmes cryptographiques utilisés pour protéger Internet.",
+   "mots": [
+    {
+     "m": " dans",
+     "d": 42.0,
+     "f": 42.24
+    },
+    {
+     "m": " certains",
+     "d": 42.24,
+     "f": 42.54
+    },
+    {
+     "m": " systèmes",
+     "d": 42.54,
+     "f": 42.94
+    },
+    {
+     "m": " cryptographiques",
+     "d": 42.94,
+     "f": 43.68
+    },
+    {
+     "m": " utilisés",
+     "d": 43.68,
+     "f": 44.12
+    },
+    {
+     "m": " pour",
+     "d": 44.12,
+     "f": 44.52
+    },
+    {
+     "m": " protéger",
+     "d": 44.52,
+     "f": 44.84
+    },
+    {
+     "m": " Internet.",
+     "d": 44.84,
+     "f": 45.3
+    }
+   ]
+  },
+  {
+   "debut": 46.12,
+   "fin": 48.2,
+   "texte": "Cette annonce soulève une question importante.",
+   "mots": [
+    {
+     "m": " Cette",
+     "d": 46.12,
+     "f": 46.32
+    },
+    {
+     "m": " annonce",
+     "d": 46.32,
+     "f": 46.76
+    },
+    {
+     "m": " soulève",
+     "d": 46.76,
+     "f": 47.08
+    },
+    {
+     "m": " une",
+     "d": 47.08,
+     "f": 47.2
+    },
+    {
+     "m": " question",
+     "d": 47.2,
+     "f": 47.62
+    },
+    {
+     "m": " importante.",
+     "d": 47.62,
+     "f": 48.2
+    }
+   ]
+  },
+  {
+   "debut": 48.94,
+   "fin": 52.18,
+   "texte": "L'intelligence artificielle est-elle désormais capable de remettre en cause",
+   "mots": [
+    {
+     "m": " L",
+     "d": 48.94,
+     "f": 49.18
+    },
+    {
+     "m": "'intelligence",
+     "d": 49.18,
+     "f": 49.64
+    },
+    {
+     "m": " artificielle",
+     "d": 49.64,
+     "f": 50.16
+    },
+    {
+     "m": " est",
+     "d": 50.16,
+     "f": 50.38
+    },
+    {
+     "m": "-elle",
+     "d": 50.38,
+     "f": 50.54
+    },
+    {
+     "m": " désormais",
+     "d": 50.54,
+     "f": 50.98
+    },
+    {
+     "m": " capable",
+     "d": 50.98,
+     "f": 51.28
+    },
+    {
+     "m": " de",
+     "d": 51.28,
+     "f": 51.66
+    },
+    {
+     "m": " remettre",
+     "d": 51.66,
+     "f": 51.86
+    },
+    {
+     "m": " en",
+     "d": 51.86,
+     "f": 52.06
+    },
+    {
+     "m": " cause",
+     "d": 52.06,
+     "f": 52.18
+    }
+   ]
+  },
+  {
+   "debut": 52.18,
+   "fin": 55.14,
+   "texte": "les fondations de notre sécurité numérique ?",
+   "mots": [
+    {
+     "m": " les",
+     "d": 52.18,
+     "f": 52.48
+    },
+    {
+     "m": " fondations",
+     "d": 52.48,
+     "f": 53.08
+    },
+    {
+     "m": " de",
+     "d": 53.08,
+     "f": 53.28
+    },
+    {
+     "m": " notre",
+     "d": 53.28,
+     "f": 53.52
+    },
+    {
+     "m": " sécurité",
+     "d": 53.52,
+     "f": 54.02
+    },
+    {
+     "m": " numérique",
+     "d": 54.02,
+     "f": 54.46
+    },
+    {
+     "m": " ?",
+     "d": 54.46,
+     "f": 55.14
+    }
+   ]
+  },
+  {
+   "debut": 55.14,
+   "fin": 58.26,
+   "texte": "Et surtout, devons-nous commencer à nous inquiéter pour nos données,",
+   "mots": [
+    {
+     "m": " Et",
+     "d": 55.14,
+     "f": 55.24
+    },
+    {
+     "m": " surtout,",
+     "d": 55.24,
+     "f": 55.78
+    },
+    {
+     "m": " devons",
+     "d": 56.18,
+     "f": 56.34
+    },
+    {
+     "m": "-nous",
+     "d": 56.34,
+     "f": 56.52
+    },
+    {
+     "m": " commencer",
+     "d": 56.52,
+     "f": 56.84
+    },
+    {
+     "m": " à",
+     "d": 56.84,
+     "f": 57.0
+    },
+    {
+     "m": " nous",
+     "d": 57.0,
+     "f": 57.24
+    },
+    {
+     "m": " inquiéter",
+     "d": 57.24,
+     "f": 57.64
+    },
+    {
+     "m": " pour",
+     "d": 57.64,
+     "f": 57.84
+    },
+    {
+     "m": " nos",
+     "d": 57.84,
+     "f": 58.02
+    },
+    {
+     "m": " données,",
+     "d": 58.02,
+     "f": 58.26
+    }
+   ]
+  },
+  {
+   "debut": 58.58,
+   "fin": 61.12,
+   "texte": "notre argent et nos communications ?",
+   "mots": [
+    {
+     "m": " notre",
+     "d": 58.58,
+     "f": 58.76
+    },
+    {
+     "m": " argent",
+     "d": 58.76,
+     "f": 59.12
+    },
+    {
+     "m": " et",
+     "d": 59.12,
+     "f": 59.52
+    },
+    {
+     "m": " nos",
+     "d": 59.52,
+     "f": 59.82
+    },
+    {
+     "m": " communications",
+     "d": 59.82,
+     "f": 60.4
+    },
+    {
+     "m": " ?",
+     "d": 60.4,
+     "f": 61.12
+    }
+   ]
+  },
+  {
+   "debut": 61.12,
+   "fin": 62.86,
+   "texte": "Pour comprendre ce qui se passe réellement,",
+   "mots": [
+    {
+     "m": " Pour",
+     "d": 61.12,
+     "f": 61.3
+    },
+    {
+     "m": " comprendre",
+     "d": 61.3,
+     "f": 61.74
+    },
+    {
+     "m": " ce",
+     "d": 61.74,
+     "f": 61.96
+    },
+    {
+     "m": " qui",
+     "d": 61.96,
+     "f": 62.06
+    },
+    {
+     "m": " se",
+     "d": 62.06,
+     "f": 62.16
+    },
+    {
+     "m": " passe",
+     "d": 62.16,
+     "f": 62.28
+    },
+    {
+     "m": " réellement,",
+     "d": 62.28,
+     "f": 62.86
+    }
+   ]
+  },
+  {
+   "debut": 63.12,
+   "fin": 67.08,
+   "texte": "il faut d'abord comprendre comment fonctionne la protection de notre monde numérique.",
+   "mots": [
+    {
+     "m": " il",
+     "d": 63.12,
+     "f": 63.18
+    },
+    {
+     "m": " faut",
+     "d": 63.18,
+     "f": 63.3
+    },
+    {
+     "m": " d",
+     "d": 63.3,
+     "f": 63.38
+    },
+    {
+     "m": "'abord",
+     "d": 63.38,
+     "f": 63.52
+    },
+    {
+     "m": " comprendre",
+     "d": 63.52,
+     "f": 63.96
+    },
+    {
+     "m": " comment",
+     "d": 63.96,
+     "f": 64.34
+    },
+    {
+     "m": " fonctionne",
+     "d": 64.34,
+     "f": 64.82
+    },
+    {
+     "m": " la",
+     "d": 64.82,
+     "f": 65.08
+    },
+    {
+     "m": " protection",
+     "d": 65.08,
+     "f": 65.46
+    },
+    {
+     "m": " de",
+     "d": 65.46,
+     "f": 65.66
+    },
+    {
+     "m": " notre",
+     "d": 65.66,
+     "f": 65.86
+    },
+    {
+     "m": " monde",
+     "d": 65.86,
+     "f": 66.08
+    },
+    {
+     "m": " numérique.",
+     "d": 66.08,
+     "f": 67.08
+    }
+   ]
+  },
+  {
+   "debut": 67.4,
+   "fin": 71.26,
+   "texte": "Chaque jour, des milliards de personnes utilisent Internet pour envoyer des messages,",
+   "mots": [
+    {
+     "m": " Chaque",
+     "d": 67.4,
+     "f": 67.64
+    },
+    {
+     "m": " jour,",
+     "d": 67.64,
+     "f": 67.9
+    },
+    {
+     "m": " des",
+     "d": 68.24,
+     "f": 68.48
+    },
+    {
+     "m": " milliards",
+     "d": 68.48,
+     "f": 68.78
+    },
+    {
+     "m": " de",
+     "d": 68.78,
+     "f": 69.1
+    },
+    {
+     "m": " personnes",
+     "d": 69.1,
+     "f": 69.28
+    },
+    {
+     "m": " utilisent",
+     "d": 69.28,
+     "f": 69.72
+    },
+    {
+     "m": " Internet",
+     "d": 69.72,
+     "f": 70.06
+    },
+    {
+     "m": " pour",
+     "d": 70.06,
+     "f": 70.3
+    },
+    {
+     "m": " envoyer",
+     "d": 70.3,
+     "f": 70.68
+    },
+    {
+     "m": " des",
+     "d": 70.68,
+     "f": 70.82
+    },
+    {
+     "m": " messages,",
+     "d": 70.82,
+     "f": 71.26
+    }
+   ]
+  },
+  {
+   "debut": 71.68,
+   "fin": 73.9,
+   "texte": "effectuer des paiements, consulter leur compte bancaire",
+   "mots": [
+    {
+     "m": " effectuer",
+     "d": 71.68,
+     "f": 71.98
+    },
+    {
+     "m": " des",
+     "d": 71.98,
+     "f": 72.18
+    },
+    {
+     "m": " paiements,",
+     "d": 72.18,
+     "f": 72.56
+    },
+    {
+     "m": " consulter",
+     "d": 72.86,
+     "f": 73.16
+    },
+    {
+     "m": " leur",
+     "d": 73.16,
+     "f": 73.32
+    },
+    {
+     "m": " compte",
+     "d": 73.32,
+     "f": 73.46
+    },
+    {
+     "m": " bancaire",
+     "d": 73.46,
+     "f": 73.9
+    }
+   ]
+  },
+  {
+   "debut": 73.9,
+   "fin": 76.78,
+   "texte": "ou transmettre des informations confidentielles.",
+   "mots": [
+    {
+     "m": " ou",
+     "d": 73.9,
+     "f": 74.32
+    },
+    {
+     "m": " transmettre",
+     "d": 74.32,
+     "f": 74.84
+    },
+    {
+     "m": " des",
+     "d": 74.84,
+     "f": 75.06
+    },
+    {
+     "m": " informations",
+     "d": 75.06,
+     "f": 75.54
+    },
+    {
+     "m": " confidentielles.",
+     "d": 75.54,
+     "f": 76.78
+    }
+   ]
+  },
+  {
+   "debut": 76.94,
+   "fin": 81.86,
+   "texte": "Pour protéger ces échanges, les entreprises utilisent une technologie appelée cryptographie.",
+   "mots": [
+    {
+     "m": " Pour",
+     "d": 76.94,
+     "f": 77.16
+    },
+    {
+     "m": " protéger",
+     "d": 77.16,
+     "f": 77.56
+    },
+    {
+     "m": " ces",
+     "d": 77.56,
+     "f": 77.78
+    },
+    {
+     "m": " échanges,",
+     "d": 77.78,
+     "f": 78.18
+    },
+    {
+     "m": " les",
+     "d": 78.54,
+     "f": 78.72
+    },
+    {
+     "m": " entreprises",
+     "d": 78.72,
+     "f": 79.04
+    },
+    {
+     "m": " utilisent",
+     "d": 79.04,
+     "f": 79.46
+    },
+    {
+     "m": " une",
+     "d": 79.46,
+     "f": 79.62
+    },
+    {
+     "m": " technologie",
+     "d": 79.62,
+     "f": 80.18
+    },
+    {
+     "m": " appelée",
+     "d": 80.18,
+     "f": 80.54
+    },
+    {
+     "m": " cryptographie.",
+     "d": 80.54,
+     "f": 81.86
+    }
+   ]
+  },
+  {
+   "debut": 82.06,
+   "fin": 83.66,
+   "texte": "Son principe est relativement simple.",
+   "mots": [
+    {
+     "m": " Son",
+     "d": 82.06,
+     "f": 82.24
+    },
+    {
+     "m": " principe",
+     "d": 82.24,
+     "f": 82.6
+    },
+    {
+     "m": " est",
+     "d": 82.6,
+     "f": 82.88
+    },
+    {
+     "m": " relativement",
+     "d": 82.88,
+     "f": 83.4
+    },
+    {
+     "m": " simple.",
+     "d": 83.4,
+     "f": 83.66
+    }
+   ]
+  },
+  {
+   "debut": 84.28,
+   "fin": 86.86,
+   "texte": "Imaginez que vous envoyez un message à quelqu'un.",
+   "mots": [
+    {
+     "m": " Imaginez",
+     "d": 84.28,
+     "f": 84.82
+    },
+    {
+     "m": " que",
+     "d": 84.82,
+     "f": 84.88
+    },
+    {
+     "m": " vous",
+     "d": 84.88,
+     "f": 85.1
+    },
+    {
+     "m": " envoyez",
+     "d": 85.1,
+     "f": 85.42
+    },
+    {
+     "m": " un",
+     "d": 85.42,
+     "f": 85.54
+    },
+    {
+     "m": " message",
+     "d": 85.54,
+     "f": 85.82
+    },
+    {
+     "m": " à",
+     "d": 85.82,
+     "f": 86.0
+    },
+    {
+     "m": " quelqu",
+     "d": 86.0,
+     "f": 86.2
+    },
+    {
+     "m": "'un.",
+     "d": 86.2,
+     "f": 86.86
+    }
+   ]
+  },
+  {
+   "debut": 86.98,
+   "fin": 89.98,
+   "texte": "Vous ne voulez pas qu'une personne étrangère puisse le lire pendant son trajet.",
+   "mots": [
+    {
+     "m": " Vous",
+     "d": 86.98,
+     "f": 87.1
+    },
+    {
+     "m": " ne",
+     "d": 87.1,
+     "f": 87.18
+    },
+    {
+     "m": " voulez",
+     "d": 87.18,
+     "f": 87.34
+    },
+    {
+     "m": " pas",
+     "d": 87.34,
+     "f": 87.5
+    },
+    {
+     "m": " qu",
+     "d": 87.5,
+     "f": 87.56
+    },
+    {
+     "m": "'une",
+     "d": 87.56,
+     "f": 87.74
+    },
+    {
+     "m": " personne",
+     "d": 87.74,
+     "f": 88.08
+    },
+    {
+     "m": " étrangère",
+     "d": 88.08,
+     "f": 88.6
+    },
+    {
+     "m": " puisse",
+     "d": 88.6,
+     "f": 88.82
+    },
+    {
+     "m": " le",
+     "d": 88.82,
+     "f": 89.02
+    },
+    {
+     "m": " lire",
+     "d": 89.02,
+     "f": 89.16
+    },
+    {
+     "m": " pendant",
+     "d": 89.16,
+     "f": 89.4
+    },
+    {
+     "m": " son",
+     "d": 89.4,
+     "f": 89.62
+    },
+    {
+     "m": " trajet.",
+     "d": 89.62,
+     "f": 89.98
+    }
+   ]
+  },
+  {
+   "debut": 90.68,
+   "fin": 92.54,
+   "texte": "La cryptographie transforme alors ce message",
+   "mots": [
+    {
+     "m": " La",
+     "d": 90.68,
+     "f": 90.9
+    },
+    {
+     "m": " cryptographie",
+     "d": 90.9,
+     "f": 91.48
+    },
+    {
+     "m": " transforme",
+     "d": 91.48,
+     "f": 91.9
+    },
+    {
+     "m": " alors",
+     "d": 91.9,
+     "f": 92.12
+    },
+    {
+     "m": " ce",
+     "d": 92.12,
+     "f": 92.22
+    },
+    {
+     "m": " message",
+     "d": 92.22,
+     "f": 92.54
+    }
+   ]
+  },
+  {
+   "debut": 92.54,
+   "fin": 94.6,
+   "texte": "en une série de données incompréhensibles",
+   "mots": [
+    {
+     "m": " en",
+     "d": 92.54,
+     "f": 92.82
+    },
+    {
+     "m": " une",
+     "d": 92.82,
+     "f": 93.04
+    },
+    {
+     "m": " série",
+     "d": 93.04,
+     "f": 93.24
+    },
+    {
+     "m": " de",
+     "d": 93.24,
+     "f": 93.74
+    },
+    {
+     "m": " données",
+     "d": 93.74,
+     "f": 93.74
+    },
+    {
+     "m": " incompréhensibles",
+     "d": 93.74,
+     "f": 94.6
+    }
+   ]
+  },
+  {
+   "debut": 94.6,
+   "fin": 97.2,
+   "texte": "pour toute personne qui ne possède pas la bonne clé.",
+   "mots": [
+    {
+     "m": " pour",
+     "d": 94.6,
+     "f": 94.94
+    },
+    {
+     "m": " toute",
+     "d": 94.94,
+     "f": 95.08
+    },
+    {
+     "m": " personne",
+     "d": 95.08,
+     "f": 95.44
+    },
+    {
+     "m": " qui",
+     "d": 95.44,
+     "f": 95.64
+    },
+    {
+     "m": " ne",
+     "d": 95.64,
+     "f": 95.78
+    },
+    {
+     "m": " possède",
+     "d": 95.78,
+     "f": 96.04
+    },
+    {
+     "m": " pas",
+     "d": 96.04,
+     "f": 96.24
+    },
+    {
+     "m": " la",
+     "d": 96.24,
+     "f": 96.38
+    },
+    {
+     "m": " bonne",
+     "d": 96.38,
+     "f": 96.58
+    },
+    {
+     "m": " clé.",
+     "d": 96.58,
+     "f": 97.2
+    }
+   ]
+  },
+  {
+   "debut": 97.44,
+   "fin": 101.4,
+   "texte": "C'est ce mécanisme qui contribue à protéger les transactions bancaires,",
+   "mots": [
+    {
+     "m": " C",
+     "d": 97.44,
+     "f": 97.6
+    },
+    {
+     "m": "'est",
+     "d": 97.6,
+     "f": 97.7
+    },
+    {
+     "m": " ce",
+     "d": 97.7,
+     "f": 97.98
+    },
+    {
+     "m": " mécanisme",
+     "d": 97.98,
+     "f": 98.7
+    },
+    {
+     "m": " qui",
+     "d": 98.7,
+     "f": 99.12
+    },
+    {
+     "m": " contribue",
+     "d": 99.12,
+     "f": 99.48
+    },
+    {
+     "m": " à",
+     "d": 99.48,
+     "f": 99.82
+    },
+    {
+     "m": " protéger",
+     "d": 99.82,
+     "f": 100.12
+    },
+    {
+     "m": " les",
+     "d": 100.12,
+     "f": 100.44
+    },
+    {
+     "m": " transactions",
+     "d": 100.44,
+     "f": 100.86
+    },
+    {
+     "m": " bancaires,",
+     "d": 100.86,
+     "f": 101.4
+    }
+   ]
+  },
+  {
+   "debut": 101.8,
+   "fin": 106.48,
+   "texte": "les mots de passe, les communications privées et de nombreux services numériques.",
+   "mots": [
+    {
+     "m": " les",
+     "d": 101.8,
+     "f": 101.96
+    },
+    {
+     "m": " mots",
+     "d": 101.96,
+     "f": 102.14
+    },
+    {
+     "m": " de",
+     "d": 102.14,
+     "f": 102.36
+    },
+    {
+     "m": " passe,",
+     "d": 102.36,
+     "f": 102.62
+    },
+    {
+     "m": " les",
+     "d": 102.9,
+     "f": 103.18
+    },
+    {
+     "m": " communications",
+     "d": 103.18,
+     "f": 103.68
+    },
+    {
+     "m": " privées",
+     "d": 103.68,
+     "f": 104.16
+    },
+    {
+     "m": " et",
+     "d": 104.16,
+     "f": 104.48
+    },
+    {
+     "m": " de",
+     "d": 104.48,
+     "f": 104.82
+    },
+    {
+     "m": " nombreux",
+     "d": 104.82,
+     "f": 105.08
+    },
+    {
+     "m": " services",
+     "d": 105.08,
+     "f": 105.4
+    },
+    {
+     "m": " numériques.",
+     "d": 105.4,
+     "f": 106.48
+    }
+   ]
+  },
+  {
+   "debut": 106.78,
+   "fin": 107.66,
+   "texte": "Sans cette protection,",
+   "mots": [
+    {
+     "m": " Sans",
+     "d": 106.78,
+     "f": 107.0
+    },
+    {
+     "m": " cette",
+     "d": 107.0,
+     "f": 107.22
+    },
+    {
+     "m": " protection,",
+     "d": 107.22,
+     "f": 107.66
+    }
+   ]
+  },
+  {
+   "debut": 108.06,
+   "fin": 111.54,
+   "texte": "la confiance que nous accordons à Internet serait profondément fragilisée.",
+   "mots": [
+    {
+     "m": " la",
+     "d": 108.06,
+     "f": 108.28
+    },
+    {
+     "m": " confiance",
+     "d": 108.28,
+     "f": 108.66
+    },
+    {
+     "m": " que",
+     "d": 108.66,
+     "f": 108.8
+    },
+    {
+     "m": " nous",
+     "d": 108.8,
+     "f": 109.06
+    },
+    {
+     "m": " accordons",
+     "d": 109.06,
+     "f": 109.4
+    },
+    {
+     "m": " à",
+     "d": 109.4,
+     "f": 109.58
+    },
+    {
+     "m": " Internet",
+     "d": 109.58,
+     "f": 109.84
+    },
+    {
+     "m": " serait",
+     "d": 109.84,
+     "f": 110.22
+    },
+    {
+     "m": " profondément",
+     "d": 110.22,
+     "f": 110.98
+    },
+    {
+     "m": " fragilisée.",
+     "d": 110.98,
+     "f": 111.54
+    }
+   ]
+  },
+  {
+   "debut": 112.34,
+   "fin": 116.5,
+   "texte": "Mais cette sécurité repose sur des problèmes mathématiques extrêmement complexes.",
+   "mots": [
+    {
+     "m": " Mais",
+     "d": 112.18,
+     "f": 112.54
+    },
+    {
+     "m": " cette",
+     "d": 112.54,
+     "f": 112.8
+    },
+    {
+     "m": " sécurité",
+     "d": 112.8,
+     "f": 113.26
+    },
+    {
+     "m": " repose",
+     "d": 113.26,
+     "f": 113.88
+    },
+    {
+     "m": " sur",
+     "d": 113.88,
+     "f": 114.16
+    },
+    {
+     "m": " des",
+     "d": 114.16,
+     "f": 114.46
+    },
+    {
+     "m": " problèmes",
+     "d": 114.46,
+     "f": 114.7
+    },
+    {
+     "m": " mathématiques",
+     "d": 114.7,
+     "f": 115.4
+    },
+    {
+     "m": " extrêmement",
+     "d": 115.4,
+     "f": 115.96
+    },
+    {
+     "m": " complexes.",
+     "d": 115.96,
+     "f": 116.5
+    }
+   ]
+  },
+  {
+   "debut": 117.12,
+   "fin": 120.96,
+   "texte": "Pendant longtemps, leur résolution a été considérée comme suffisamment difficile",
+   "mots": [
+    {
+     "m": " Pendant",
+     "d": 117.12,
+     "f": 117.36
+    },
+    {
+     "m": " longtemps,",
+     "d": 117.36,
+     "f": 117.68
+    },
+    {
+     "m": " leur",
+     "d": 118.1,
+     "f": 118.14
+    },
+    {
+     "m": " résolution",
+     "d": 118.14,
+     "f": 118.7
+    },
+    {
+     "m": " a",
+     "d": 118.7,
+     "f": 118.86
+    },
+    {
+     "m": " été",
+     "d": 118.86,
+     "f": 119.14
+    },
+    {
+     "m": " considérée",
+     "d": 119.14,
+     "f": 119.52
+    },
+    {
+     "m": " comme",
+     "d": 119.52,
+     "f": 119.9
+    },
+    {
+     "m": " suffisamment",
+     "d": 119.9,
+     "f": 120.44
+    },
+    {
+     "m": " difficile",
+     "d": 120.44,
+     "f": 120.96
+    }
+   ]
+  },
+  {
+   "debut": 120.96,
+   "fin": 123.46,
+   "texte": "pour protéger les informations numériques.",
+   "mots": [
+    {
+     "m": " pour",
+     "d": 120.96,
+     "f": 121.48
+    },
+    {
+     "m": " protéger",
+     "d": 121.48,
+     "f": 121.88
+    },
+    {
+     "m": " les",
+     "d": 121.88,
+     "f": 122.12
+    },
+    {
+     "m": " informations",
+     "d": 122.12,
+     "f": 122.54
+    },
+    {
+     "m": " numériques.",
+     "d": 122.54,
+     "f": 123.46
+    }
+   ]
+  },
+  {
+   "debut": 123.78,
+   "fin": 125.14,
+   "texte": "C'est précisément sur ce terrain",
+   "mots": [
+    {
+     "m": " C",
+     "d": 123.78,
+     "f": 123.8
+    },
+    {
+     "m": "'est",
+     "d": 123.8,
+     "f": 124.0
+    },
+    {
+     "m": " précisément",
+     "d": 124.0,
+     "f": 124.52
+    },
+    {
+     "m": " sur",
+     "d": 124.52,
+     "f": 124.76
+    },
+    {
+     "m": " ce",
+     "d": 124.76,
+     "f": 124.96
+    },
+    {
+     "m": " terrain",
+     "d": 124.96,
+     "f": 125.14
+    }
+   ]
+  },
+  {
+   "debut": 125.14,
+   "fin": 129.12,
+   "texte": "que les progrès de l'intelligence artificielle commencent à attirer l'attention.",
+   "mots": [
+    {
+     "m": " que",
+     "d": 125.14,
+     "f": 125.58
+    },
+    {
+     "m": " les",
+     "d": 125.58,
+     "f": 125.94
+    },
+    {
+     "m": " progrès",
+     "d": 125.94,
+     "f": 126.24
+    },
+    {
+     "m": " de",
+     "d": 126.24,
+     "f": 126.42
+    },
+    {
+     "m": " l",
+     "d": 126.42,
+     "f": 126.58
+    },
+    {
+     "m": "'intelligence",
+     "d": 126.58,
+     "f": 127.0
+    },
+    {
+     "m": " artificielle",
+     "d": 127.0,
+     "f": 127.66
+    },
+    {
+     "m": " commencent",
+     "d": 127.66,
+     "f": 128.16
+    },
+    {
+     "m": " à",
+     "d": 128.16,
+     "f": 128.32
+    },
+    {
+     "m": " attirer",
+     "d": 128.32,
+     "f": 128.6
+    },
+    {
+     "m": " l",
+     "d": 128.6,
+     "f": 128.7
+    },
+    {
+     "m": "'attention.",
+     "d": 128.7,
+     "f": 129.12
+    }
+   ]
+  },
+  {
+   "debut": 130.28,
+   "fin": 132.1,
+   "texte": "Dans leur déclaration commune du 5 décembre,",
+   "mots": [
+    {
+     "m": " Dans",
+     "d": 130.28,
+     "f": 130.38
+    },
+    {
+     "m": " leur",
+     "d": 130.38,
+     "f": 130.5
+    },
+    {
+     "m": " déclaration",
+     "d": 130.5,
+     "f": 130.96
+    },
+    {
+     "m": " commune",
+     "d": 130.96,
+     "f": 131.32
+    },
+    {
+     "m": " du",
+     "d": 131.32,
+     "f": 131.48
+    },
+    {
+     "m": " 5",
+     "d": 131.48,
+     "f": 131.64
+    },
+    {
+     "m": " décembre,",
+     "d": 131.64,
+     "f": 132.1
+    }
+   ]
+  },
+  {
+   "debut": 132.5,
+   "fin": 136.58,
+   "texte": "OpenAI et Anthropic expliquent que leurs équipes ont découvert des faiblesses",
+   "mots": [
+    {
+     "m": " OpenAI",
+     "d": 132.5,
+     "f": 133.02
+    },
+    {
+     "m": " et",
+     "d": 133.02,
+     "f": 133.26
+    },
+    {
+     "m": " Anthropic",
+     "d": 133.26,
+     "f": 133.72
+    },
+    {
+     "m": " expliquent",
+     "d": 133.72,
+     "f": 134.58
+    },
+    {
+     "m": " que",
+     "d": 134.58,
+     "f": 134.78
+    },
+    {
+     "m": " leurs",
+     "d": 134.78,
+     "f": 134.98
+    },
+    {
+     "m": " équipes",
+     "d": 134.98,
+     "f": 135.26
+    },
+    {
+     "m": " ont",
+     "d": 135.26,
+     "f": 135.48
+    },
+    {
+     "m": " découvert",
+     "d": 135.48,
+     "f": 135.84
+    },
+    {
+     "m": " des",
+     "d": 135.84,
+     "f": 136.12
+    },
+    {
+     "m": " faiblesses",
+     "d": 136.12,
+     "f": 136.58
+    }
+   ]
+  },
+  {
+   "debut": 136.58,
+   "fin": 138.6,
+   "texte": "dans certains mécanismes cryptographiques",
+   "mots": [
+    {
+     "m": " dans",
+     "d": 136.58,
+     "f": 136.82
+    },
+    {
+     "m": " certains",
+     "d": 136.82,
+     "f": 137.14
+    },
+    {
+     "m": " mécanismes",
+     "d": 137.14,
+     "f": 137.8
+    },
+    {
+     "m": " cryptographiques",
+     "d": 137.8,
+     "f": 138.6
+    }
+   ]
+  },
+  {
+   "debut": 138.6,
+   "fin": 141.12,
+   "texte": "en testant des modèles d'intelligence artificielle",
+   "mots": [
+    {
+     "m": " en",
+     "d": 138.6,
+     "f": 139.12
+    },
+    {
+     "m": " testant",
+     "d": 139.12,
+     "f": 139.52
+    },
+    {
+     "m": " des",
+     "d": 139.52,
+     "f": 139.72
+    },
+    {
+     "m": " modèles",
+     "d": 139.72,
+     "f": 139.98
+    },
+    {
+     "m": " d",
+     "d": 139.98,
+     "f": 140.16
+    },
+    {
+     "m": "'intelligence",
+     "d": 140.16,
+     "f": 140.56
+    },
+    {
+     "m": " artificielle",
+     "d": 140.56,
+     "f": 141.12
+    }
+   ]
+  },
+  {
+   "debut": 141.12,
+   "fin": 142.82,
+   "texte": "qui ne sont pas encore commercialisés.",
+   "mots": [
+    {
+     "m": " qui",
+     "d": 141.12,
+     "f": 141.5
+    },
+    {
+     "m": " ne",
+     "d": 141.5,
+     "f": 141.6
+    },
+    {
+     "m": " sont",
+     "d": 141.6,
+     "f": 141.74
+    },
+    {
+     "m": " pas",
+     "d": 141.74,
+     "f": 142.02
+    },
+    {
+     "m": " encore",
+     "d": 142.02,
+     "f": 142.2
+    },
+    {
+     "m": " commercialisés.",
+     "d": 142.2,
+     "f": 142.82
+    }
+   ]
+  },
+  {
+   "debut": 143.82,
+   "fin": 145.56,
+   "texte": "Il faut bien comprendre ce que cela signifie.",
+   "mots": [
+    {
+     "m": " Il",
+     "d": 143.82,
+     "f": 143.98
+    },
+    {
+     "m": " faut",
+     "d": 143.98,
+     "f": 144.16
+    },
+    {
+     "m": " bien",
+     "d": 144.16,
+     "f": 144.4
+    },
+    {
+     "m": " comprendre",
+     "d": 144.4,
+     "f": 144.72
+    },
+    {
+     "m": " ce",
+     "d": 144.72,
+     "f": 144.9
+    },
+    {
+     "m": " que",
+     "d": 144.9,
+     "f": 144.98
+    },
+    {
+     "m": " cela",
+     "d": 144.98,
+     "f": 145.16
+    },
+    {
+     "m": " signifie.",
+     "d": 145.16,
+     "f": 145.56
+    }
+   ]
+  },
+  {
+   "debut": 146.14,
+   "fin": 149.52,
+   "texte": "Les entreprises n'ont pas annoncé que l'ensemble d'Internet avait été piraté.",
+   "mots": [
+    {
+     "m": " Les",
+     "d": 146.14,
+     "f": 146.38
+    },
+    {
+     "m": " entreprises",
+     "d": 146.38,
+     "f": 146.66
+    },
+    {
+     "m": " n",
+     "d": 146.66,
+     "f": 146.78
+    },
+    {
+     "m": "'ont",
+     "d": 146.78,
+     "f": 146.8
+    },
+    {
+     "m": " pas",
+     "d": 146.8,
+     "f": 147.02
+    },
+    {
+     "m": " annoncé",
+     "d": 147.02,
+     "f": 147.34
+    },
+    {
+     "m": " que",
+     "d": 147.34,
+     "f": 147.54
+    },
+    {
+     "m": " l",
+     "d": 147.54,
+     "f": 147.66
+    },
+    {
+     "m": "'ensemble",
+     "d": 147.66,
+     "f": 148.1
+    },
+    {
+     "m": " d",
+     "d": 148.1,
+     "f": 148.28
+    },
+    {
+     "m": "'Internet",
+     "d": 148.28,
+     "f": 148.62
+    },
+    {
+     "m": " avait",
+     "d": 148.62,
+     "f": 148.8
+    },
+    {
+     "m": " été",
+     "d": 148.8,
+     "f": 149.06
+    },
+    {
+     "m": " piraté.",
+     "d": 149.06,
+     "f": 149.52
+    }
+   ]
+  },
+  {
+   "debut": 149.9,
+   "fin": 152.16,
+   "texte": "Elles n'ont pas non plus affirmé que les comptes bancaires",
+   "mots": [
+    {
+     "m": " Elles",
+     "d": 149.9,
+     "f": 150.06
+    },
+    {
+     "m": " n",
+     "d": 150.06,
+     "f": 150.12
+    },
+    {
+     "m": "'ont",
+     "d": 150.12,
+     "f": 150.16
+    },
+    {
+     "m": " pas",
+     "d": 150.16,
+     "f": 150.3
+    },
+    {
+     "m": " non",
+     "d": 150.3,
+     "f": 150.48
+    },
+    {
+     "m": " plus",
+     "d": 150.48,
+     "f": 150.56
+    },
+    {
+     "m": " affirmé",
+     "d": 150.56,
+     "f": 151.06
+    },
+    {
+     "m": " que",
+     "d": 151.06,
+     "f": 151.2
+    },
+    {
+     "m": " les",
+     "d": 151.2,
+     "f": 151.44
+    },
+    {
+     "m": " comptes",
+     "d": 151.44,
+     "f": 151.78
+    },
+    {
+     "m": " bancaires",
+     "d": 151.78,
+     "f": 152.16
+    }
+   ]
+  },
+  {
+   "debut": 152.16,
+   "fin": 155.3,
+   "texte": "ou les conversations de millions de personnes avaient été compromis.",
+   "mots": [
+    {
+     "m": " ou",
+     "d": 152.16,
+     "f": 152.36
+    },
+    {
+     "m": " les",
+     "d": 152.36,
+     "f": 152.64
+    },
+    {
+     "m": " conversations",
+     "d": 152.64,
+     "f": 153.02
+    },
+    {
+     "m": " de",
+     "d": 153.02,
+     "f": 153.34
+    },
+    {
+     "m": " millions",
+     "d": 153.34,
+     "f": 153.62
+    },
+    {
+     "m": " de",
+     "d": 153.62,
+     "f": 153.9
+    },
+    {
+     "m": " personnes",
+     "d": 153.9,
+     "f": 154.18
+    },
+    {
+     "m": " avaient",
+     "d": 154.18,
+     "f": 154.6
+    },
+    {
+     "m": " été",
+     "d": 154.6,
+     "f": 154.84
+    },
+    {
+     "m": " compromis.",
+     "d": 154.84,
+     "f": 155.3
+    }
+   ]
+  },
+  {
+   "debut": 156.0,
+   "fin": 158.68,
+   "texte": "Elles expliquent avoir identifié des faiblesses mathématiques",
+   "mots": [
+    {
+     "m": " Elles",
+     "d": 156.0,
+     "f": 156.32
+    },
+    {
+     "m": " expliquent",
+     "d": 156.32,
+     "f": 156.58
+    },
+    {
+     "m": " avoir",
+     "d": 156.58,
+     "f": 156.82
+    },
+    {
+     "m": " identifié",
+     "d": 156.82,
+     "f": 157.34
+    },
+    {
+     "m": " des",
+     "d": 157.34,
+     "f": 157.64
+    },
+    {
+     "m": " faiblesses",
+     "d": 157.64,
+     "f": 158.14
+    },
+    {
+     "m": " mathématiques",
+     "d": 158.14,
+     "f": 158.68
+    }
+   ]
+  },
+  {
+   "debut": 158.68,
+   "fin": 161.4,
+   "texte": "qui existaient déjà dans certains systèmes.",
+   "mots": [
+    {
+     "m": " qui",
+     "d": 158.68,
+     "f": 159.24
+    },
+    {
+     "m": " existaient",
+     "d": 159.24,
+     "f": 159.6
+    },
+    {
+     "m": " déjà",
+     "d": 159.6,
+     "f": 159.96
+    },
+    {
+     "m": " dans",
+     "d": 159.96,
+     "f": 160.18
+    },
+    {
+     "m": " certains",
+     "d": 160.18,
+     "f": 160.4
+    },
+    {
+     "m": " systèmes.",
+     "d": 160.4,
+     "f": 161.4
+    }
+   ]
+  },
+  {
+   "debut": 161.68,
+   "fin": 165.98,
+   "texte": "Autrement dit, l'intelligence artificielle n'a pas nécessairement créé un nouveau problème.",
+   "mots": [
+    {
+     "m": " Autrement",
+     "d": 161.68,
+     "f": 161.92
+    },
+    {
+     "m": " dit,",
+     "d": 161.92,
+     "f": 162.2
+    },
+    {
+     "m": " l",
+     "d": 162.48,
+     "f": 162.58
+    },
+    {
+     "m": "'intelligence",
+     "d": 162.58,
+     "f": 163.0
+    },
+    {
+     "m": " artificielle",
+     "d": 163.0,
+     "f": 163.56
+    },
+    {
+     "m": " n",
+     "d": 163.56,
+     "f": 163.76
+    },
+    {
+     "m": "'a",
+     "d": 163.76,
+     "f": 163.76
+    },
+    {
+     "m": " pas",
+     "d": 163.76,
+     "f": 164.02
+    },
+    {
+     "m": " nécessairement",
+     "d": 164.02,
+     "f": 164.76
+    },
+    {
+     "m": " créé",
+     "d": 164.76,
+     "f": 165.28
+    },
+    {
+     "m": " un",
+     "d": 165.28,
+     "f": 165.46
+    },
+    {
+     "m": " nouveau",
+     "d": 165.46,
+     "f": 165.62
+    },
+    {
+     "m": " problème.",
+     "d": 165.62,
+     "f": 165.98
+    }
+   ]
+  },
+  {
+   "debut": 166.48,
+   "fin": 168.88,
+   "texte": "Elle a permis de mieux détecter des faiblesses",
+   "mots": [
+    {
+     "m": " Elle",
+     "d": 166.48,
+     "f": 166.64
+    },
+    {
+     "m": " a",
+     "d": 166.64,
+     "f": 166.78
+    },
+    {
+     "m": " permis",
+     "d": 166.78,
+     "f": 167.0
+    },
+    {
+     "m": " de",
+     "d": 167.0,
+     "f": 167.32
+    },
+    {
+     "m": " mieux",
+     "d": 167.32,
+     "f": 167.54
+    },
+    {
+     "m": " détecter",
+     "d": 167.54,
+     "f": 168.1
+    },
+    {
+     "m": " des",
+     "d": 168.1,
+     "f": 168.3
+    },
+    {
+     "m": " faiblesses",
+     "d": 168.3,
+     "f": 168.88
+    }
+   ]
+  },
+  {
+   "debut": 168.88,
+   "fin": 170.42,
+   "texte": "qui étaient présentes depuis longtemps.",
+   "mots": [
+    {
+     "m": " qui",
+     "d": 168.88,
+     "f": 169.04
+    },
+    {
+     "m": " étaient",
+     "d": 169.04,
+     "f": 169.3
+    },
+    {
+     "m": " présentes",
+     "d": 169.3,
+     "f": 169.78
+    },
+    {
+     "m": " depuis",
+     "d": 169.78,
+     "f": 170.06
+    },
+    {
+     "m": " longtemps.",
+     "d": 170.06,
+     "f": 170.42
+    }
+   ]
+  },
+  {
+   "debut": 171.42,
+   "fin": 173.66,
+   "texte": "Et c'est là que se trouve le véritable changement.",
+   "mots": [
+    {
+     "m": " Et",
+     "d": 171.42,
+     "f": 171.58
+    },
+    {
+     "m": " c",
+     "d": 171.58,
+     "f": 171.78
+    },
+    {
+     "m": "'est",
+     "d": 171.78,
+     "f": 171.82
+    },
+    {
+     "m": " là",
+     "d": 171.82,
+     "f": 171.98
+    },
+    {
+     "m": " que",
+     "d": 171.98,
+     "f": 172.14
+    },
+    {
+     "m": " se",
+     "d": 172.14,
+     "f": 172.3
+    },
+    {
+     "m": " trouve",
+     "d": 172.3,
+     "f": 172.48
+    },
+    {
+     "m": " le",
+     "d": 172.48,
+     "f": 172.62
+    },
+    {
+     "m": " véritable",
+     "d": 172.62,
+     "f": 173.08
+    },
+    {
+     "m": " changement.",
+     "d": 173.08,
+     "f": 173.66
+    }
+   ]
+  },
+  {
+   "debut": 174.24,
+   "fin": 177.32,
+   "texte": "L'intelligence artificielle ne sert plus seulement à rédiger des textes,",
+   "mots": [
+    {
+     "m": " L",
+     "d": 174.24,
+     "f": 174.36
+    },
+    {
+     "m": "'intelligence",
+     "d": 174.36,
+     "f": 174.76
+    },
+    {
+     "m": " artificielle",
+     "d": 174.76,
+     "f": 175.28
+    },
+    {
+     "m": " ne",
+     "d": 175.28,
+     "f": 175.44
+    },
+    {
+     "m": " sert",
+     "d": 175.44,
+     "f": 175.6
+    },
+    {
+     "m": " plus",
+     "d": 175.6,
+     "f": 175.84
+    },
+    {
+     "m": " seulement",
+     "d": 175.84,
+     "f": 176.14
+    },
+    {
+     "m": " à",
+     "d": 176.14,
+     "f": 176.36
+    },
+    {
+     "m": " rédiger",
+     "d": 176.36,
+     "f": 176.64
+    },
+    {
+     "m": " des",
+     "d": 176.64,
+     "f": 176.92
+    },
+    {
+     "m": " textes,",
+     "d": 176.92,
+     "f": 177.32
+    }
+   ]
+  },
+  {
+   "debut": 177.48,
+   "fin": 179.72,
+   "texte": "générer des images ou répondre à des questions.",
+   "mots": [
+    {
+     "m": " générer",
+     "d": 177.48,
+     "f": 177.74
+    },
+    {
+     "m": " des",
+     "d": 177.74,
+     "f": 177.98
+    },
+    {
+     "m": " images",
+     "d": 177.98,
+     "f": 178.3
+    },
+    {
+     "m": " ou",
+     "d": 178.3,
+     "f": 178.76
+    },
+    {
+     "m": " répondre",
+     "d": 178.76,
+     "f": 179.14
+    },
+    {
+     "m": " à",
+     "d": 179.14,
+     "f": 179.24
+    },
+    {
+     "m": " des",
+     "d": 179.24,
+     "f": 179.42
+    },
+    {
+     "m": " questions.",
+     "d": 179.42,
+     "f": 179.72
+    }
+   ]
+  },
+  {
+   "debut": 180.42,
+   "fin": 182.52,
+   "texte": "Elle devient également un outil de recherche",
+   "mots": [
+    {
+     "m": " Elle",
+     "d": 180.42,
+     "f": 180.62
+    },
+    {
+     "m": " devient",
+     "d": 180.62,
+     "f": 180.88
+    },
+    {
+     "m": " également",
+     "d": 180.88,
+     "f": 181.36
+    },
+    {
+     "m": " un",
+     "d": 181.36,
+     "f": 181.58
+    },
+    {
+     "m": " outil",
+     "d": 181.58,
+     "f": 181.76
+    },
+    {
+     "m": " de",
+     "d": 181.76,
+     "f": 182.06
+    },
+    {
+     "m": " recherche",
+     "d": 182.06,
+     "f": 182.52
+    }
+   ]
+  },
+  {
+   "debut": 182.52,
+   "fin": 185.28,
+   "texte": "capable d'aider les spécialistes à analyser",
+   "mots": [
+    {
+     "m": " capable",
+     "d": 182.52,
+     "f": 183.18
+    },
+    {
+     "m": " d",
+     "d": 183.18,
+     "f": 183.44
+    },
+    {
+     "m": "'aider",
+     "d": 183.44,
+     "f": 183.6
+    },
+    {
+     "m": " les",
+     "d": 183.6,
+     "f": 183.82
+    },
+    {
+     "m": " spécialistes",
+     "d": 183.82,
+     "f": 184.52
+    },
+    {
+     "m": " à",
+     "d": 184.52,
+     "f": 184.9
+    },
+    {
+     "m": " analyser",
+     "d": 184.9,
+     "f": 185.28
+    }
+   ]
+  },
+  {
+   "debut": 185.28,
+   "fin": 188.26,
+   "texte": "des problèmes scientifiques et informatiques particulièrement complexes.",
+   "mots": [
+    {
+     "m": " des",
+     "d": 185.28,
+     "f": 185.52
+    },
+    {
+     "m": " problèmes",
+     "d": 185.52,
+     "f": 185.72
+    },
+    {
+     "m": " scientifiques",
+     "d": 185.72,
+     "f": 186.32
+    },
+    {
+     "m": " et",
+     "d": 186.32,
+     "f": 186.5
+    },
+    {
+     "m": " informatiques",
+     "d": 186.5,
+     "f": 187.0
+    },
+    {
+     "m": " particulièrement",
+     "d": 187.0,
+     "f": 187.84
+    },
+    {
+     "m": " complexes.",
+     "d": 187.84,
+     "f": 188.26
+    }
+   ]
+  },
+  {
+   "debut": 189.12,
+   "fin": 192.92,
+   "texte": "Cette capacité peut représenter une avancée considérable pour la sécurité mondiale.",
+   "mots": [
+    {
+     "m": " Cette",
+     "d": 189.12,
+     "f": 189.26
+    },
+    {
+     "m": " capacité",
+     "d": 189.26,
+     "f": 189.72
+    },
+    {
+     "m": " peut",
+     "d": 189.72,
+     "f": 189.88
+    },
+    {
+     "m": " représenter",
+     "d": 189.88,
+     "f": 190.32
+    },
+    {
+     "m": " une",
+     "d": 190.32,
+     "f": 190.54
+    },
+    {
+     "m": " avancée",
+     "d": 190.54,
+     "f": 191.04
+    },
+    {
+     "m": " considérable",
+     "d": 191.04,
+     "f": 191.74
+    },
+    {
+     "m": " pour",
+     "d": 191.74,
+     "f": 191.92
+    },
+    {
+     "m": " la",
+     "d": 191.92,
+     "f": 192.12
+    },
+    {
+     "m": " sécurité",
+     "d": 192.12,
+     "f": 192.42
+    },
+    {
+     "m": " mondiale.",
+     "d": 192.42,
+     "f": 192.92
+    }
+   ]
+  },
+  {
+   "debut": 193.32,
+   "fin": 195.66,
+   "texte": "Mais elle peut aussi devenir préoccupante",
+   "mots": [
+    {
+     "m": " Mais",
+     "d": 193.32,
+     "f": 193.58
+    },
+    {
+     "m": " elle",
+     "d": 193.58,
+     "f": 193.8
+    },
+    {
+     "m": " peut",
+     "d": 193.8,
+     "f": 194.18
+    },
+    {
+     "m": " aussi",
+     "d": 194.18,
+     "f": 194.6
+    },
+    {
+     "m": " devenir",
+     "d": 194.6,
+     "f": 194.94
+    },
+    {
+     "m": " préoccupante",
+     "d": 194.94,
+     "f": 195.66
+    }
+   ]
+  },
+  {
+   "debut": 195.66,
+   "fin": 198.66,
+   "texte": "si des acteurs malveillants utilisent des technologies similaires",
+   "mots": [
+    {
+     "m": " si",
+     "d": 195.66,
+     "f": 195.96
+    },
+    {
+     "m": " des",
+     "d": 195.96,
+     "f": 196.24
+    },
+    {
+     "m": " acteurs",
+     "d": 196.24,
+     "f": 196.52
+    },
+    {
+     "m": " malveillants",
+     "d": 196.52,
+     "f": 197.12
+    },
+    {
+     "m": " utilisent",
+     "d": 197.12,
+     "f": 197.54
+    },
+    {
+     "m": " des",
+     "d": 197.54,
+     "f": 197.8
+    },
+    {
+     "m": " technologies",
+     "d": 197.8,
+     "f": 198.16
+    },
+    {
+     "m": " similaires",
+     "d": 198.16,
+     "f": 198.66
+    }
+   ]
+  },
+  {
+   "debut": 198.66,
+   "fin": 201.9,
+   "texte": "pour rechercher des failles et tenter de les exploiter.",
+   "mots": [
+    {
+     "m": " pour",
+     "d": 198.66,
+     "f": 198.9
+    },
+    {
+     "m": " rechercher",
+     "d": 198.9,
+     "f": 199.42
+    },
+    {
+     "m": " des",
+     "d": 199.42,
+     "f": 199.66
+    },
+    {
+     "m": " failles",
+     "d": 199.66,
+     "f": 199.86
+    },
+    {
+     "m": " et",
+     "d": 199.86,
+     "f": 200.3
+    },
+    {
+     "m": " tenter",
+     "d": 200.3,
+     "f": 200.78
+    },
+    {
+     "m": " de",
+     "d": 200.78,
+     "f": 200.92
+    },
+    {
+     "m": " les",
+     "d": 200.92,
+     "f": 201.12
+    },
+    {
+     "m": " exploiter.",
+     "d": 201.12,
+     "f": 201.9
+    }
+   ]
+  },
+  {
+   "debut": 202.42,
+   "fin": 204.16,
+   "texte": "C'est pourquoi OpenAI et Anthropic",
+   "mots": [
+    {
+     "m": " C",
+     "d": 202.42,
+     "f": 202.46
+    },
+    {
+     "m": "'est",
+     "d": 202.46,
+     "f": 202.52
+    },
+    {
+     "m": " pourquoi",
+     "d": 202.52,
+     "f": 202.88
+    },
+    {
+     "m": " OpenAI",
+     "d": 202.88,
+     "f": 203.52
+    },
+    {
+     "m": " et",
+     "d": 203.52,
+     "f": 203.74
+    },
+    {
+     "m": " Anthropic",
+     "d": 203.74,
+     "f": 204.16
+    }
+   ]
+  },
+  {
+   "debut": 204.16,
+   "fin": 207.4,
+   "texte": "affirment avoir signalé leur découverte aux autorités américaines",
+   "mots": [
+    {
+     "m": " affirment",
+     "d": 204.16,
+     "f": 204.76
+    },
+    {
+     "m": " avoir",
+     "d": 204.76,
+     "f": 205.08
+    },
+    {
+     "m": " signalé",
+     "d": 205.08,
+     "f": 205.62
+    },
+    {
+     "m": " leur",
+     "d": 205.62,
+     "f": 205.8
+    },
+    {
+     "m": " découverte",
+     "d": 205.8,
+     "f": 206.3
+    },
+    {
+     "m": " aux",
+     "d": 206.3,
+     "f": 206.5
+    },
+    {
+     "m": " autorités",
+     "d": 206.5,
+     "f": 206.88
+    },
+    {
+     "m": " américaines",
+     "d": 206.88,
+     "f": 207.4
+    }
+   ]
+  },
+  {
+   "debut": 207.4,
+   "fin": 210.86,
+   "texte": "et renforcé les protections autour de leurs modèles les plus avancés.",
+   "mots": [
+    {
+     "m": " et",
+     "d": 207.4,
+     "f": 207.86
+    },
+    {
+     "m": " renforcé",
+     "d": 207.86,
+     "f": 208.34
+    },
+    {
+     "m": " les",
+     "d": 208.34,
+     "f": 208.54
+    },
+    {
+     "m": " protections",
+     "d": 208.54,
+     "f": 208.9
+    },
+    {
+     "m": " autour",
+     "d": 208.9,
+     "f": 209.3
+    },
+    {
+     "m": " de",
+     "d": 209.3,
+     "f": 209.48
+    },
+    {
+     "m": " leurs",
+     "d": 209.48,
+     "f": 209.56
+    },
+    {
+     "m": " modèles",
+     "d": 209.56,
+     "f": 209.8
+    },
+    {
+     "m": " les",
+     "d": 209.8,
+     "f": 209.96
+    },
+    {
+     "m": " plus",
+     "d": 209.96,
+     "f": 210.12
+    },
+    {
+     "m": " avancés.",
+     "d": 210.12,
+     "f": 210.86
+    }
+   ]
+  },
+  {
+   "debut": 211.28,
+   "fin": 213.98,
+   "texte": "Les deux entreprises ont également annoncé qu'elles accéléreraient",
+   "mots": [
+    {
+     "m": " Les",
+     "d": 211.28,
+     "f": 211.4
+    },
+    {
+     "m": " deux",
+     "d": 211.4,
+     "f": 211.58
+    },
+    {
+     "m": " entreprises",
+     "d": 211.58,
+     "f": 211.9
+    },
+    {
+     "m": " ont",
+     "d": 211.9,
+     "f": 212.1
+    },
+    {
+     "m": " également",
+     "d": 212.1,
+     "f": 212.42
+    },
+    {
+     "m": " annoncé",
+     "d": 212.42,
+     "f": 212.82
+    },
+    {
+     "m": " qu",
+     "d": 212.82,
+     "f": 212.96
+    },
+    {
+     "m": "'elles",
+     "d": 212.96,
+     "f": 213.28
+    },
+    {
+     "m": " accéléreraient",
+     "d": 213.28,
+     "f": 213.98
+    }
+   ]
+  },
+  {
+   "debut": 213.98,
+   "fin": 215.74,
+   "texte": "la migration de leur propre système",
+   "mots": [
+    {
+     "m": " la",
+     "d": 213.98,
+     "f": 214.18
+    },
+    {
+     "m": " migration",
+     "d": 214.18,
+     "f": 214.66
+    },
+    {
+     "m": " de",
+     "d": 214.66,
+     "f": 214.86
+    },
+    {
+     "m": " leur",
+     "d": 214.86,
+     "f": 215.06
+    },
+    {
+     "m": " propre",
+     "d": 215.06,
+     "f": 215.36
+    },
+    {
+     "m": " système",
+     "d": 215.36,
+     "f": 215.74
+    }
+   ]
+  },
+  {
+   "debut": 215.74,
+   "fin": 217.66,
+   "texte": "vers de nouvelles méthodes de protection,",
+   "mots": [
+    {
+     "m": " vers",
+     "d": 215.74,
+     "f": 216.22
+    },
+    {
+     "m": " de",
+     "d": 216.22,
+     "f": 216.54
+    },
+    {
+     "m": " nouvelles",
+     "d": 216.54,
+     "f": 216.76
+    },
+    {
+     "m": " méthodes",
+     "d": 216.76,
+     "f": 217.02
+    },
+    {
+     "m": " de",
+     "d": 217.02,
+     "f": 217.26
+    },
+    {
+     "m": " protection,",
+     "d": 217.26,
+     "f": 217.66
+    }
+   ]
+  },
+  {
+   "debut": 218.08,
+   "fin": 220.78,
+   "texte": "avec un objectif situé au premier semestre 2027.",
+   "mots": [
+    {
+     "m": " avec",
+     "d": 218.08,
+     "f": 218.16
+    },
+    {
+     "m": " un",
+     "d": 218.16,
+     "f": 218.38
+    },
+    {
+     "m": " objectif",
+     "d": 218.38,
+     "f": 218.72
+    },
+    {
+     "m": " situé",
+     "d": 218.72,
+     "f": 219.12
+    },
+    {
+     "m": " au",
+     "d": 219.12,
+     "f": 219.48
+    },
+    {
+     "m": " premier",
+     "d": 219.48,
+     "f": 219.72
+    },
+    {
+     "m": " semestre",
+     "d": 219.72,
+     "f": 220.18
+    },
+    {
+     "m": " 2027.",
+     "d": 220.18,
+     "f": 220.78
+    }
+   ]
+  },
+  {
+   "debut": 221.86,
+   "fin": 224.8,
+   "texte": "Cette décision montre que le sujet est pris au sérieux,",
+   "mots": [
+    {
+     "m": " Cette",
+     "d": 221.86,
+     "f": 222.02
+    },
+    {
+     "m": " décision",
+     "d": 222.02,
+     "f": 222.5
+    },
+    {
+     "m": " montre",
+     "d": 222.5,
+     "f": 222.82
+    },
+    {
+     "m": " que",
+     "d": 222.82,
+     "f": 223.02
+    },
+    {
+     "m": " le",
+     "d": 223.02,
+     "f": 223.22
+    },
+    {
+     "m": " sujet",
+     "d": 223.22,
+     "f": 223.4
+    },
+    {
+     "m": " est",
+     "d": 223.4,
+     "f": 223.74
+    },
+    {
+     "m": " pris",
+     "d": 223.74,
+     "f": 223.96
+    },
+    {
+     "m": " au",
+     "d": 223.96,
+     "f": 224.22
+    },
+    {
+     "m": " sérieux,",
+     "d": 224.22,
+     "f": 224.8
+    }
+   ]
+  },
+  {
+   "debut": 224.8,
+   "fin": 227.5,
+   "texte": "même si les entreprises insistent sur le fait que leur découverte",
+   "mots": [
+    {
+     "m": " même",
+     "d": 224.8,
+     "f": 225.12
+    },
+    {
+     "m": " si",
+     "d": 225.12,
+     "f": 225.28
+    },
+    {
+     "m": " les",
+     "d": 225.28,
+     "f": 225.46
+    },
+    {
+     "m": " entreprises",
+     "d": 225.46,
+     "f": 225.82
+    },
+    {
+     "m": " insistent",
+     "d": 225.82,
+     "f": 226.44
+    },
+    {
+     "m": " sur",
+     "d": 226.44,
+     "f": 226.66
+    },
+    {
+     "m": " le",
+     "d": 226.66,
+     "f": 226.74
+    },
+    {
+     "m": " fait",
+     "d": 226.74,
+     "f": 226.84
+    },
+    {
+     "m": " que",
+     "d": 226.84,
+     "f": 226.98
+    },
+    {
+     "m": " leur",
+     "d": 226.98,
+     "f": 227.08
+    },
+    {
+     "m": " découverte",
+     "d": 227.08,
+     "f": 227.5
+    }
+   ]
+  },
+  {
+   "debut": 227.5,
+   "fin": 229.94,
+   "texte": "ne représente pas une menace immédiate pour le grand public.",
+   "mots": [
+    {
+     "m": " ne",
+     "d": 227.5,
+     "f": 227.72
+    },
+    {
+     "m": " représente",
+     "d": 227.72,
+     "f": 227.98
+    },
+    {
+     "m": " pas",
+     "d": 227.98,
+     "f": 228.18
+    },
+    {
+     "m": " une",
+     "d": 228.18,
+     "f": 228.34
+    },
+    {
+     "m": " menace",
+     "d": 228.34,
+     "f": 228.7
+    },
+    {
+     "m": " immédiate",
+     "d": 228.7,
+     "f": 229.22
+    },
+    {
+     "m": " pour",
+     "d": 229.22,
+     "f": 229.42
+    },
+    {
+     "m": " le",
+     "d": 229.42,
+     "f": 229.54
+    },
+    {
+     "m": " grand",
+     "d": 229.54,
+     "f": 229.64
+    },
+    {
+     "m": " public.",
+     "d": 229.64,
+     "f": 229.94
+    }
+   ]
+  },
+  {
+   "debut": 230.92,
+   "fin": 233.34,
+   "texte": "Mais pourquoi cette annonce dépasse-t-elle largement",
+   "mots": [
+    {
+     "m": " Mais",
+     "d": 230.92,
+     "f": 231.16
+    },
+    {
+     "m": " pourquoi",
+     "d": 231.16,
+     "f": 231.7
+    },
+    {
+     "m": " cette",
+     "d": 231.7,
+     "f": 231.9
+    },
+    {
+     "m": " annonce",
+     "d": 231.9,
+     "f": 232.18
+    },
+    {
+     "m": " dépasse",
+     "d": 232.18,
+     "f": 232.52
+    },
+    {
+     "m": "-t",
+     "d": 232.52,
+     "f": 232.62
+    },
+    {
+     "m": "-elle",
+     "d": 232.62,
+     "f": 232.78
+    },
+    {
+     "m": " largement",
+     "d": 232.78,
+     "f": 233.34
+    }
+   ]
+  },
+  {
+   "debut": 233.34,
+   "fin": 235.86,
+   "texte": "le monde de l'intelligence artificielle ?",
+   "mots": [
+    {
+     "m": " le",
+     "d": 233.34,
+     "f": 233.58
+    },
+    {
+     "m": " monde",
+     "d": 233.58,
+     "f": 233.72
+    },
+    {
+     "m": " de",
+     "d": 233.72,
+     "f": 233.92
+    },
+    {
+     "m": " l",
+     "d": 233.92,
+     "f": 234.02
+    },
+    {
+     "m": "'intelligence",
+     "d": 234.02,
+     "f": 234.42
+    },
+    {
+     "m": " artificielle",
+     "d": 234.42,
+     "f": 234.98
+    },
+    {
+     "m": " ?",
+     "d": 234.98,
+     "f": 235.86
+    }
+   ]
+  },
+  {
+   "debut": 235.86,
+   "fin": 239.24,
+   "texte": "Parce que la cryptographie ne protège pas seulement les conversations sur Internet.",
+   "mots": [
+    {
+     "m": " Parce",
+     "d": 235.86,
+     "f": 236.08
+    },
+    {
+     "m": " que",
+     "d": 236.08,
+     "f": 236.16
+    },
+    {
+     "m": " la",
+     "d": 236.16,
+     "f": 236.34
+    },
+    {
+     "m": " cryptographie",
+     "d": 236.34,
+     "f": 236.84
+    },
+    {
+     "m": " ne",
+     "d": 236.84,
+     "f": 237.08
+    },
+    {
+     "m": " protège",
+     "d": 237.08,
+     "f": 237.32
+    },
+    {
+     "m": " pas",
+     "d": 237.32,
+     "f": 237.66
+    },
+    {
+     "m": " seulement",
+     "d": 237.66,
+     "f": 237.9
+    },
+    {
+     "m": " les",
+     "d": 237.9,
+     "f": 238.24
+    },
+    {
+     "m": " conversations",
+     "d": 238.24,
+     "f": 238.66
+    },
+    {
+     "m": " sur",
+     "d": 238.66,
+     "f": 238.92
+    },
+    {
+     "m": " Internet.",
+     "d": 238.92,
+     "f": 239.24
+    }
+   ]
+  },
+  {
+   "debut": 239.92,
+   "fin": 242.52,
+   "texte": "Elle se trouve au cœur de l'économie numérique mondiale.",
+   "mots": [
+    {
+     "m": " Elle",
+     "d": 239.92,
+     "f": 240.08
+    },
+    {
+     "m": " se",
+     "d": 240.08,
+     "f": 240.28
+    },
+    {
+     "m": " trouve",
+     "d": 240.28,
+     "f": 240.4
+    },
+    {
+     "m": " au",
+     "d": 240.4,
+     "f": 240.86
+    },
+    {
+     "m": " cœur",
+     "d": 240.86,
+     "f": 241.02
+    },
+    {
+     "m": " de",
+     "d": 241.02,
+     "f": 241.2
+    },
+    {
+     "m": " l",
+     "d": 241.2,
+     "f": 241.26
+    },
+    {
+     "m": "'économie",
+     "d": 241.26,
+     "f": 241.66
+    },
+    {
+     "m": " numérique",
+     "d": 241.66,
+     "f": 242.04
+    },
+    {
+     "m": " mondiale.",
+     "d": 242.04,
+     "f": 242.52
+    }
+   ]
+  },
+  {
+   "debut": 243.18,
+   "fin": 245.7,
+   "texte": "Les banques, les administrations, les hôpitaux,",
+   "mots": [
+    {
+     "m": " Les",
+     "d": 243.18,
+     "f": 243.38
+    },
+    {
+     "m": " banques,",
+     "d": 243.38,
+     "f": 243.8
+    },
+    {
+     "m": " les",
+     "d": 244.08,
+     "f": 244.32
+    },
+    {
+     "m": " administrations,",
+     "d": 244.32,
+     "f": 244.92
+    },
+    {
+     "m": " les",
+     "d": 245.1,
+     "f": 245.26
+    },
+    {
+     "m": " hôpitaux,",
+     "d": 245.26,
+     "f": 245.7
+    }
+   ]
+  },
+  {
+   "debut": 246.08,
+   "fin": 248.5,
+   "texte": "les plateformes de commerce et les infrastructures stratégiques",
+   "mots": [
+    {
+     "m": " les",
+     "d": 246.08,
+     "f": 246.22
+    },
+    {
+     "m": " plateformes",
+     "d": 246.22,
+     "f": 246.5
+    },
+    {
+     "m": " de",
+     "d": 246.5,
+     "f": 246.72
+    },
+    {
+     "m": " commerce",
+     "d": 246.72,
+     "f": 246.94
+    },
+    {
+     "m": " et",
+     "d": 246.94,
+     "f": 247.08
+    },
+    {
+     "m": " les",
+     "d": 247.08,
+     "f": 247.36
+    },
+    {
+     "m": " infrastructures",
+     "d": 247.36,
+     "f": 247.9
+    },
+    {
+     "m": " stratégiques",
+     "d": 247.9,
+     "f": 248.5
+    }
+   ]
+  },
+  {
+   "debut": 248.5,
+   "fin": 251.28,
+   "texte": "dépendent de systèmes capables de protéger leurs informations.",
+   "mots": [
+    {
+     "m": " dépendent",
+     "d": 248.5,
+     "f": 248.96
+    },
+    {
+     "m": " de",
+     "d": 248.96,
+     "f": 249.16
+    },
+    {
+     "m": " systèmes",
+     "d": 249.16,
+     "f": 249.46
+    },
+    {
+     "m": " capables",
+     "d": 249.46,
+     "f": 249.82
+    },
+    {
+     "m": " de",
+     "d": 249.82,
+     "f": 250.26
+    },
+    {
+     "m": " protéger",
+     "d": 250.26,
+     "f": 250.58
+    },
+    {
+     "m": " leurs",
+     "d": 250.58,
+     "f": 250.76
+    },
+    {
+     "m": " informations.",
+     "d": 250.76,
+     "f": 251.28
+    }
+   ]
+  },
+  {
+   "debut": 252.3,
+   "fin": 255.52,
+   "texte": "Une faiblesse dans les technologies utilisées pour sécuriser ces échanges",
+   "mots": [
+    {
+     "m": " Une",
+     "d": 252.3,
+     "f": 252.5
+    },
+    {
+     "m": " faiblesse",
+     "d": 252.5,
+     "f": 252.9
+    },
+    {
+     "m": " dans",
+     "d": 252.9,
+     "f": 253.04
+    },
+    {
+     "m": " les",
+     "d": 253.04,
+     "f": 253.22
+    },
+    {
+     "m": " technologies",
+     "d": 253.22,
+     "f": 253.6
+    },
+    {
+     "m": " utilisées",
+     "d": 253.6,
+     "f": 254.08
+    },
+    {
+     "m": " pour",
+     "d": 254.08,
+     "f": 254.32
+    },
+    {
+     "m": " sécuriser",
+     "d": 254.32,
+     "f": 254.82
+    },
+    {
+     "m": " ces",
+     "d": 254.82,
+     "f": 255.0
+    },
+    {
+     "m": " échanges",
+     "d": 255.0,
+     "f": 255.52
+    }
+   ]
+  },
+  {
+   "debut": 255.52,
+   "fin": 259.12,
+   "texte": "peut donc avoir des conséquences importantes si elle est exploitée.",
+   "mots": [
+    {
+     "m": " peut",
+     "d": 255.52,
+     "f": 255.74
+    },
+    {
+     "m": " donc",
+     "d": 255.74,
+     "f": 255.96
+    },
+    {
+     "m": " avoir",
+     "d": 255.96,
+     "f": 256.12
+    },
+    {
+     "m": " des",
+     "d": 256.12,
+     "f": 256.38
+    },
+    {
+     "m": " conséquences",
+     "d": 256.38,
+     "f": 256.9
+    },
+    {
+     "m": " importantes",
+     "d": 256.9,
+     "f": 257.54
+    },
+    {
+     "m": " si",
+     "d": 257.54,
+     "f": 257.84
+    },
+    {
+     "m": " elle",
+     "d": 257.84,
+     "f": 257.94
+    },
+    {
+     "m": " est",
+     "d": 257.94,
+     "f": 258.16
+    },
+    {
+     "m": " exploitée.",
+     "d": 258.16,
+     "f": 259.12
+    }
+   ]
+  },
+  {
+   "debut": 259.5,
+   "fin": 260.88,
+   "texte": "Imaginez les conséquences possibles",
+   "mots": [
+    {
+     "m": " Imaginez",
+     "d": 259.5,
+     "f": 259.82
+    },
+    {
+     "m": " les",
+     "d": 259.82,
+     "f": 259.98
+    },
+    {
+     "m": " conséquences",
+     "d": 259.98,
+     "f": 260.38
+    },
+    {
+     "m": " possibles",
+     "d": 260.38,
+     "f": 260.88
+    }
+   ]
+  },
+  {
+   "debut": 260.88,
+   "fin": 263.18,
+   "texte": "si des systèmes de paiement devenaient moins fiables,",
+   "mots": [
+    {
+     "m": " si",
+     "d": 260.88,
+     "f": 261.16
+    },
+    {
+     "m": " des",
+     "d": 261.16,
+     "f": 261.5
+    },
+    {
+     "m": " systèmes",
+     "d": 261.5,
+     "f": 261.72
+    },
+    {
+     "m": " de",
+     "d": 261.72,
+     "f": 261.88
+    },
+    {
+     "m": " paiement",
+     "d": 261.88,
+     "f": 262.12
+    },
+    {
+     "m": " devenaient",
+     "d": 262.12,
+     "f": 262.42
+    },
+    {
+     "m": " moins",
+     "d": 262.42,
+     "f": 262.72
+    },
+    {
+     "m": " fiables,",
+     "d": 262.72,
+     "f": 263.18
+    }
+   ]
+  },
+  {
+   "debut": 263.46,
+   "fin": 265.78,
+   "texte": "si des informations confidentielles étaient exposées",
+   "mots": [
+    {
+     "m": " si",
+     "d": 263.46,
+     "f": 263.64
+    },
+    {
+     "m": " des",
+     "d": 263.64,
+     "f": 263.84
+    },
+    {
+     "m": " informations",
+     "d": 263.84,
+     "f": 264.24
+    },
+    {
+     "m": " confidentielles",
+     "d": 264.24,
+     "f": 264.78
+    },
+    {
+     "m": " étaient",
+     "d": 264.78,
+     "f": 265.02
+    },
+    {
+     "m": " exposées",
+     "d": 265.02,
+     "f": 265.78
+    }
+   ]
+  },
+  {
+   "debut": 265.78,
+   "fin": 267.64,
+   "texte": "ou si les entreprises perdaient la capacité",
+   "mots": [
+    {
+     "m": " ou",
+     "d": 265.78,
+     "f": 265.94
+    },
+    {
+     "m": " si",
+     "d": 265.94,
+     "f": 266.12
+    },
+    {
+     "m": " les",
+     "d": 266.12,
+     "f": 266.32
+    },
+    {
+     "m": " entreprises",
+     "d": 266.32,
+     "f": 266.64
+    },
+    {
+     "m": " perdaient",
+     "d": 266.64,
+     "f": 267.04
+    },
+    {
+     "m": " la",
+     "d": 267.04,
+     "f": 267.26
+    },
+    {
+     "m": " capacité",
+     "d": 267.26,
+     "f": 267.64
+    }
+   ]
+  },
+  {
+   "debut": 267.64,
+   "fin": 269.94,
+   "texte": "de garantir la confidentialité de leurs échanges.",
+   "mots": [
+    {
+     "m": " de",
+     "d": 267.64,
+     "f": 267.86
+    },
+    {
+     "m": " garantir",
+     "d": 267.86,
+     "f": 268.24
+    },
+    {
+     "m": " la",
+     "d": 268.24,
+     "f": 268.6
+    },
+    {
+     "m": " confidentialité",
+     "d": 268.6,
+     "f": 269.26
+    },
+    {
+     "m": " de",
+     "d": 269.26,
+     "f": 269.44
+    },
+    {
+     "m": " leurs",
+     "d": 269.44,
+     "f": 269.54
+    },
+    {
+     "m": " échanges.",
+     "d": 269.54,
+     "f": 269.94
+    }
+   ]
+  },
+  {
+   "debut": 270.86,
+   "fin": 273.64,
+   "texte": "Ce n'est pas ce qui vient d'être annoncé par OpenAI et Anthropic,",
+   "mots": [
+    {
+     "m": " Ce",
+     "d": 270.86,
+     "f": 270.98
+    },
+    {
+     "m": " n",
+     "d": 270.98,
+     "f": 271.04
+    },
+    {
+     "m": "'est",
+     "d": 271.04,
+     "f": 271.26
+    },
+    {
+     "m": " pas",
+     "d": 271.26,
+     "f": 271.5
+    },
+    {
+     "m": " ce",
+     "d": 271.5,
+     "f": 271.6
+    },
+    {
+     "m": " qui",
+     "d": 271.6,
+     "f": 271.68
+    },
+    {
+     "m": " vient",
+     "d": 271.68,
+     "f": 271.8
+    },
+    {
+     "m": " d",
+     "d": 271.8,
+     "f": 271.92
+    },
+    {
+     "m": "'être",
+     "d": 271.92,
+     "f": 272.06
+    },
+    {
+     "m": " annoncé",
+     "d": 272.06,
+     "f": 272.32
+    },
+    {
+     "m": " par",
+     "d": 272.32,
+     "f": 272.56
+    },
+    {
+     "m": " OpenAI",
+     "d": 272.56,
+     "f": 273.0
+    },
+    {
+     "m": " et",
+     "d": 273.0,
+     "f": 273.24
+    },
+    {
+     "m": " Anthropic,",
+     "d": 273.24,
+     "f": 273.64
+    }
+   ]
+  },
+  {
+   "debut": 274.06,
+   "fin": 275.76,
+   "texte": "mais c'est précisément le type de risque",
+   "mots": [
+    {
+     "m": " mais",
+     "d": 274.06,
+     "f": 274.18
+    },
+    {
+     "m": " c",
+     "d": 274.18,
+     "f": 274.28
+    },
+    {
+     "m": "'est",
+     "d": 274.28,
+     "f": 274.52
+    },
+    {
+     "m": " précisément",
+     "d": 274.52,
+     "f": 275.04
+    },
+    {
+     "m": " le",
+     "d": 275.04,
+     "f": 275.18
+    },
+    {
+     "m": " type",
+     "d": 275.18,
+     "f": 275.36
+    },
+    {
+     "m": " de",
+     "d": 275.36,
+     "f": 275.56
+    },
+    {
+     "m": " risque",
+     "d": 275.56,
+     "f": 275.76
+    }
+   ]
+  },
+  {
+   "debut": 275.76,
+   "fin": 278.24,
+   "texte": "que les spécialistes de la cybersécurité cherchent à prévenir.",
+   "mots": [
+    {
+     "m": " que",
+     "d": 275.76,
+     "f": 275.98
+    },
+    {
+     "m": " les",
+     "d": 275.98,
+     "f": 276.16
+    },
+    {
+     "m": " spécialistes",
+     "d": 276.16,
+     "f": 276.5
+    },
+    {
+     "m": " de",
+     "d": 276.5,
+     "f": 276.68
+    },
+    {
+     "m": " la",
+     "d": 276.68,
+     "f": 276.84
+    },
+    {
+     "m": " cybersécurité",
+     "d": 276.84,
+     "f": 277.48
+    },
+    {
+     "m": " cherchent",
+     "d": 277.48,
+     "f": 277.76
+    },
+    {
+     "m": " à",
+     "d": 277.76,
+     "f": 277.92
+    },
+    {
+     "m": " prévenir.",
+     "d": 277.92,
+     "f": 278.24
+    }
+   ]
+  },
+  {
+   "debut": 279.5,
+   "fin": 282.66,
+   "texte": "Un autre élément rend cette situation particulièrement intéressante,",
+   "mots": [
+    {
+     "m": " Un",
+     "d": 279.5,
+     "f": 279.72
+    },
+    {
+     "m": " autre",
+     "d": 279.72,
+     "f": 279.88
+    },
+    {
+     "m": " élément",
+     "d": 279.88,
+     "f": 280.24
+    },
+    {
+     "m": " rend",
+     "d": 280.24,
+     "f": 280.48
+    },
+    {
+     "m": " cette",
+     "d": 280.48,
+     "f": 280.68
+    },
+    {
+     "m": " situation",
+     "d": 280.68,
+     "f": 281.2
+    },
+    {
+     "m": " particulièrement",
+     "d": 281.2,
+     "f": 281.92
+    },
+    {
+     "m": " intéressante,",
+     "d": 281.92,
+     "f": 282.66
+    }
+   ]
+  },
+  {
+   "debut": 282.86,
+   "fin": 284.68,
+   "texte": "la question de l'informatique quantique.",
+   "mots": [
+    {
+     "m": " la",
+     "d": 282.86,
+     "f": 283.06
+    },
+    {
+     "m": " question",
+     "d": 283.06,
+     "f": 283.42
+    },
+    {
+     "m": " de",
+     "d": 283.42,
+     "f": 283.56
+    },
+    {
+     "m": " l",
+     "d": 283.56,
+     "f": 283.64
+    },
+    {
+     "m": "'informatique",
+     "d": 283.64,
+     "f": 284.08
+    },
+    {
+     "m": " quantique.",
+     "d": 284.08,
+     "f": 284.68
+    }
+   ]
+  },
+  {
+   "debut": 284.68,
+   "fin": 286.66,
+   "texte": "Depuis plusieurs années,",
+   "mots": [
+    {
+     "m": " Depuis",
+     "d": 284.68,
+     "f": 285.74
+    },
+    {
+     "m": " plusieurs",
+     "d": 285.74,
+     "f": 286.3
+    },
+    {
+     "m": " années,",
+     "d": 286.3,
+     "f": 286.66
+    }
+   ]
+  },
+  {
+   "debut": 286.96,
+   "fin": 289.5,
+   "texte": "les chercheurs travaillent sur des ordinateurs quantiques,",
+   "mots": [
+    {
+     "m": " les",
+     "d": 286.96,
+     "f": 287.22
+    },
+    {
+     "m": " chercheurs",
+     "d": 287.22,
+     "f": 287.54
+    },
+    {
+     "m": " travaillent",
+     "d": 287.54,
+     "f": 287.94
+    },
+    {
+     "m": " sur",
+     "d": 287.94,
+     "f": 288.16
+    },
+    {
+     "m": " des",
+     "d": 288.16,
+     "f": 288.46
+    },
+    {
+     "m": " ordinateurs",
+     "d": 288.46,
+     "f": 288.98
+    },
+    {
+     "m": " quantiques,",
+     "d": 288.98,
+     "f": 289.5
+    }
+   ]
+  },
+  {
+   "debut": 289.94,
+   "fin": 292.46,
+   "texte": "des machines qui utilisent des principes de la physique",
+   "mots": [
+    {
+     "m": " des",
+     "d": 289.94,
+     "f": 290.14
+    },
+    {
+     "m": " machines",
+     "d": 290.14,
+     "f": 290.32
+    },
+    {
+     "m": " qui",
+     "d": 290.32,
+     "f": 290.62
+    },
+    {
+     "m": " utilisent",
+     "d": 290.62,
+     "f": 290.9
+    },
+    {
+     "m": " des",
+     "d": 290.9,
+     "f": 291.18
+    },
+    {
+     "m": " principes",
+     "d": 291.18,
+     "f": 291.5
+    },
+    {
+     "m": " de",
+     "d": 291.5,
+     "f": 291.7
+    },
+    {
+     "m": " la",
+     "d": 291.7,
+     "f": 292.12
+    },
+    {
+     "m": " physique",
+     "d": 292.12,
+     "f": 292.46
+    }
+   ]
+  },
+  {
+   "debut": 292.46,
+   "fin": 294.0,
+   "texte": "pour effectuer certains calculs",
+   "mots": [
+    {
+     "m": " pour",
+     "d": 292.46,
+     "f": 292.78
+    },
+    {
+     "m": " effectuer",
+     "d": 292.78,
+     "f": 293.2
+    },
+    {
+     "m": " certains",
+     "d": 293.2,
+     "f": 293.52
+    },
+    {
+     "m": " calculs",
+     "d": 293.52,
+     "f": 294.0
+    }
+   ]
+  },
+  {
+   "debut": 294.0,
+   "fin": 296.8,
+   "texte": "d'une manière très différente des ordinateurs traditionnels.",
+   "mots": [
+    {
+     "m": " d",
+     "d": 294.0,
+     "f": 294.08
+    },
+    {
+     "m": "'une",
+     "d": 294.08,
+     "f": 294.2
+    },
+    {
+     "m": " manière",
+     "d": 294.2,
+     "f": 294.46
+    },
+    {
+     "m": " très",
+     "d": 294.46,
+     "f": 294.94
+    },
+    {
+     "m": " différente",
+     "d": 294.94,
+     "f": 295.3
+    },
+    {
+     "m": " des",
+     "d": 295.3,
+     "f": 295.62
+    },
+    {
+     "m": " ordinateurs",
+     "d": 295.62,
+     "f": 296.18
+    },
+    {
+     "m": " traditionnels.",
+     "d": 296.18,
+     "f": 296.8
+    }
+   ]
+  },
+  {
+   "debut": 297.54,
+   "fin": 299.48,
+   "texte": "À terme, certains de ces ordinateurs",
+   "mots": [
+    {
+     "m": " À",
+     "d": 297.54,
+     "f": 297.7
+    },
+    {
+     "m": " terme,",
+     "d": 297.7,
+     "f": 298.02
+    },
+    {
+     "m": " certains",
+     "d": 298.58,
+     "f": 298.7
+    },
+    {
+     "m": " de",
+     "d": 298.7,
+     "f": 298.8
+    },
+    {
+     "m": " ces",
+     "d": 298.8,
+     "f": 298.98
+    },
+    {
+     "m": " ordinateurs",
+     "d": 298.98,
+     "f": 299.48
+    }
+   ]
+  },
+  {
+   "debut": 299.48,
+   "fin": 300.72,
+   "texte": "pourraient remettre en question",
+   "mots": [
+    {
+     "m": " pourraient",
+     "d": 299.48,
+     "f": 299.96
+    },
+    {
+     "m": " remettre",
+     "d": 299.96,
+     "f": 300.22
+    },
+    {
+     "m": " en",
+     "d": 300.22,
+     "f": 300.42
+    },
+    {
+     "m": " question",
+     "d": 300.42,
+     "f": 300.72
+    }
+   ]
+  },
+  {
+   "debut": 300.72,
+   "fin": 303.92,
+   "texte": "des méthodes de cryptographie actuellement utilisées.",
+   "mots": [
+    {
+     "m": " des",
+     "d": 300.72,
+     "f": 300.98
+    },
+    {
+     "m": " méthodes",
+     "d": 300.98,
+     "f": 301.3
+    },
+    {
+     "m": " de",
+     "d": 301.3,
+     "f": 301.54
+    },
+    {
+     "m": " cryptographie",
+     "d": 301.54,
+     "f": 302.34
+    },
+    {
+     "m": " actuellement",
+     "d": 302.34,
+     "f": 302.84
+    },
+    {
+     "m": " utilisées.",
+     "d": 302.84,
+     "f": 303.92
+    }
+   ]
+  },
+  {
+   "debut": 304.32,
+   "fin": 306.34,
+   "texte": "Cependant, il ne faut pas confondre",
+   "mots": [
+    {
+     "m": " Cependant,",
+     "d": 304.32,
+     "f": 304.9
+    },
+    {
+     "m": " il",
+     "d": 305.12,
+     "f": 305.16
+    },
+    {
+     "m": " ne",
+     "d": 305.16,
+     "f": 305.28
+    },
+    {
+     "m": " faut",
+     "d": 305.28,
+     "f": 305.44
+    },
+    {
+     "m": " pas",
+     "d": 305.44,
+     "f": 305.82
+    },
+    {
+     "m": " confondre",
+     "d": 305.82,
+     "f": 306.34
+    }
+   ]
+  },
+  {
+   "debut": 306.34,
+   "fin": 308.26,
+   "texte": "les progrès de l'intelligence artificielle",
+   "mots": [
+    {
+     "m": " les",
+     "d": 306.34,
+     "f": 306.66
+    },
+    {
+     "m": " progrès",
+     "d": 306.66,
+     "f": 306.96
+    },
+    {
+     "m": " de",
+     "d": 306.96,
+     "f": 307.12
+    },
+    {
+     "m": " l",
+     "d": 307.12,
+     "f": 307.22
+    },
+    {
+     "m": "'intelligence",
+     "d": 307.22,
+     "f": 307.64
+    },
+    {
+     "m": " artificielle",
+     "d": 307.64,
+     "f": 308.26
+    }
+   ]
+  },
+  {
+   "debut": 308.26,
+   "fin": 310.32,
+   "texte": "et ceux de l'informatique quantique.",
+   "mots": [
+    {
+     "m": " et",
+     "d": 308.26,
+     "f": 308.64
+    },
+    {
+     "m": " ceux",
+     "d": 308.64,
+     "f": 308.86
+    },
+    {
+     "m": " de",
+     "d": 308.86,
+     "f": 309.02
+    },
+    {
+     "m": " l",
+     "d": 309.02,
+     "f": 309.12
+    },
+    {
+     "m": "'informatique",
+     "d": 309.12,
+     "f": 309.64
+    },
+    {
+     "m": " quantique.",
+     "d": 309.64,
+     "f": 310.32
+    }
+   ]
+  },
+  {
+   "debut": 310.6,
+   "fin": 312.4,
+   "texte": "Ce sont deux technologies différentes.",
+   "mots": [
+    {
+     "m": " Ce",
+     "d": 310.6,
+     "f": 310.8
+    },
+    {
+     "m": " sont",
+     "d": 310.8,
+     "f": 311.08
+    },
+    {
+     "m": " deux",
+     "d": 311.08,
+     "f": 311.3
+    },
+    {
+     "m": " technologies",
+     "d": 311.3,
+     "f": 311.86
+    },
+    {
+     "m": " différentes.",
+     "d": 311.86,
+     "f": 312.4
+    }
+   ]
+  },
+  {
+   "debut": 312.90000000000003,
+   "fin": 315.38,
+   "texte": "L'intelligence artificielle peut aider les chercheurs",
+   "mots": [
+    {
+     "m": " L",
+     "d": 312.82,
+     "f": 313.18
+    },
+    {
+     "m": "'intelligence",
+     "d": 313.18,
+     "f": 313.64
+    },
+    {
+     "m": " artificielle",
+     "d": 313.64,
+     "f": 314.16
+    },
+    {
+     "m": " peut",
+     "d": 314.16,
+     "f": 314.42
+    },
+    {
+     "m": " aider",
+     "d": 314.42,
+     "f": 314.78
+    },
+    {
+     "m": " les",
+     "d": 314.78,
+     "f": 315.06
+    },
+    {
+     "m": " chercheurs",
+     "d": 315.06,
+     "f": 315.38
+    }
+   ]
+  },
+  {
+   "debut": 315.38,
+   "fin": 317.08,
+   "texte": "à découvrir des faiblesses mathématiques",
+   "mots": [
+    {
+     "m": " à",
+     "d": 315.38,
+     "f": 315.56
+    },
+    {
+     "m": " découvrir",
+     "d": 315.56,
+     "f": 315.86
+    },
+    {
+     "m": " des",
+     "d": 315.86,
+     "f": 316.2
+    },
+    {
+     "m": " faiblesses",
+     "d": 316.2,
+     "f": 316.58
+    },
+    {
+     "m": " mathématiques",
+     "d": 316.58,
+     "f": 317.08
+    }
+   ]
+  },
+  {
+   "debut": 317.08,
+   "fin": 319.4,
+   "texte": "et à analyser des systèmes complexes.",
+   "mots": [
+    {
+     "m": " et",
+     "d": 317.08,
+     "f": 317.6
+    },
+    {
+     "m": " à",
+     "d": 317.6,
+     "f": 318.02
+    },
+    {
+     "m": " analyser",
+     "d": 318.02,
+     "f": 318.34
+    },
+    {
+     "m": " des",
+     "d": 318.34,
+     "f": 318.64
+    },
+    {
+     "m": " systèmes",
+     "d": 318.64,
+     "f": 318.9
+    },
+    {
+     "m": " complexes.",
+     "d": 318.9,
+     "f": 319.4
+    }
+   ]
+  },
+  {
+   "debut": 320.08,
+   "fin": 321.92,
+   "texte": "L'informatique quantique, elle,",
+   "mots": [
+    {
+     "m": " L",
+     "d": 320.08,
+     "f": 320.18
+    },
+    {
+     "m": "'informatique",
+     "d": 320.18,
+     "f": 320.74
+    },
+    {
+     "m": " quantique,",
+     "d": 320.74,
+     "f": 321.36
+    },
+    {
+     "m": " elle,",
+     "d": 321.36,
+     "f": 321.92
+    }
+   ]
+  },
+  {
+   "debut": 322.12,
+   "fin": 324.62,
+   "texte": "pourrait offrir de nouvelles capacités de calculs",
+   "mots": [
+    {
+     "m": " pourrait",
+     "d": 322.12,
+     "f": 322.28
+    },
+    {
+     "m": " offrir",
+     "d": 322.28,
+     "f": 322.62
+    },
+    {
+     "m": " de",
+     "d": 322.62,
+     "f": 323.02
+    },
+    {
+     "m": " nouvelles",
+     "d": 323.02,
+     "f": 323.3
+    },
+    {
+     "m": " capacités",
+     "d": 323.3,
+     "f": 323.82
+    },
+    {
+     "m": " de",
+     "d": 323.82,
+     "f": 324.02
+    },
+    {
+     "m": " calculs",
+     "d": 324.02,
+     "f": 324.62
+    }
+   ]
+  },
+  {
+   "debut": 324.62,
+   "fin": 327.58,
+   "texte": "susceptibles de fragiliser certaines protections actuelles.",
+   "mots": [
+    {
+     "m": " susceptibles",
+     "d": 324.62,
+     "f": 325.04
+    },
+    {
+     "m": " de",
+     "d": 325.04,
+     "f": 325.36
+    },
+    {
+     "m": " fragiliser",
+     "d": 325.36,
+     "f": 325.98
+    },
+    {
+     "m": " certaines",
+     "d": 325.98,
+     "f": 326.26
+    },
+    {
+     "m": " protections",
+     "d": 326.26,
+     "f": 326.66
+    },
+    {
+     "m": " actuelles.",
+     "d": 326.66,
+     "f": 327.58
+    }
+   ]
+  },
+  {
+   "debut": 327.96,
+   "fin": 329.8,
+   "texte": "Les deux domaines peuvent se croiser,",
+   "mots": [
+    {
+     "m": " Les",
+     "d": 327.96,
+     "f": 328.22
+    },
+    {
+     "m": " deux",
+     "d": 328.22,
+     "f": 328.44
+    },
+    {
+     "m": " domaines",
+     "d": 328.44,
+     "f": 328.8
+    },
+    {
+     "m": " peuvent",
+     "d": 328.8,
+     "f": 328.94
+    },
+    {
+     "m": " se",
+     "d": 328.94,
+     "f": 329.18
+    },
+    {
+     "m": " croiser,",
+     "d": 329.18,
+     "f": 329.8
+    }
+   ]
+  },
+  {
+   "debut": 329.9,
+   "fin": 331.64,
+   "texte": "mais ils ne sont pas interchangeables.",
+   "mots": [
+    {
+     "m": " mais",
+     "d": 329.9,
+     "f": 330.08
+    },
+    {
+     "m": " ils",
+     "d": 330.08,
+     "f": 330.26
+    },
+    {
+     "m": " ne",
+     "d": 330.26,
+     "f": 330.3
+    },
+    {
+     "m": " sont",
+     "d": 330.3,
+     "f": 330.46
+    },
+    {
+     "m": " pas",
+     "d": 330.46,
+     "f": 330.92
+    },
+    {
+     "m": " interchangeables.",
+     "d": 330.92,
+     "f": 331.64
+    }
+   ]
+  },
+  {
+   "debut": 332.42,
+   "fin": 334.48,
+   "texte": "C'est justement pour anticiper ces évolutions",
+   "mots": [
+    {
+     "m": " C",
+     "d": 332.42,
+     "f": 332.54
+    },
+    {
+     "m": "'est",
+     "d": 332.54,
+     "f": 332.62
+    },
+    {
+     "m": " justement",
+     "d": 332.62,
+     "f": 332.92
+    },
+    {
+     "m": " pour",
+     "d": 332.92,
+     "f": 333.26
+    },
+    {
+     "m": " anticiper",
+     "d": 333.26,
+     "f": 333.84
+    },
+    {
+     "m": " ces",
+     "d": 333.84,
+     "f": 334.02
+    },
+    {
+     "m": " évolutions",
+     "d": 334.02,
+     "f": 334.48
+    }
+   ]
+  },
+  {
+   "debut": 334.48,
+   "fin": 335.8,
+   "texte": "que les spécialistes développent",
+   "mots": [
+    {
+     "m": " que",
+     "d": 334.48,
+     "f": 334.68
+    },
+    {
+     "m": " les",
+     "d": 334.68,
+     "f": 334.9
+    },
+    {
+     "m": " spécialistes",
+     "d": 334.9,
+     "f": 335.38
+    },
+    {
+     "m": " développent",
+     "d": 335.38,
+     "f": 335.8
+    }
+   ]
+  },
+  {
+   "debut": 335.8,
+   "fin": 337.58,
+   "texte": "une nouvelle génération de protections",
+   "mots": [
+    {
+     "m": " une",
+     "d": 335.8,
+     "f": 336.24
+    },
+    {
+     "m": " nouvelle",
+     "d": 336.24,
+     "f": 336.48
+    },
+    {
+     "m": " génération",
+     "d": 336.48,
+     "f": 336.94
+    },
+    {
+     "m": " de",
+     "d": 336.94,
+     "f": 337.22
+    },
+    {
+     "m": " protections",
+     "d": 337.22,
+     "f": 337.58
+    }
+   ]
+  },
+  {
+   "debut": 337.58,
+   "fin": 340.32,
+   "texte": "appelée cryptographie postquantique.",
+   "mots": [
+    {
+     "m": " appelée",
+     "d": 337.58,
+     "f": 338.42
+    },
+    {
+     "m": " cryptographie",
+     "d": 338.42,
+     "f": 339.4
+    },
+    {
+     "m": " postquantique.",
+     "d": 339.4,
+     "f": 340.32
+    }
+   ]
+  },
+  {
+   "debut": 340.32,
+   "fin": 342.92,
+   "texte": "L'objectif est de créer des systèmes de sécurité",
+   "mots": [
+    {
+     "m": " L",
+     "d": 340.32,
+     "f": 341.0
+    },
+    {
+     "m": "'objectif",
+     "d": 341.0,
+     "f": 341.38
+    },
+    {
+     "m": " est",
+     "d": 341.38,
+     "f": 341.46
+    },
+    {
+     "m": " de",
+     "d": 341.46,
+     "f": 341.64
+    },
+    {
+     "m": " créer",
+     "d": 341.64,
+     "f": 341.76
+    },
+    {
+     "m": " des",
+     "d": 341.76,
+     "f": 342.08
+    },
+    {
+     "m": " systèmes",
+     "d": 342.08,
+     "f": 342.26
+    },
+    {
+     "m": " de",
+     "d": 342.26,
+     "f": 342.5
+    },
+    {
+     "m": " sécurité",
+     "d": 342.5,
+     "f": 342.92
+    }
+   ]
+  },
+  {
+   "debut": 342.92,
+   "fin": 345.34,
+   "texte": "reposant sur des principes mathématiques différents,",
+   "mots": [
+    {
+     "m": " reposant",
+     "d": 342.92,
+     "f": 343.48
+    },
+    {
+     "m": " sur",
+     "d": 343.48,
+     "f": 343.64
+    },
+    {
+     "m": " des",
+     "d": 343.64,
+     "f": 343.88
+    },
+    {
+     "m": " principes",
+     "d": 343.88,
+     "f": 344.2
+    },
+    {
+     "m": " mathématiques",
+     "d": 344.2,
+     "f": 344.84
+    },
+    {
+     "m": " différents,",
+     "d": 344.84,
+     "f": 345.34
+    }
+   ]
+  },
+  {
+   "debut": 345.8,
+   "fin": 347.96,
+   "texte": "capables de résister aux capacités de calcul",
+   "mots": [
+    {
+     "m": " capables",
+     "d": 345.8,
+     "f": 346.04
+    },
+    {
+     "m": " de",
+     "d": 346.04,
+     "f": 346.26
+    },
+    {
+     "m": " résister",
+     "d": 346.26,
+     "f": 346.8
+    },
+    {
+     "m": " aux",
+     "d": 346.8,
+     "f": 347.02
+    },
+    {
+     "m": " capacités",
+     "d": 347.02,
+     "f": 347.46
+    },
+    {
+     "m": " de",
+     "d": 347.46,
+     "f": 347.7
+    },
+    {
+     "m": " calcul",
+     "d": 347.7,
+     "f": 347.96
+    }
+   ]
+  },
+  {
+   "debut": 347.96,
+   "fin": 349.64,
+   "texte": "des futurs ordinateurs quantiques.",
+   "mots": [
+    {
+     "m": " des",
+     "d": 347.96,
+     "f": 348.26
+    },
+    {
+     "m": " futurs",
+     "d": 348.26,
+     "f": 348.66
+    },
+    {
+     "m": " ordinateurs",
+     "d": 348.66,
+     "f": 349.14
+    },
+    {
+     "m": " quantiques.",
+     "d": 349.14,
+     "f": 349.64
+    }
+   ]
+  },
+  {
+   "debut": 350.48,
+   "fin": 351.5,
+   "texte": "Les autorités américaines",
+   "mots": [
+    {
+     "m": " Les",
+     "d": 350.48,
+     "f": 350.6
+    },
+    {
+     "m": " autorités",
+     "d": 350.6,
+     "f": 350.94
+    },
+    {
+     "m": " américaines",
+     "d": 350.94,
+     "f": 351.5
+    }
+   ]
+  },
+  {
+   "debut": 351.5,
+   "fin": 353.62,
+   "texte": "encouragent désormais une transition plus rapide",
+   "mots": [
+    {
+     "m": " encouragent",
+     "d": 351.5,
+     "f": 352.12
+    },
+    {
+     "m": " désormais",
+     "d": 352.12,
+     "f": 352.46
+    },
+    {
+     "m": " une",
+     "d": 352.46,
+     "f": 352.62
+    },
+    {
+     "m": " transition",
+     "d": 352.62,
+     "f": 353.04
+    },
+    {
+     "m": " plus",
+     "d": 353.04,
+     "f": 353.32
+    },
+    {
+     "m": " rapide",
+     "d": 353.32,
+     "f": 353.62
+    }
+   ]
+  },
+  {
+   "debut": 353.62,
+   "fin": 354.98,
+   "texte": "vers ces nouvelles normes.",
+   "mots": [
+    {
+     "m": " vers",
+     "d": 353.62,
+     "f": 353.86
+    },
+    {
+     "m": " ces",
+     "d": 353.86,
+     "f": 354.0
+    },
+    {
+     "m": " nouvelles",
+     "d": 354.0,
+     "f": 354.18
+    },
+    {
+     "m": " normes.",
+     "d": 354.18,
+     "f": 354.98
+    }
+   ]
+  },
+  {
+   "debut": 355.24,
+   "fin": 356.44,
+   "texte": "OpenAI et Anthropiq",
+   "mots": [
+    {
+     "m": " OpenAI",
+     "d": 355.24,
+     "f": 355.66
+    },
+    {
+     "m": " et",
+     "d": 355.66,
+     "f": 355.8
+    },
+    {
+     "m": " Anthropiq",
+     "d": 355.8,
+     "f": 356.44
+    }
+   ]
+  },
+  {
+   "debut": 356.44,
+   "fin": 358.7,
+   "texte": "ont également affirmé soutenir cette évolution.",
+   "mots": [
+    {
+     "m": " ont",
+     "d": 356.44,
+     "f": 356.7
+    },
+    {
+     "m": " également",
+     "d": 356.7,
+     "f": 357.1
+    },
+    {
+     "m": " affirmé",
+     "d": 357.1,
+     "f": 357.56
+    },
+    {
+     "m": " soutenir",
+     "d": 357.56,
+     "f": 358.08
+    },
+    {
+     "m": " cette",
+     "d": 358.08,
+     "f": 358.22
+    },
+    {
+     "m": " évolution.",
+     "d": 358.22,
+     "f": 358.7
+    }
+   ]
+  },
+  {
+   "debut": 359.52,
+   "fin": 361.08,
+   "texte": "Le véritable enjeu n'est donc pas",
+   "mots": [
+    {
+     "m": " Le",
+     "d": 359.52,
+     "f": 359.64
+    },
+    {
+     "m": " véritable",
+     "d": 359.64,
+     "f": 360.1
+    },
+    {
+     "m": " enjeu",
+     "d": 360.1,
+     "f": 360.42
+    },
+    {
+     "m": " n",
+     "d": 360.42,
+     "f": 360.54
+    },
+    {
+     "m": "'est",
+     "d": 360.54,
+     "f": 360.56
+    },
+    {
+     "m": " donc",
+     "d": 360.56,
+     "f": 360.78
+    },
+    {
+     "m": " pas",
+     "d": 360.78,
+     "f": 361.08
+    }
+   ]
+  },
+  {
+   "debut": 361.08,
+   "fin": 362.94,
+   "texte": "uniquement de découvrir les faiblesses",
+   "mots": [
+    {
+     "m": " uniquement",
+     "d": 361.08,
+     "f": 361.68
+    },
+    {
+     "m": " de",
+     "d": 361.68,
+     "f": 361.98
+    },
+    {
+     "m": " découvrir",
+     "d": 361.98,
+     "f": 362.26
+    },
+    {
+     "m": " les",
+     "d": 362.26,
+     "f": 362.56
+    },
+    {
+     "m": " faiblesses",
+     "d": 362.56,
+     "f": 362.94
+    }
+   ]
+  },
+  {
+   "debut": 362.94,
+   "fin": 363.94,
+   "texte": "des systèmes actuels.",
+   "mots": [
+    {
+     "m": " des",
+     "d": 362.94,
+     "f": 363.16
+    },
+    {
+     "m": " systèmes",
+     "d": 363.16,
+     "f": 363.38
+    },
+    {
+     "m": " actuels.",
+     "d": 363.38,
+     "f": 363.94
+    }
+   ]
+  },
+  {
+   "debut": 364.44,
+   "fin": 367.1,
+   "texte": "Il est aussi de préparer les infrastructures numériques",
+   "mots": [
+    {
+     "m": " Il",
+     "d": 364.44,
+     "f": 364.62
+    },
+    {
+     "m": " est",
+     "d": 364.62,
+     "f": 364.68
+    },
+    {
+     "m": " aussi",
+     "d": 364.68,
+     "f": 364.88
+    },
+    {
+     "m": " de",
+     "d": 364.88,
+     "f": 365.08
+    },
+    {
+     "m": " préparer",
+     "d": 365.08,
+     "f": 365.5
+    },
+    {
+     "m": " les",
+     "d": 365.5,
+     "f": 365.72
+    },
+    {
+     "m": " infrastructures",
+     "d": 365.72,
+     "f": 366.38
+    },
+    {
+     "m": " numériques",
+     "d": 366.38,
+     "f": 367.1
+    }
+   ]
+  },
+  {
+   "debut": 367.1,
+   "fin": 369.18,
+   "texte": "qui seront utilisées pendant les prochaines décennies.",
+   "mots": [
+    {
+     "m": " qui",
+     "d": 367.1,
+     "f": 367.3
+    },
+    {
+     "m": " seront",
+     "d": 367.3,
+     "f": 367.44
+    },
+    {
+     "m": " utilisées",
+     "d": 367.44,
+     "f": 367.86
+    },
+    {
+     "m": " pendant",
+     "d": 367.86,
+     "f": 368.12
+    },
+    {
+     "m": " les",
+     "d": 368.12,
+     "f": 368.36
+    },
+    {
+     "m": " prochaines",
+     "d": 368.36,
+     "f": 368.66
+    },
+    {
+     "m": " décennies.",
+     "d": 368.66,
+     "f": 369.18
+    }
+   ]
+  },
+  {
+   "debut": 369.18,
+   "fin": 371.74,
+   "texte": "Et cette transition pourrait représenter",
+   "mots": [
+    {
+     "m": " Et",
+     "d": 369.18,
+     "f": 370.08
+    },
+    {
+     "m": " cette",
+     "d": 370.08,
+     "f": 370.32
+    },
+    {
+     "m": " transition",
+     "d": 370.32,
+     "f": 370.82
+    },
+    {
+     "m": " pourrait",
+     "d": 370.82,
+     "f": 371.08
+    },
+    {
+     "m": " représenter",
+     "d": 371.08,
+     "f": 371.74
+    }
+   ]
+  },
+  {
+   "debut": 371.74,
+   "fin": 373.58,
+   "texte": "un immense chantier technologique.",
+   "mots": [
+    {
+     "m": " un",
+     "d": 371.74,
+     "f": 372.28
+    },
+    {
+     "m": " immense",
+     "d": 372.28,
+     "f": 372.64
+    },
+    {
+     "m": " chantier",
+     "d": 372.64,
+     "f": 373.0
+    },
+    {
+     "m": " technologique.",
+     "d": 373.0,
+     "f": 373.58
+    }
+   ]
+  },
+  {
+   "debut": 374.24,
+   "fin": 376.5,
+   "texte": "Des banques, aux entreprises de télécommunication,",
+   "mots": [
+    {
+     "m": " Des",
+     "d": 374.24,
+     "f": 374.46
+    },
+    {
+     "m": " banques,",
+     "d": 374.46,
+     "f": 374.82
+    },
+    {
+     "m": " aux",
+     "d": 374.92,
+     "f": 375.06
+    },
+    {
+     "m": " entreprises",
+     "d": 375.06,
+     "f": 375.36
+    },
+    {
+     "m": " de",
+     "d": 375.36,
+     "f": 375.62
+    },
+    {
+     "m": " télécommunication,",
+     "d": 375.62,
+     "f": 376.5
+    }
+   ]
+  },
+  {
+   "debut": 376.9,
+   "fin": 378.28,
+   "texte": "en passant par les administrations",
+   "mots": [
+    {
+     "m": " en",
+     "d": 376.9,
+     "f": 376.98
+    },
+    {
+     "m": " passant",
+     "d": 376.98,
+     "f": 377.18
+    },
+    {
+     "m": " par",
+     "d": 377.18,
+     "f": 377.36
+    },
+    {
+     "m": " les",
+     "d": 377.36,
+     "f": 377.62
+    },
+    {
+     "m": " administrations",
+     "d": 377.62,
+     "f": 378.28
+    }
+   ]
+  },
+  {
+   "debut": 378.28,
+   "fin": 380.0,
+   "texte": "et les grandes plateformes numériques,",
+   "mots": [
+    {
+     "m": " et",
+     "d": 378.28,
+     "f": 378.52
+    },
+    {
+     "m": " les",
+     "d": 378.52,
+     "f": 378.8
+    },
+    {
+     "m": " grandes",
+     "d": 378.8,
+     "f": 378.98
+    },
+    {
+     "m": " plateformes",
+     "d": 378.98,
+     "f": 379.34
+    },
+    {
+     "m": " numériques,",
+     "d": 379.34,
+     "f": 380.0
+    }
+   ]
+  },
+  {
+   "debut": 380.26,
+   "fin": 381.54,
+   "texte": "de nombreux acteurs devront",
+   "mots": [
+    {
+     "m": " de",
+     "d": 380.26,
+     "f": 380.46
+    },
+    {
+     "m": " nombreux",
+     "d": 380.46,
+     "f": 380.74
+    },
+    {
+     "m": " acteurs",
+     "d": 380.74,
+     "f": 381.14
+    },
+    {
+     "m": " devront",
+     "d": 381.14,
+     "f": 381.54
+    }
+   ]
+  },
+  {
+   "debut": 381.54,
+   "fin": 383.34,
+   "texte": "progressivement adapter leurs systèmes.",
+   "mots": [
+    {
+     "m": " progressivement",
+     "d": 381.54,
+     "f": 382.38
+    },
+    {
+     "m": " adapter",
+     "d": 382.38,
+     "f": 382.7
+    },
+    {
+     "m": " leurs",
+     "d": 382.7,
+     "f": 382.96
+    },
+    {
+     "m": " systèmes.",
+     "d": 382.96,
+     "f": 383.34
+    }
+   ]
+  },
+  {
+   "debut": 383.96,
+   "fin": 385.12,
+   "texte": "Cela nécessitera du temps,",
+   "mots": [
+    {
+     "m": " Cela",
+     "d": 383.96,
+     "f": 384.12
+    },
+    {
+     "m": " nécessitera",
+     "d": 384.12,
+     "f": 384.66
+    },
+    {
+     "m": " du",
+     "d": 384.66,
+     "f": 384.9
+    },
+    {
+     "m": " temps,",
+     "d": 384.9,
+     "f": 385.12
+    }
+   ]
+  },
+  {
+   "debut": 385.5,
+   "fin": 386.24,
+   "texte": "des investissements",
+   "mots": [
+    {
+     "m": " des",
+     "d": 385.5,
+     "f": 385.7
+    },
+    {
+     "m": " investissements",
+     "d": 385.7,
+     "f": 386.24
+    }
+   ]
+  },
+  {
+   "debut": 386.24,
+   "fin": 388.2,
+   "texte": "et une coordination internationale.",
+   "mots": [
+    {
+     "m": " et",
+     "d": 386.24,
+     "f": 386.68
+    },
+    {
+     "m": " une",
+     "d": 386.68,
+     "f": 386.9
+    },
+    {
+     "m": " coordination",
+     "d": 386.9,
+     "f": 387.46
+    },
+    {
+     "m": " internationale.",
+     "d": 387.46,
+     "f": 388.2
+    }
+   ]
+  },
+  {
+   "debut": 388.62,
+   "fin": 390.16,
+   "texte": "Car l'internat ne s'arrête pas",
+   "mots": [
+    {
+     "m": " Car",
+     "d": 388.62,
+     "f": 388.84
+    },
+    {
+     "m": " l",
+     "d": 388.84,
+     "f": 389.0
+    },
+    {
+     "m": "'internat",
+     "d": 389.0,
+     "f": 389.4
+    },
+    {
+     "m": " ne",
+     "d": 389.4,
+     "f": 389.6
+    },
+    {
+     "m": " s",
+     "d": 389.6,
+     "f": 389.8
+    },
+    {
+     "m": "'arrête",
+     "d": 389.8,
+     "f": 389.98
+    },
+    {
+     "m": " pas",
+     "d": 389.98,
+     "f": 390.16
+    }
+   ]
+  },
+  {
+   "debut": 390.16,
+   "fin": 391.32,
+   "texte": "aux frontières d'un pays.",
+   "mots": [
+    {
+     "m": " aux",
+     "d": 390.16,
+     "f": 390.38
+    },
+    {
+     "m": " frontières",
+     "d": 390.38,
+     "f": 390.68
+    },
+    {
+     "m": " d",
+     "d": 390.68,
+     "f": 390.84
+    },
+    {
+     "m": "'un",
+     "d": 390.84,
+     "f": 391.0
+    },
+    {
+     "m": " pays.",
+     "d": 391.0,
+     "f": 391.32
+    }
+   ]
+  },
+  {
+   "debut": 391.98,
+   "fin": 393.86,
+   "texte": "Une transaction peut être effectuée",
+   "mots": [
+    {
+     "m": " Une",
+     "d": 391.98,
+     "f": 392.28
+    },
+    {
+     "m": " transaction",
+     "d": 392.28,
+     "f": 392.88
+    },
+    {
+     "m": " peut",
+     "d": 392.88,
+     "f": 393.18
+    },
+    {
+     "m": " être",
+     "d": 393.18,
+     "f": 393.38
+    },
+    {
+     "m": " effectuée",
+     "d": 393.38,
+     "f": 393.86
+    }
+   ]
+  },
+  {
+   "debut": 393.86,
+   "fin": 394.94,
+   "texte": "depuis Kinshasa,",
+   "mots": [
+    {
+     "m": " depuis",
+     "d": 393.86,
+     "f": 394.14
+    },
+    {
+     "m": " Kinshasa,",
+     "d": 394.14,
+     "f": 394.94
+    }
+   ]
+  },
+  {
+   "debut": 395.42,
+   "fin": 397.54,
+   "texte": "traitée par une entreprise installée en Europe",
+   "mots": [
+    {
+     "m": " traitée",
+     "d": 395.42,
+     "f": 395.62
+    },
+    {
+     "m": " par",
+     "d": 395.62,
+     "f": 395.82
+    },
+    {
+     "m": " une",
+     "d": 395.82,
+     "f": 395.96
+    },
+    {
+     "m": " entreprise",
+     "d": 395.96,
+     "f": 396.5
+    },
+    {
+     "m": " installée",
+     "d": 396.5,
+     "f": 397.06
+    },
+    {
+     "m": " en",
+     "d": 397.06,
+     "f": 397.32
+    },
+    {
+     "m": " Europe",
+     "d": 397.32,
+     "f": 397.54
+    }
+   ]
+  },
+  {
+   "debut": 397.54,
+   "fin": 399.88,
+   "texte": "et transitée par des infrastructures",
+   "mots": [
+    {
+     "m": " et",
+     "d": 397.54,
+     "f": 398.1
+    },
+    {
+     "m": " transitée",
+     "d": 398.1,
+     "f": 398.66
+    },
+    {
+     "m": " par",
+     "d": 398.66,
+     "f": 398.84
+    },
+    {
+     "m": " des",
+     "d": 398.84,
+     "f": 399.14
+    },
+    {
+     "m": " infrastructures",
+     "d": 399.14,
+     "f": 399.88
+    }
+   ]
+  },
+  {
+   "debut": 399.88,
+   "fin": 402.22,
+   "texte": "situées dans plusieurs autres régions du monde.",
+   "mots": [
+    {
+     "m": " situées",
+     "d": 399.88,
+     "f": 400.36
+    },
+    {
+     "m": " dans",
+     "d": 400.36,
+     "f": 400.72
+    },
+    {
+     "m": " plusieurs",
+     "d": 400.72,
+     "f": 401.18
+    },
+    {
+     "m": " autres",
+     "d": 401.18,
+     "f": 401.5
+    },
+    {
+     "m": " régions",
+     "d": 401.5,
+     "f": 401.78
+    },
+    {
+     "m": " du",
+     "d": 401.78,
+     "f": 401.94
+    },
+    {
+     "m": " monde.",
+     "d": 401.94,
+     "f": 402.22
+    }
+   ]
+  },
+  {
+   "debut": 402.9,
+   "fin": 404.36,
+   "texte": "La sécurité de cet ensemble",
+   "mots": [
+    {
+     "m": " La",
+     "d": 402.9,
+     "f": 403.04
+    },
+    {
+     "m": " sécurité",
+     "d": 403.04,
+     "f": 403.58
+    },
+    {
+     "m": " de",
+     "d": 403.58,
+     "f": 403.84
+    },
+    {
+     "m": " cet",
+     "d": 403.84,
+     "f": 404.04
+    },
+    {
+     "m": " ensemble",
+     "d": 404.04,
+     "f": 404.36
+    }
+   ]
+  },
+  {
+   "debut": 404.36,
+   "fin": 406.74,
+   "texte": "dépend donc de nombreux acteurs.",
+   "mots": [
+    {
+     "m": " dépend",
+     "d": 404.36,
+     "f": 404.8
+    },
+    {
+     "m": " donc",
+     "d": 404.8,
+     "f": 405.08
+    },
+    {
+     "m": " de",
+     "d": 405.08,
+     "f": 405.4
+    },
+    {
+     "m": " nombreux",
+     "d": 405.4,
+     "f": 405.76
+    },
+    {
+     "m": " acteurs.",
+     "d": 405.76,
+     "f": 406.74
+    }
+   ]
+  },
+  {
+   "debut": 407.04,
+   "fin": 408.86,
+   "texte": "Aucun pays ne peut, à lui seul,",
+   "mots": [
+    {
+     "m": " Aucun",
+     "d": 407.04,
+     "f": 407.28
+    },
+    {
+     "m": " pays",
+     "d": 407.28,
+     "f": 407.52
+    },
+    {
+     "m": " ne",
+     "d": 407.52,
+     "f": 407.86
+    },
+    {
+     "m": " peut,",
+     "d": 407.86,
+     "f": 408.06
+    },
+    {
+     "m": " à",
+     "d": 408.24,
+     "f": 408.44
+    },
+    {
+     "m": " lui",
+     "d": 408.44,
+     "f": 408.64
+    },
+    {
+     "m": " seul,",
+     "d": 408.64,
+     "f": 408.86
+    }
+   ]
+  },
+  {
+   "debut": 409.38,
+   "fin": 410.4,
+   "texte": "garantir la protection",
+   "mots": [
+    {
+     "m": " garantir",
+     "d": 409.38,
+     "f": 409.8
+    },
+    {
+     "m": " la",
+     "d": 409.8,
+     "f": 410.0
+    },
+    {
+     "m": " protection",
+     "d": 410.0,
+     "f": 410.4
+    }
+   ]
+  },
+  {
+   "debut": 410.4,
+   "fin": 411.96,
+   "texte": "de l'ensemble du réseau mondial.",
+   "mots": [
+    {
+     "m": " de",
+     "d": 410.4,
+     "f": 410.58
+    },
+    {
+     "m": " l",
+     "d": 410.58,
+     "f": 410.68
+    },
+    {
+     "m": "'ensemble",
+     "d": 410.68,
+     "f": 411.08
+    },
+    {
+     "m": " du",
+     "d": 411.08,
+     "f": 411.3
+    },
+    {
+     "m": " réseau",
+     "d": 411.3,
+     "f": 411.52
+    },
+    {
+     "m": " mondial.",
+     "d": 411.52,
+     "f": 411.96
+    }
+   ]
+  },
+  {
+   "debut": 412.6,
+   "fin": 413.86,
+   "texte": "Cette situation pose également",
+   "mots": [
+    {
+     "m": " Cette",
+     "d": 412.6,
+     "f": 412.78
+    },
+    {
+     "m": " situation",
+     "d": 412.78,
+     "f": 413.28
+    },
+    {
+     "m": " pose",
+     "d": 413.28,
+     "f": 413.54
+    },
+    {
+     "m": " également",
+     "d": 413.54,
+     "f": 413.86
+    }
+   ]
+  },
+  {
+   "debut": 413.86,
+   "fin": 415.06,
+   "texte": "une question stratégique.",
+   "mots": [
+    {
+     "m": " une",
+     "d": 413.86,
+     "f": 414.0
+    },
+    {
+     "m": " question",
+     "d": 414.0,
+     "f": 414.44
+    },
+    {
+     "m": " stratégique.",
+     "d": 414.44,
+     "f": 415.06
+    }
+   ]
+  },
+  {
+   "debut": 415.58,
+   "fin": 417.2,
+   "texte": "Qui maîtrisera les technologies",
+   "mots": [
+    {
+     "m": " Qui",
+     "d": 415.58,
+     "f": 415.8
+    },
+    {
+     "m": " maîtrisera",
+     "d": 415.8,
+     "f": 416.44
+    },
+    {
+     "m": " les",
+     "d": 416.44,
+     "f": 416.7
+    },
+    {
+     "m": " technologies",
+     "d": 416.7,
+     "f": 417.2
+    }
+   ]
+  },
+  {
+   "debut": 417.2,
+   "fin": 419.64,
+   "texte": "capables de protéger ou de fragiliser",
+   "mots": [
+    {
+     "m": " capables",
+     "d": 417.2,
+     "f": 417.8
+    },
+    {
+     "m": " de",
+     "d": 417.8,
+     "f": 418.18
+    },
+    {
+     "m": " protéger",
+     "d": 418.18,
+     "f": 418.58
+    },
+    {
+     "m": " ou",
+     "d": 418.58,
+     "f": 418.94
+    },
+    {
+     "m": " de",
+     "d": 418.94,
+     "f": 419.18
+    },
+    {
+     "m": " fragiliser",
+     "d": 419.18,
+     "f": 419.64
+    }
+   ]
+  },
+  {
+   "debut": 419.64,
+   "fin": 421.94,
+   "texte": "les infrastructures numériques de demain ?",
+   "mots": [
+    {
+     "m": " les",
+     "d": 419.64,
+     "f": 419.92
+    },
+    {
+     "m": " infrastructures",
+     "d": 419.92,
+     "f": 420.5
+    },
+    {
+     "m": " numériques",
+     "d": 420.5,
+     "f": 420.9
+    },
+    {
+     "m": " de",
+     "d": 420.9,
+     "f": 421.06
+    },
+    {
+     "m": " demain",
+     "d": 421.06,
+     "f": 421.18
+    },
+    {
+     "m": " ?",
+     "d": 421.18,
+     "f": 421.94
+    }
+   ]
+  },
+  {
+   "debut": 421.94,
+   "fin": 423.96,
+   "texte": "Les grandes puissances investissent déjà",
+   "mots": [
+    {
+     "m": " Les",
+     "d": 421.94,
+     "f": 422.22
+    },
+    {
+     "m": " grandes",
+     "d": 422.22,
+     "f": 422.44
+    },
+    {
+     "m": " puissances",
+     "d": 422.44,
+     "f": 422.9
+    },
+    {
+     "m": " investissent",
+     "d": 422.9,
+     "f": 423.4
+    },
+    {
+     "m": " déjà",
+     "d": 423.4,
+     "f": 423.96
+    }
+   ]
+  },
+  {
+   "debut": 423.96,
+   "fin": 425.92,
+   "texte": "massivement dans l'intelligence artificielle.",
+   "mots": [
+    {
+     "m": " massivement",
+     "d": 423.96,
+     "f": 424.56
+    },
+    {
+     "m": " dans",
+     "d": 424.56,
+     "f": 424.74
+    },
+    {
+     "m": " l",
+     "d": 424.74,
+     "f": 424.86
+    },
+    {
+     "m": "'intelligence",
+     "d": 424.86,
+     "f": 425.3
+    },
+    {
+     "m": " artificielle.",
+     "d": 425.3,
+     "f": 425.92
+    }
+   ]
+  },
+  {
+   "debut": 425.92,
+   "fin": 427.38,
+   "texte": "Les semi-conducteurs,",
+   "mots": [
+    {
+     "m": " Les",
+     "d": 425.92,
+     "f": 426.46
+    },
+    {
+     "m": " semi",
+     "d": 426.46,
+     "f": 426.8
+    },
+    {
+     "m": "-conducteurs,",
+     "d": 426.8,
+     "f": 427.38
+    }
+   ]
+  },
+  {
+   "debut": 427.58,
+   "fin": 428.88,
+   "texte": "les infrastructures informatiques",
+   "mots": [
+    {
+     "m": " les",
+     "d": 427.58,
+     "f": 427.82
+    },
+    {
+     "m": " infrastructures",
+     "d": 427.82,
+     "f": 428.32
+    },
+    {
+     "m": " informatiques",
+     "d": 428.32,
+     "f": 428.88
+    }
+   ]
+  },
+  {
+   "debut": 428.88,
+   "fin": 429.92,
+   "texte": "et la cybersécurité.",
+   "mots": [
+    {
+     "m": " et",
+     "d": 428.88,
+     "f": 429.0
+    },
+    {
+     "m": " la",
+     "d": 429.0,
+     "f": 429.16
+    },
+    {
+     "m": " cybersécurité.",
+     "d": 429.16,
+     "f": 429.92
+    }
+   ]
+  },
+  {
+   "debut": 430.58,
+   "fin": 431.96,
+   "texte": "La maîtrise de ces technologies",
+   "mots": [
+    {
+     "m": " La",
+     "d": 430.58,
+     "f": 430.74
+    },
+    {
+     "m": " maîtrise",
+     "d": 430.74,
+     "f": 431.18
+    },
+    {
+     "m": " de",
+     "d": 431.18,
+     "f": 431.4
+    },
+    {
+     "m": " ces",
+     "d": 431.4,
+     "f": 431.54
+    },
+    {
+     "m": " technologies",
+     "d": 431.54,
+     "f": 431.96
+    }
+   ]
+  },
+  {
+   "debut": 431.96,
+   "fin": 434.2,
+   "texte": "devient progressivement un enjeu économique,",
+   "mots": [
+    {
+     "m": " devient",
+     "d": 431.96,
+     "f": 432.34
+    },
+    {
+     "m": " progressivement",
+     "d": 432.34,
+     "f": 433.14
+    },
+    {
+     "m": " un",
+     "d": 433.14,
+     "f": 433.36
+    },
+    {
+     "m": " enjeu",
+     "d": 433.36,
+     "f": 433.66
+    },
+    {
+     "m": " économique,",
+     "d": 433.66,
+     "f": 434.2
+    }
+   ]
+  },
+  {
+   "debut": 434.6,
+   "fin": 436.06,
+   "texte": "scientifique et géopolitique.",
+   "mots": [
+    {
+     "m": " scientifique",
+     "d": 434.6,
+     "f": 435.08
+    },
+    {
+     "m": " et",
+     "d": 435.08,
+     "f": 435.3
+    },
+    {
+     "m": " géopolitique.",
+     "d": 435.3,
+     "f": 436.06
+    }
+   ]
+  },
+  {
+   "debut": 436.64,
+   "fin": 438.06,
+   "texte": "Les États-Unis, la Chine",
+   "mots": [
+    {
+     "m": " Les",
+     "d": 436.64,
+     "f": 436.8
+    },
+    {
+     "m": " États",
+     "d": 436.8,
+     "f": 437.08
+    },
+    {
+     "m": "-Unis,",
+     "d": 437.08,
+     "f": 437.38
+    },
+    {
+     "m": " la",
+     "d": 437.58,
+     "f": 437.84
+    },
+    {
+     "m": " Chine",
+     "d": 437.84,
+     "f": 438.06
+    }
+   ]
+  },
+  {
+   "debut": 438.06,
+   "fin": 439.8,
+   "texte": "et les grandes puissances technologiques",
+   "mots": [
+    {
+     "m": " et",
+     "d": 438.06,
+     "f": 438.2
+    },
+    {
+     "m": " les",
+     "d": 438.2,
+     "f": 438.38
+    },
+    {
+     "m": " grandes",
+     "d": 438.38,
+     "f": 438.6
+    },
+    {
+     "m": " puissances",
+     "d": 438.6,
+     "f": 438.96
+    },
+    {
+     "m": " technologiques",
+     "d": 438.96,
+     "f": 439.8
+    }
+   ]
+  },
+  {
+   "debut": 439.8,
+   "fin": 441.62,
+   "texte": "ont tous intérêt à ne pas dépendre",
+   "mots": [
+    {
+     "m": " ont",
+     "d": 439.8,
+     "f": 440.1
+    },
+    {
+     "m": " tous",
+     "d": 440.1,
+     "f": 440.3
+    },
+    {
+     "m": " intérêt",
+     "d": 440.3,
+     "f": 440.66
+    },
+    {
+     "m": " à",
+     "d": 440.66,
+     "f": 440.82
+    },
+    {
+     "m": " ne",
+     "d": 440.82,
+     "f": 441.02
+    },
+    {
+     "m": " pas",
+     "d": 441.02,
+     "f": 441.2
+    },
+    {
+     "m": " dépendre",
+     "d": 441.2,
+     "f": 441.62
+    }
+   ]
+  },
+  {
+   "debut": 441.62,
+   "fin": 443.34,
+   "texte": "entièrement des capacités de leurs concurrents",
+   "mots": [
+    {
+     "m": " entièrement",
+     "d": 441.62,
+     "f": 441.98
+    },
+    {
+     "m": " des",
+     "d": 441.98,
+     "f": 442.18
+    },
+    {
+     "m": " capacités",
+     "d": 442.18,
+     "f": 442.62
+    },
+    {
+     "m": " de",
+     "d": 442.62,
+     "f": 442.78
+    },
+    {
+     "m": " leurs",
+     "d": 442.78,
+     "f": 442.98
+    },
+    {
+     "m": " concurrents",
+     "d": 442.98,
+     "f": 443.34
+    }
+   ]
+  },
+  {
+   "debut": 443.34,
+   "fin": 444.22,
+   "texte": "dans ces domaines.",
+   "mots": [
+    {
+     "m": " dans",
+     "d": 443.34,
+     "f": 443.48
+    },
+    {
+     "m": " ces",
+     "d": 443.48,
+     "f": 443.62
+    },
+    {
+     "m": " domaines.",
+     "d": 443.62,
+     "f": 444.22
+    }
+   ]
+  },
+  {
+   "debut": 444.56,
+   "fin": 446.26,
+   "texte": "La sécurité numérique devient ainsi",
+   "mots": [
+    {
+     "m": " La",
+     "d": 444.56,
+     "f": 444.82
+    },
+    {
+     "m": " sécurité",
+     "d": 444.82,
+     "f": 445.18
+    },
+    {
+     "m": " numérique",
+     "d": 445.18,
+     "f": 445.6
+    },
+    {
+     "m": " devient",
+     "d": 445.6,
+     "f": 445.94
+    },
+    {
+     "m": " ainsi",
+     "d": 445.94,
+     "f": 446.26
+    }
+   ]
+  },
+  {
+   "debut": 446.26,
+   "fin": 447.74,
+   "texte": "une question de souveraineté.",
+   "mots": [
+    {
+     "m": " une",
+     "d": 446.26,
+     "f": 446.42
+    },
+    {
+     "m": " question",
+     "d": 446.42,
+     "f": 446.76
+    },
+    {
+     "m": " de",
+     "d": 446.76,
+     "f": 447.18
+    },
+    {
+     "m": " souveraineté.",
+     "d": 447.18,
+     "f": 447.74
+    }
+   ]
+  },
+  {
+   "debut": 448.38,
+   "fin": 449.88,
+   "texte": "Et les pays qui ne disposent pas",
+   "mots": [
+    {
+     "m": " Et",
+     "d": 448.38,
+     "f": 448.52
+    },
+    {
+     "m": " les",
+     "d": 448.52,
+     "f": 448.64
+    },
+    {
+     "m": " pays",
+     "d": 448.64,
+     "f": 448.8
+    },
+    {
+     "m": " qui",
+     "d": 448.8,
+     "f": 449.02
+    },
+    {
+     "m": " ne",
+     "d": 449.02,
+     "f": 449.28
+    },
+    {
+     "m": " disposent",
+     "d": 449.28,
+     "f": 449.7
+    },
+    {
+     "m": " pas",
+     "d": 449.7,
+     "f": 449.88
+    }
+   ]
+  },
+  {
+   "debut": 449.88,
+   "fin": 451.24,
+   "texte": "de suffisamment de compétences",
+   "mots": [
+    {
+     "m": " de",
+     "d": 449.88,
+     "f": 450.1
+    },
+    {
+     "m": " suffisamment",
+     "d": 450.1,
+     "f": 450.48
+    },
+    {
+     "m": " de",
+     "d": 450.48,
+     "f": 450.76
+    },
+    {
+     "m": " compétences",
+     "d": 450.76,
+     "f": 451.24
+    }
+   ]
+  },
+  {
+   "debut": 451.24,
+   "fin": 452.42,
+   "texte": "ou d'infrastructures",
+   "mots": [
+    {
+     "m": " ou",
+     "d": 451.24,
+     "f": 451.4
+    },
+    {
+     "m": " d",
+     "d": 451.4,
+     "f": 451.5
+    },
+    {
+     "m": "'infrastructures",
+     "d": 451.5,
+     "f": 452.42
+    }
+   ]
+  },
+  {
+   "debut": 452.42,
+   "fin": 453.9,
+   "texte": "pourraient se retrouver davantage",
+   "mots": [
+    {
+     "m": " pourraient",
+     "d": 452.42,
+     "f": 452.8
+    },
+    {
+     "m": " se",
+     "d": 452.8,
+     "f": 452.98
+    },
+    {
+     "m": " retrouver",
+     "d": 452.98,
+     "f": 453.26
+    },
+    {
+     "m": " davantage",
+     "d": 453.26,
+     "f": 453.9
+    }
+   ]
+  },
+  {
+   "debut": 453.9,
+   "fin": 455.86,
+   "texte": "dépendant des technologies développées ailleurs.",
+   "mots": [
+    {
+     "m": " dépendant",
+     "d": 453.9,
+     "f": 454.34
+    },
+    {
+     "m": " des",
+     "d": 454.34,
+     "f": 454.48
+    },
+    {
+     "m": " technologies",
+     "d": 454.48,
+     "f": 455.0
+    },
+    {
+     "m": " développées",
+     "d": 455.0,
+     "f": 455.48
+    },
+    {
+     "m": " ailleurs.",
+     "d": 455.48,
+     "f": 455.86
+    }
+   ]
+  },
+  {
+   "debut": 456.5,
+   "fin": 457.42,
+   "texte": "Pour les pays africains,",
+   "mots": [
+    {
+     "m": " Pour",
+     "d": 456.5,
+     "f": 456.64
+    },
+    {
+     "m": " les",
+     "d": 456.64,
+     "f": 456.78
+    },
+    {
+     "m": " pays",
+     "d": 456.78,
+     "f": 456.94
+    },
+    {
+     "m": " africains,",
+     "d": 456.94,
+     "f": 457.42
+    }
+   ]
+  },
+  {
+   "debut": 457.6,
+   "fin": 458.76,
+   "texte": "cette évolution mérite également",
+   "mots": [
+    {
+     "m": " cette",
+     "d": 457.6,
+     "f": 457.68
+    },
+    {
+     "m": " évolution",
+     "d": 457.68,
+     "f": 458.1
+    },
+    {
+     "m": " mérite",
+     "d": 458.1,
+     "f": 458.44
+    },
+    {
+     "m": " également",
+     "d": 458.44,
+     "f": 458.76
+    }
+   ]
+  },
+  {
+   "debut": 458.76,
+   "fin": 460.46,
+   "texte": "une attention particulière.",
+   "mots": [
+    {
+     "m": " une",
+     "d": 458.76,
+     "f": 458.92
+    },
+    {
+     "m": " attention",
+     "d": 458.92,
+     "f": 459.32
+    },
+    {
+     "m": " particulière.",
+     "d": 459.32,
+     "f": 460.46
+    }
+   ]
+  },
+  {
+   "debut": 460.78,
+   "fin": 462.0,
+   "texte": "Les services bancaires mobiles,",
+   "mots": [
+    {
+     "m": " Les",
+     "d": 460.78,
+     "f": 460.98
+    },
+    {
+     "m": " services",
+     "d": 460.98,
+     "f": 461.28
+    },
+    {
+     "m": " bancaires",
+     "d": 461.28,
+     "f": 461.6
+    },
+    {
+     "m": " mobiles,",
+     "d": 461.6,
+     "f": 462.0
+    }
+   ]
+  },
+  {
+   "debut": 462.3,
+   "fin": 463.36,
+   "texte": "les plateformes de paiement,",
+   "mots": [
+    {
+     "m": " les",
+     "d": 462.3,
+     "f": 462.46
+    },
+    {
+     "m": " plateformes",
+     "d": 462.46,
+     "f": 462.84
+    },
+    {
+     "m": " de",
+     "d": 462.84,
+     "f": 463.04
+    },
+    {
+     "m": " paiement,",
+     "d": 463.04,
+     "f": 463.36
+    }
+   ]
+  },
+  {
+   "debut": 463.64,
+   "fin": 464.48,
+   "texte": "les télécommunications",
+   "mots": [
+    {
+     "m": " les",
+     "d": 463.64,
+     "f": 463.72
+    },
+    {
+     "m": " télécommunications",
+     "d": 463.72,
+     "f": 464.48
+    }
+   ]
+  },
+  {
+   "debut": 464.48,
+   "fin": 466.16,
+   "texte": "et les services publics numériques",
+   "mots": [
+    {
+     "m": " et",
+     "d": 464.48,
+     "f": 464.64
+    },
+    {
+     "m": " les",
+     "d": 464.64,
+     "f": 464.8
+    },
+    {
+     "m": " services",
+     "d": 464.8,
+     "f": 465.1
+    },
+    {
+     "m": " publics",
+     "d": 465.1,
+     "f": 465.54
+    },
+    {
+     "m": " numériques",
+     "d": 465.54,
+     "f": 466.16
+    }
+   ]
+  },
+  {
+   "debut": 466.16,
+   "fin": 467.6,
+   "texte": "prennent une place croissante",
+   "mots": [
+    {
+     "m": " prennent",
+     "d": 466.16,
+     "f": 466.46
+    },
+    {
+     "m": " une",
+     "d": 466.46,
+     "f": 466.72
+    },
+    {
+     "m": " place",
+     "d": 466.72,
+     "f": 466.98
+    },
+    {
+     "m": " croissante",
+     "d": 466.98,
+     "f": 467.6
+    }
+   ]
+  },
+  {
+   "debut": 467.6,
+   "fin": 468.76,
+   "texte": "dans les économies africaines.",
+   "mots": [
+    {
+     "m": " dans",
+     "d": 467.6,
+     "f": 467.78
+    },
+    {
+     "m": " les",
+     "d": 467.78,
+     "f": 467.94
+    },
+    {
+     "m": " économies",
+     "d": 467.94,
+     "f": 468.28
+    },
+    {
+     "m": " africaines.",
+     "d": 468.28,
+     "f": 468.76
+    }
+   ]
+  },
+  {
+   "debut": 469.34,
+   "fin": 471.18,
+   "texte": "À mesure que ces services se développent,",
+   "mots": [
+    {
+     "m": " À",
+     "d": 469.34,
+     "f": 469.44
+    },
+    {
+     "m": " mesure",
+     "d": 469.44,
+     "f": 469.74
+    },
+    {
+     "m": " que",
+     "d": 469.74,
+     "f": 469.94
+    },
+    {
+     "m": " ces",
+     "d": 469.94,
+     "f": 470.12
+    },
+    {
+     "m": " services",
+     "d": 470.12,
+     "f": 470.46
+    },
+    {
+     "m": " se",
+     "d": 470.46,
+     "f": 470.76
+    },
+    {
+     "m": " développent,",
+     "d": 470.76,
+     "f": 471.18
+    }
+   ]
+  },
+  {
+   "debut": 471.38,
+   "fin": 473.12,
+   "texte": "leur sécurité devient essentielle.",
+   "mots": [
+    {
+     "m": " leur",
+     "d": 471.38,
+     "f": 471.52
+    },
+    {
+     "m": " sécurité",
+     "d": 471.52,
+     "f": 472.0
+    },
+    {
+     "m": " devient",
+     "d": 472.0,
+     "f": 472.38
+    },
+    {
+     "m": " essentielle.",
+     "d": 472.38,
+     "f": 473.12
+    }
+   ]
+  },
+  {
+   "debut": 473.64,
+   "fin": 474.8,
+   "texte": "La transformation numérique",
+   "mots": [
+    {
+     "m": " La",
+     "d": 473.64,
+     "f": 473.9
+    },
+    {
+     "m": " transformation",
+     "d": 473.9,
+     "f": 474.42
+    },
+    {
+     "m": " numérique",
+     "d": 474.42,
+     "f": 474.8
+    }
+   ]
+  },
+  {
+   "debut": 474.8,
+   "fin": 476.28,
+   "texte": "ne consiste donc pas seulement",
+   "mots": [
+    {
+     "m": " ne",
+     "d": 474.8,
+     "f": 475.06
+    },
+    {
+     "m": " consiste",
+     "d": 475.06,
+     "f": 475.36
+    },
+    {
+     "m": " donc",
+     "d": 475.36,
+     "f": 475.64
+    },
+    {
+     "m": " pas",
+     "d": 475.64,
+     "f": 475.94
+    },
+    {
+     "m": " seulement",
+     "d": 475.94,
+     "f": 476.28
+    }
+   ]
+  },
+  {
+   "debut": 476.28,
+   "fin": 477.74,
+   "texte": "à connecter davantage de personnes",
+   "mots": [
+    {
+     "m": " à",
+     "d": 476.28,
+     "f": 476.56
+    },
+    {
+     "m": " connecter",
+     "d": 476.56,
+     "f": 476.82
+    },
+    {
+     "m": " davantage",
+     "d": 476.82,
+     "f": 477.28
+    },
+    {
+     "m": " de",
+     "d": 477.28,
+     "f": 477.52
+    },
+    {
+     "m": " personnes",
+     "d": 477.52,
+     "f": 477.74
+    }
+   ]
+  },
+  {
+   "debut": 477.74,
+   "fin": 478.26,
+   "texte": "à Internet.",
+   "mots": [
+    {
+     "m": " à",
+     "d": 477.74,
+     "f": 477.94
+    },
+    {
+     "m": " Internet.",
+     "d": 477.94,
+     "f": 478.26
+    }
+   ]
+  },
+  {
+   "debut": 478.86,
+   "fin": 480.16,
+   "texte": "Elle consiste aussi à construire",
+   "mots": [
+    {
+     "m": " Elle",
+     "d": 478.86,
+     "f": 479.06
+    },
+    {
+     "m": " consiste",
+     "d": 479.06,
+     "f": 479.3
+    },
+    {
+     "m": " aussi",
+     "d": 479.3,
+     "f": 479.56
+    },
+    {
+     "m": " à",
+     "d": 479.56,
+     "f": 479.8
+    },
+    {
+     "m": " construire",
+     "d": 479.8,
+     "f": 480.16
+    }
+   ]
+  },
+  {
+   "debut": 480.16,
+   "fin": 481.9,
+   "texte": "des systèmes capables de protéger",
+   "mots": [
+    {
+     "m": " des",
+     "d": 480.16,
+     "f": 480.46
+    },
+    {
+     "m": " systèmes",
+     "d": 480.46,
+     "f": 480.7
+    },
+    {
+     "m": " capables",
+     "d": 480.7,
+     "f": 481.1
+    },
+    {
+     "m": " de",
+     "d": 481.1,
+     "f": 481.52
+    },
+    {
+     "m": " protéger",
+     "d": 481.52,
+     "f": 481.9
+    }
+   ]
+  },
+  {
+   "debut": 481.9,
+   "fin": 483.4,
+   "texte": "leurs données, leurs transactions",
+   "mots": [
+    {
+     "m": " leurs",
+     "d": 481.9,
+     "f": 482.1
+    },
+    {
+     "m": " données,",
+     "d": 482.1,
+     "f": 482.3
+    },
+    {
+     "m": " leurs",
+     "d": 482.72,
+     "f": 482.9
+    },
+    {
+     "m": " transactions",
+     "d": 482.9,
+     "f": 483.4
+    }
+   ]
+  },
+  {
+   "debut": 483.4,
+   "fin": 484.5,
+   "texte": "et leur confiance.",
+   "mots": [
+    {
+     "m": " et",
+     "d": 483.4,
+     "f": 483.86
+    },
+    {
+     "m": " leur",
+     "d": 483.86,
+     "f": 484.0
+    },
+    {
+     "m": " confiance.",
+     "d": 484.0,
+     "f": 484.5
+    }
+   ]
+  },
+  {
+   "debut": 485.08,
+   "fin": 486.04,
+   "texte": "Pendant ce temps,",
+   "mots": [
+    {
+     "m": " Pendant",
+     "d": 485.08,
+     "f": 485.38
+    },
+    {
+     "m": " ce",
+     "d": 485.38,
+     "f": 485.54
+    },
+    {
+     "m": " temps,",
+     "d": 485.54,
+     "f": 486.04
+    }
+   ]
+  },
+  {
+   "debut": 486.32,
+   "fin": 487.96,
+   "texte": "une autre conséquence de ces inquiétudes",
+   "mots": [
+    {
+     "m": " une",
+     "d": 486.32,
+     "f": 486.38
+    },
+    {
+     "m": " autre",
+     "d": 486.38,
+     "f": 486.68
+    },
+    {
+     "m": " conséquence",
+     "d": 486.68,
+     "f": 487.14
+    },
+    {
+     "m": " de",
+     "d": 487.14,
+     "f": 487.32
+    },
+    {
+     "m": " ces",
+     "d": 487.32,
+     "f": 487.46
+    },
+    {
+     "m": " inquiétudes",
+     "d": 487.46,
+     "f": 487.96
+    }
+   ]
+  },
+  {
+   "debut": 487.96,
+   "fin": 489.82,
+   "texte": "est apparue sur les marchés financiers.",
+   "mots": [
+    {
+     "m": " est",
+     "d": 487.96,
+     "f": 488.24
+    },
+    {
+     "m": " apparue",
+     "d": 488.24,
+     "f": 488.54
+    },
+    {
+     "m": " sur",
+     "d": 488.54,
+     "f": 488.7
+    },
+    {
+     "m": " les",
+     "d": 488.7,
+     "f": 488.88
+    },
+    {
+     "m": " marchés",
+     "d": 488.88,
+     "f": 489.1
+    },
+    {
+     "m": " financiers.",
+     "d": 489.1,
+     "f": 489.82
+    }
+   ]
+  },
+  {
+   "debut": 490.2,
+   "fin": 492.14,
+   "texte": "Le bitcoin et d'autres crypto-monnaies",
+   "mots": [
+    {
+     "m": " Le",
+     "d": 490.2,
+     "f": 490.36
+    },
+    {
+     "m": " bitcoin",
+     "d": 490.36,
+     "f": 490.84
+    },
+    {
+     "m": " et",
+     "d": 490.84,
+     "f": 491.2
+    },
+    {
+     "m": " d",
+     "d": 491.2,
+     "f": 491.4
+    },
+    {
+     "m": "'autres",
+     "d": 491.4,
+     "f": 491.56
+    },
+    {
+     "m": " crypto",
+     "d": 491.56,
+     "f": 491.88
+    },
+    {
+     "m": "-monnaies",
+     "d": 491.88,
+     "f": 492.14
+    }
+   ]
+  },
+  {
+   "debut": 492.14,
+   "fin": 494.0,
+   "texte": "ont subi une forte pression",
+   "mots": [
+    {
+     "m": " ont",
+     "d": 492.14,
+     "f": 492.38
+    },
+    {
+     "m": " subi",
+     "d": 492.38,
+     "f": 492.72
+    },
+    {
+     "m": " une",
+     "d": 492.72,
+     "f": 493.2
+    },
+    {
+     "m": " forte",
+     "d": 493.2,
+     "f": 493.44
+    },
+    {
+     "m": " pression",
+     "d": 493.44,
+     "f": 494.0
+    }
+   ]
+  },
+  {
+   "debut": 494.0,
+   "fin": 495.16,
+   "texte": "au début du mois de décembre,",
+   "mots": [
+    {
+     "m": " au",
+     "d": 494.0,
+     "f": 494.2
+    },
+    {
+     "m": " début",
+     "d": 494.2,
+     "f": 494.32
+    },
+    {
+     "m": " du",
+     "d": 494.32,
+     "f": 494.48
+    },
+    {
+     "m": " mois",
+     "d": 494.48,
+     "f": 494.58
+    },
+    {
+     "m": " de",
+     "d": 494.58,
+     "f": 494.78
+    },
+    {
+     "m": " décembre,",
+     "d": 494.78,
+     "f": 495.16
+    }
+   ]
+  },
+  {
+   "debut": 495.48,
+   "fin": 497.04,
+   "texte": "dans un contexte de préoccupation",
+   "mots": [
+    {
+     "m": " dans",
+     "d": 495.48,
+     "f": 495.56
+    },
+    {
+     "m": " un",
+     "d": 495.56,
+     "f": 495.78
+    },
+    {
+     "m": " contexte",
+     "d": 495.78,
+     "f": 496.22
+    },
+    {
+     "m": " de",
+     "d": 496.22,
+     "f": 496.42
+    },
+    {
+     "m": " préoccupation",
+     "d": 496.42,
+     "f": 497.04
+    }
+   ]
+  },
+  {
+   "debut": 497.04,
+   "fin": 498.98,
+   "texte": "concernant la sécurité cryptographique",
+   "mots": [
+    {
+     "m": " concernant",
+     "d": 497.04,
+     "f": 497.52
+    },
+    {
+     "m": " la",
+     "d": 497.52,
+     "f": 497.84
+    },
+    {
+     "m": " sécurité",
+     "d": 497.84,
+     "f": 498.16
+    },
+    {
+     "m": " cryptographique",
+     "d": 498.16,
+     "f": 498.98
+    }
+   ]
+  },
+  {
+   "debut": 498.98,
+   "fin": 500.56,
+   "texte": "et les capacités futures",
+   "mots": [
+    {
+     "m": " et",
+     "d": 498.98,
+     "f": 499.3
+    },
+    {
+     "m": " les",
+     "d": 499.3,
+     "f": 499.56
+    },
+    {
+     "m": " capacités",
+     "d": 499.56,
+     "f": 500.08
+    },
+    {
+     "m": " futures",
+     "d": 500.08,
+     "f": 500.56
+    }
+   ]
+  },
+  {
+   "debut": 500.56,
+   "fin": 501.88,
+   "texte": "de l'intelligence artificielle.",
+   "mots": [
+    {
+     "m": " de",
+     "d": 500.56,
+     "f": 500.76
+    },
+    {
+     "m": " l",
+     "d": 500.76,
+     "f": 500.84
+    },
+    {
+     "m": "'intelligence",
+     "d": 500.84,
+     "f": 501.24
+    },
+    {
+     "m": " artificielle.",
+     "d": 501.24,
+     "f": 501.88
+    }
+   ]
+  },
+  {
+   "debut": 502.68,
+   "fin": 504.32,
+   "texte": "Certains investisseurs se sont interrogés",
+   "mots": [
+    {
+     "m": " Certains",
+     "d": 502.68,
+     "f": 503.0
+    },
+    {
+     "m": " investisseurs",
+     "d": 503.0,
+     "f": 503.5
+    },
+    {
+     "m": " se",
+     "d": 503.5,
+     "f": 503.68
+    },
+    {
+     "m": " sont",
+     "d": 503.68,
+     "f": 503.9
+    },
+    {
+     "m": " interrogés",
+     "d": 503.9,
+     "f": 504.32
+    }
+   ]
+  },
+  {
+   "debut": 504.32,
+   "fin": 506.04,
+   "texte": "sur la résistance à long terme",
+   "mots": [
+    {
+     "m": " sur",
+     "d": 504.32,
+     "f": 504.52
+    },
+    {
+     "m": " la",
+     "d": 504.52,
+     "f": 504.7
+    },
+    {
+     "m": " résistance",
+     "d": 504.7,
+     "f": 505.22
+    },
+    {
+     "m": " à",
+     "d": 505.22,
+     "f": 505.52
+    },
+    {
+     "m": " long",
+     "d": 505.52,
+     "f": 505.74
+    },
+    {
+     "m": " terme",
+     "d": 505.74,
+     "f": 506.04
+    }
+   ]
+  },
+  {
+   "debut": 506.04,
+   "fin": 507.18,
+   "texte": "de certaines technologies",
+   "mots": [
+    {
+     "m": " de",
+     "d": 506.04,
+     "f": 506.36
+    },
+    {
+     "m": " certaines",
+     "d": 506.36,
+     "f": 506.6
+    },
+    {
+     "m": " technologies",
+     "d": 506.6,
+     "f": 507.18
+    }
+   ]
+  },
+  {
+   "debut": 507.18,
+   "fin": 509.04,
+   "texte": "utilisées dans les crypto-monnaies.",
+   "mots": [
+    {
+     "m": " utilisées",
+     "d": 507.18,
+     "f": 507.96
+    },
+    {
+     "m": " dans",
+     "d": 507.96,
+     "f": 508.16
+    },
+    {
+     "m": " les",
+     "d": 508.16,
+     "f": 508.32
+    },
+    {
+     "m": " crypto",
+     "d": 508.32,
+     "f": 508.56
+    },
+    {
+     "m": "-monnaies.",
+     "d": 508.56,
+     "f": 509.04
+    }
+   ]
+  },
+  {
+   "debut": 509.66,
+   "fin": 510.7,
+   "texte": "Mais il faut rester prudent.",
+   "mots": [
+    {
+     "m": " Mais",
+     "d": 509.66,
+     "f": 509.94
+    },
+    {
+     "m": " il",
+     "d": 509.94,
+     "f": 510.18
+    },
+    {
+     "m": " faut",
+     "d": 510.18,
+     "f": 510.24
+    },
+    {
+     "m": " rester",
+     "d": 510.24,
+     "f": 510.48
+    },
+    {
+     "m": " prudent.",
+     "d": 510.48,
+     "f": 510.7
+    }
+   ]
+  },
+  {
+   "debut": 511.18,
+   "fin": 512.16,
+   "texte": "Les mouvements du bitcoin",
+   "mots": [
+    {
+     "m": " Les",
+     "d": 511.18,
+     "f": 511.36
+    },
+    {
+     "m": " mouvements",
+     "d": 511.36,
+     "f": 511.66
+    },
+    {
+     "m": " du",
+     "d": 511.66,
+     "f": 511.78
+    },
+    {
+     "m": " bitcoin",
+     "d": 511.78,
+     "f": 512.16
+    }
+   ]
+  },
+  {
+   "debut": 512.16,
+   "fin": 513.62,
+   "texte": "ne peuvent pas être expliqués",
+   "mots": [
+    {
+     "m": " ne",
+     "d": 512.16,
+     "f": 512.54
+    },
+    {
+     "m": " peuvent",
+     "d": 512.54,
+     "f": 512.74
+    },
+    {
+     "m": " pas",
+     "d": 512.74,
+     "f": 513.02
+    },
+    {
+     "m": " être",
+     "d": 513.02,
+     "f": 513.22
+    },
+    {
+     "m": " expliqués",
+     "d": 513.22,
+     "f": 513.62
+    }
+   ]
+  },
+  {
+   "debut": 513.62,
+   "fin": 514.74,
+   "texte": "par une seule annonce.",
+   "mots": [
+    {
+     "m": " par",
+     "d": 513.62,
+     "f": 513.82
+    },
+    {
+     "m": " une",
+     "d": 513.82,
+     "f": 514.04
+    },
+    {
+     "m": " seule",
+     "d": 514.04,
+     "f": 514.16
+    },
+    {
+     "m": " annonce.",
+     "d": 514.16,
+     "f": 514.74
+    }
+   ]
+  },
+  {
+   "debut": 515.02,
+   "fin": 516.0,
+   "texte": "Les marchés des crypto-monnaies",
+   "mots": [
+    {
+     "m": " Les",
+     "d": 515.02,
+     "f": 515.18
+    },
+    {
+     "m": " marchés",
+     "d": 515.18,
+     "f": 515.42
+    },
+    {
+     "m": " des",
+     "d": 515.42,
+     "f": 515.64
+    },
+    {
+     "m": " crypto",
+     "d": 515.64,
+     "f": 515.84
+    },
+    {
+     "m": "-monnaies",
+     "d": 515.84,
+     "f": 516.0
+    }
+   ]
+  },
+  {
+   "debut": 516.0,
+   "fin": 518.3,
+   "texte": "sont influencés par de nombreux facteurs,",
+   "mots": [
+    {
+     "m": " sont",
+     "d": 516.0,
+     "f": 516.28
+    },
+    {
+     "m": " influencés",
+     "d": 516.28,
+     "f": 516.7
+    },
+    {
+     "m": " par",
+     "d": 516.7,
+     "f": 516.92
+    },
+    {
+     "m": " de",
+     "d": 516.92,
+     "f": 517.24
+    },
+    {
+     "m": " nombreux",
+     "d": 517.24,
+     "f": 517.54
+    },
+    {
+     "m": " facteurs,",
+     "d": 517.54,
+     "f": 518.3
+    }
+   ]
+  },
+  {
+   "debut": 518.5,
+   "fin": 520.34,
+   "texte": "notamment les anticipations économiques,",
+   "mots": [
+    {
+     "m": " notamment",
+     "d": 518.5,
+     "f": 518.88
+    },
+    {
+     "m": " les",
+     "d": 518.88,
+     "f": 519.22
+    },
+    {
+     "m": " anticipations",
+     "d": 519.22,
+     "f": 519.74
+    },
+    {
+     "m": " économiques,",
+     "d": 519.74,
+     "f": 520.34
+    }
+   ]
+  },
+  {
+   "debut": 520.52,
+   "fin": 521.82,
+   "texte": "les liquidations de position",
+   "mots": [
+    {
+     "m": " les",
+     "d": 520.52,
+     "f": 520.72
+    },
+    {
+     "m": " liquidations",
+     "d": 520.72,
+     "f": 521.24
+    },
+    {
+     "m": " de",
+     "d": 521.24,
+     "f": 521.42
+    },
+    {
+     "m": " position",
+     "d": 521.42,
+     "f": 521.82
+    }
+   ]
+  },
+  {
+   "debut": 521.82,
+   "fin": 523.86,
+   "texte": "et le comportement des investisseurs.",
+   "mots": [
+    {
+     "m": " et",
+     "d": 521.82,
+     "f": 522.28
+    },
+    {
+     "m": " le",
+     "d": 522.28,
+     "f": 522.56
+    },
+    {
+     "m": " comportement",
+     "d": 522.56,
+     "f": 523.0
+    },
+    {
+     "m": " des",
+     "d": 523.0,
+     "f": 523.24
+    },
+    {
+     "m": " investisseurs.",
+     "d": 523.24,
+     "f": 523.86
+    }
+   ]
+  },
+  {
+   "debut": 524.62,
+   "fin": 525.86,
+   "texte": "Il serait donc incorrecte",
+   "mots": [
+    {
+     "m": " Il",
+     "d": 524.62,
+     "f": 524.86
+    },
+    {
+     "m": " serait",
+     "d": 524.86,
+     "f": 525.04
+    },
+    {
+     "m": " donc",
+     "d": 525.04,
+     "f": 525.38
+    },
+    {
+     "m": " incorrecte",
+     "d": 525.38,
+     "f": 525.86
+    }
+   ]
+  },
+  {
+   "debut": 525.86,
+   "fin": 527.64,
+   "texte": "d'affirmer que l'intelligence artificielle",
+   "mots": [
+    {
+     "m": " d",
+     "d": 525.86,
+     "f": 525.96
+    },
+    {
+     "m": "'affirmer",
+     "d": 525.96,
+     "f": 526.32
+    },
+    {
+     "m": " que",
+     "d": 526.32,
+     "f": 526.54
+    },
+    {
+     "m": " l",
+     "d": 526.54,
+     "f": 526.66
+    },
+    {
+     "m": "'intelligence",
+     "d": 526.66,
+     "f": 527.08
+    },
+    {
+     "m": " artificielle",
+     "d": 527.08,
+     "f": 527.64
+    }
+   ]
+  },
+  {
+   "debut": 527.64,
+   "fin": 529.84,
+   "texte": "a déjà cassé la sécurité du bitcoin",
+   "mots": [
+    {
+     "m": " a",
+     "d": 527.64,
+     "f": 527.94
+    },
+    {
+     "m": " déjà",
+     "d": 527.94,
+     "f": 528.44
+    },
+    {
+     "m": " cassé",
+     "d": 528.44,
+     "f": 528.8
+    },
+    {
+     "m": " la",
+     "d": 528.8,
+     "f": 528.98
+    },
+    {
+     "m": " sécurité",
+     "d": 528.98,
+     "f": 529.32
+    },
+    {
+     "m": " du",
+     "d": 529.32,
+     "f": 529.52
+    },
+    {
+     "m": " bitcoin",
+     "d": 529.52,
+     "f": 529.84
+    }
+   ]
+  },
+  {
+   "debut": 529.84,
+   "fin": 532.98,
+   "texte": "ou rendu toutes les crypto-monnaies vulnérables.",
+   "mots": [
+    {
+     "m": " ou",
+     "d": 529.84,
+     "f": 530.54
+    },
+    {
+     "m": " rendu",
+     "d": 530.54,
+     "f": 530.98
+    },
+    {
+     "m": " toutes",
+     "d": 530.98,
+     "f": 531.16
+    },
+    {
+     "m": " les",
+     "d": 531.16,
+     "f": 531.36
+    },
+    {
+     "m": " crypto",
+     "d": 531.36,
+     "f": 531.6
+    },
+    {
+     "m": "-monnaies",
+     "d": 531.6,
+     "f": 531.78
+    },
+    {
+     "m": " vulnérables.",
+     "d": 531.78,
+     "f": 532.98
+    }
+   ]
+  },
+  {
+   "debut": 533.16,
+   "fin": 534.48,
+   "texte": "La question est plutôt de savoir",
+   "mots": [
+    {
+     "m": " La",
+     "d": 533.16,
+     "f": 533.28
+    },
+    {
+     "m": " question",
+     "d": 533.28,
+     "f": 533.56
+    },
+    {
+     "m": " est",
+     "d": 533.56,
+     "f": 533.66
+    },
+    {
+     "m": " plutôt",
+     "d": 533.66,
+     "f": 533.9
+    },
+    {
+     "m": " de",
+     "d": 533.9,
+     "f": 534.08
+    },
+    {
+     "m": " savoir",
+     "d": 534.08,
+     "f": 534.48
+    }
+   ]
+  },
+  {
+   "debut": 534.48,
+   "fin": 536.44,
+   "texte": "comment ces technologies pourront évoluer",
+   "mots": [
+    {
+     "m": " comment",
+     "d": 534.48,
+     "f": 534.96
+    },
+    {
+     "m": " ces",
+     "d": 534.96,
+     "f": 535.16
+    },
+    {
+     "m": " technologies",
+     "d": 535.16,
+     "f": 535.62
+    },
+    {
+     "m": " pourront",
+     "d": 535.62,
+     "f": 535.98
+    },
+    {
+     "m": " évoluer",
+     "d": 535.98,
+     "f": 536.44
+    }
+   ]
+  },
+  {
+   "debut": 536.44,
+   "fin": 538.14,
+   "texte": "pour faire face aux nouveaux risques.",
+   "mots": [
+    {
+     "m": " pour",
+     "d": 536.44,
+     "f": 536.64
+    },
+    {
+     "m": " faire",
+     "d": 536.64,
+     "f": 536.86
+    },
+    {
+     "m": " face",
+     "d": 536.86,
+     "f": 537.04
+    },
+    {
+     "m": " aux",
+     "d": 537.04,
+     "f": 537.18
+    },
+    {
+     "m": " nouveaux",
+     "d": 537.18,
+     "f": 537.36
+    },
+    {
+     "m": " risques.",
+     "d": 537.36,
+     "f": 538.14
+    }
+   ]
+  },
+  {
+   "debut": 538.62,
+   "fin": 539.56,
+   "texte": "Et c'est peut-être là",
+   "mots": [
+    {
+     "m": " Et",
+     "d": 538.62,
+     "f": 538.84
+    },
+    {
+     "m": " c",
+     "d": 538.84,
+     "f": 538.94
+    },
+    {
+     "m": "'est",
+     "d": 538.94,
+     "f": 539.02
+    },
+    {
+     "m": " peut",
+     "d": 539.02,
+     "f": 539.24
+    },
+    {
+     "m": "-être",
+     "d": 539.24,
+     "f": 539.36
+    },
+    {
+     "m": " là",
+     "d": 539.36,
+     "f": 539.56
+    }
+   ]
+  },
+  {
+   "debut": 539.56,
+   "fin": 541.24,
+   "texte": "que se trouve la leçon la plus importante",
+   "mots": [
+    {
+     "m": " que",
+     "d": 539.56,
+     "f": 539.7
+    },
+    {
+     "m": " se",
+     "d": 539.7,
+     "f": 539.84
+    },
+    {
+     "m": " trouve",
+     "d": 539.84,
+     "f": 539.96
+    },
+    {
+     "m": " la",
+     "d": 539.96,
+     "f": 540.12
+    },
+    {
+     "m": " leçon",
+     "d": 540.12,
+     "f": 540.34
+    },
+    {
+     "m": " la",
+     "d": 540.34,
+     "f": 540.64
+    },
+    {
+     "m": " plus",
+     "d": 540.64,
+     "f": 540.86
+    },
+    {
+     "m": " importante",
+     "d": 540.86,
+     "f": 541.24
+    }
+   ]
+  },
+  {
+   "debut": 541.24,
+   "fin": 542.3,
+   "texte": "de cette actualité.",
+   "mots": [
+    {
+     "m": " de",
+     "d": 541.24,
+     "f": 541.42
+    },
+    {
+     "m": " cette",
+     "d": 541.42,
+     "f": 541.66
+    },
+    {
+     "m": " actualité.",
+     "d": 541.66,
+     "f": 542.3
+    }
+   ]
+  },
+  {
+   "debut": 543.0,
+   "fin": 543.58,
+   "texte": "Pendant longtemps,",
+   "mots": [
+    {
+     "m": " Pendant",
+     "d": 543.0,
+     "f": 543.22
+    },
+    {
+     "m": " longtemps,",
+     "d": 543.22,
+     "f": 543.58
+    }
+   ]
+  },
+  {
+   "debut": 543.82,
+   "fin": 545.64,
+   "texte": "nous avons considéré la sécurité informatique",
+   "mots": [
+    {
+     "m": " nous",
+     "d": 543.82,
+     "f": 543.94
+    },
+    {
+     "m": " avons",
+     "d": 543.94,
+     "f": 544.1
+    },
+    {
+     "m": " considéré",
+     "d": 544.1,
+     "f": 544.5
+    },
+    {
+     "m": " la",
+     "d": 544.5,
+     "f": 544.76
+    },
+    {
+     "m": " sécurité",
+     "d": 544.76,
+     "f": 545.08
+    },
+    {
+     "m": " informatique",
+     "d": 545.08,
+     "f": 545.64
+    }
+   ]
+  },
+  {
+   "debut": 545.64,
+   "fin": 547.42,
+   "texte": "comme une protection presque invisible,",
+   "mots": [
+    {
+     "m": " comme",
+     "d": 545.64,
+     "f": 545.86
+    },
+    {
+     "m": " une",
+     "d": 545.86,
+     "f": 546.12
+    },
+    {
+     "m": " protection",
+     "d": 546.12,
+     "f": 546.58
+    },
+    {
+     "m": " presque",
+     "d": 546.58,
+     "f": 546.98
+    },
+    {
+     "m": " invisible,",
+     "d": 546.98,
+     "f": 547.42
+    }
+   ]
+  },
+  {
+   "debut": 547.96,
+   "fin": 549.52,
+   "texte": "un ensemble de mécanismes techniques",
+   "mots": [
+    {
+     "m": " un",
+     "d": 547.96,
+     "f": 548.12
+    },
+    {
+     "m": " ensemble",
+     "d": 548.12,
+     "f": 548.44
+    },
+    {
+     "m": " de",
+     "d": 548.44,
+     "f": 548.64
+    },
+    {
+     "m": " mécanismes",
+     "d": 548.64,
+     "f": 549.18
+    },
+    {
+     "m": " techniques",
+     "d": 549.18,
+     "f": 549.52
+    }
+   ]
+  },
+  {
+   "debut": 549.52,
+   "fin": 550.98,
+   "texte": "qui fonctionnaient en arrière-plan.",
+   "mots": [
+    {
+     "m": " qui",
+     "d": 549.52,
+     "f": 549.88
+    },
+    {
+     "m": " fonctionnaient",
+     "d": 549.88,
+     "f": 550.3
+    },
+    {
+     "m": " en",
+     "d": 550.3,
+     "f": 550.64
+    },
+    {
+     "m": " arrière",
+     "d": 550.64,
+     "f": 550.9
+    },
+    {
+     "m": "-plan.",
+     "d": 550.9,
+     "f": 550.98
+    }
+   ]
+  },
+  {
+   "debut": 551.8,
+   "fin": 553.8,
+   "texte": "Mais les progrès de l'intelligence artificielle",
+   "mots": [
+    {
+     "m": " Mais",
+     "d": 551.8,
+     "f": 552.0
+    },
+    {
+     "m": " les",
+     "d": 552.0,
+     "f": 552.34
+    },
+    {
+     "m": " progrès",
+     "d": 552.34,
+     "f": 552.6
+    },
+    {
+     "m": " de",
+     "d": 552.6,
+     "f": 552.74
+    },
+    {
+     "m": " l",
+     "d": 552.74,
+     "f": 552.9
+    },
+    {
+     "m": "'intelligence",
+     "d": 552.9,
+     "f": 553.24
+    },
+    {
+     "m": " artificielle",
+     "d": 553.24,
+     "f": 553.8
+    }
+   ]
+  },
+  {
+   "debut": 553.8,
+   "fin": 555.02,
+   "texte": "nous rappellent que les technologies",
+   "mots": [
+    {
+     "m": " nous",
+     "d": 553.8,
+     "f": 553.92
+    },
+    {
+     "m": " rappellent",
+     "d": 553.92,
+     "f": 554.2
+    },
+    {
+     "m": " que",
+     "d": 554.2,
+     "f": 554.36
+    },
+    {
+     "m": " les",
+     "d": 554.36,
+     "f": 554.56
+    },
+    {
+     "m": " technologies",
+     "d": 554.56,
+     "f": 555.02
+    }
+   ]
+  },
+  {
+   "debut": 555.02,
+   "fin": 557.12,
+   "texte": "sur lesquelles repose notre monde",
+   "mots": [
+    {
+     "m": " sur",
+     "d": 555.02,
+     "f": 555.26
+    },
+    {
+     "m": " lesquelles",
+     "d": 555.26,
+     "f": 555.62
+    },
+    {
+     "m": " repose",
+     "d": 555.62,
+     "f": 556.08
+    },
+    {
+     "m": " notre",
+     "d": 556.08,
+     "f": 556.36
+    },
+    {
+     "m": " monde",
+     "d": 556.36,
+     "f": 557.12
+    }
+   ]
+  },
+  {
+   "debut": 557.12,
+   "fin": 559.06,
+   "texte": "peuvent devoir être réévaluées.",
+   "mots": [
+    {
+     "m": " peuvent",
+     "d": 557.12,
+     "f": 557.5
+    },
+    {
+     "m": " devoir",
+     "d": 557.5,
+     "f": 557.78
+    },
+    {
+     "m": " être",
+     "d": 557.78,
+     "f": 558.1
+    },
+    {
+     "m": " réévaluées.",
+     "d": 558.1,
+     "f": 559.06
+    }
+   ]
+  },
+  {
+   "debut": 559.38,
+   "fin": 560.48,
+   "texte": "Une protection considérée",
+   "mots": [
+    {
+     "m": " Une",
+     "d": 559.38,
+     "f": 559.58
+    },
+    {
+     "m": " protection",
+     "d": 559.58,
+     "f": 560.0
+    },
+    {
+     "m": " considérée",
+     "d": 560.0,
+     "f": 560.48
+    }
+   ]
+  },
+  {
+   "debut": 560.48,
+   "fin": 562.58,
+   "texte": "comme suffisamment solide aujourd'hui",
+   "mots": [
+    {
+     "m": " comme",
+     "d": 560.48,
+     "f": 560.74
+    },
+    {
+     "m": " suffisamment",
+     "d": 560.74,
+     "f": 561.24
+    },
+    {
+     "m": " solide",
+     "d": 561.24,
+     "f": 561.66
+    },
+    {
+     "m": " aujourd",
+     "d": 561.66,
+     "f": 562.04
+    },
+    {
+     "m": "'hui",
+     "d": 562.04,
+     "f": 562.58
+    }
+   ]
+  },
+  {
+   "debut": 562.58,
+   "fin": 564.48,
+   "texte": "peut nécessiter de nouvelles méthodes de main.",
+   "mots": [
+    {
+     "m": " peut",
+     "d": 562.58,
+     "f": 562.86
+    },
+    {
+     "m": " nécessiter",
+     "d": 562.86,
+     "f": 563.42
+    },
+    {
+     "m": " de",
+     "d": 563.42,
+     "f": 563.68
+    },
+    {
+     "m": " nouvelles",
+     "d": 563.68,
+     "f": 563.84
+    },
+    {
+     "m": " méthodes",
+     "d": 563.84,
+     "f": 564.16
+    },
+    {
+     "m": " de",
+     "d": 564.16,
+     "f": 564.32
+    },
+    {
+     "m": " main.",
+     "d": 564.32,
+     "f": 564.48
+    }
+   ]
+  },
+  {
+   "debut": 565.22,
+   "fin": 566.0,
+   "texte": "Cela ne signifie pas",
+   "mots": [
+    {
+     "m": " Cela",
+     "d": 565.22,
+     "f": 565.44
+    },
+    {
+     "m": " ne",
+     "d": 565.44,
+     "f": 565.54
+    },
+    {
+     "m": " signifie",
+     "d": 565.54,
+     "f": 565.82
+    },
+    {
+     "m": " pas",
+     "d": 565.82,
+     "f": 566.0
+    }
+   ]
+  },
+  {
+   "debut": 566.0,
+   "fin": 567.64,
+   "texte": "que nous devons abandonner Internet,",
+   "mots": [
+    {
+     "m": " que",
+     "d": 566.0,
+     "f": 566.12
+    },
+    {
+     "m": " nous",
+     "d": 566.12,
+     "f": 566.32
+    },
+    {
+     "m": " devons",
+     "d": 566.32,
+     "f": 566.54
+    },
+    {
+     "m": " abandonner",
+     "d": 566.54,
+     "f": 567.06
+    },
+    {
+     "m": " Internet,",
+     "d": 567.06,
+     "f": 567.64
+    }
+   ]
+  },
+  {
+   "debut": 567.98,
+   "fin": 569.48,
+   "texte": "cesser d'utiliser les banques en ligne",
+   "mots": [
+    {
+     "m": " cesser",
+     "d": 567.98,
+     "f": 568.18
+    },
+    {
+     "m": " d",
+     "d": 568.18,
+     "f": 568.34
+    },
+    {
+     "m": "'utiliser",
+     "d": 568.34,
+     "f": 568.68
+    },
+    {
+     "m": " les",
+     "d": 568.68,
+     "f": 568.86
+    },
+    {
+     "m": " banques",
+     "d": 568.86,
+     "f": 569.06
+    },
+    {
+     "m": " en",
+     "d": 569.06,
+     "f": 569.22
+    },
+    {
+     "m": " ligne",
+     "d": 569.22,
+     "f": 569.48
+    }
+   ]
+  },
+  {
+   "debut": 569.48,
+   "fin": 571.9,
+   "texte": "ou avoir peur de chaque nouvelle intelligence artificielle.",
+   "mots": [
+    {
+     "m": " ou",
+     "d": 569.48,
+     "f": 569.68
+    },
+    {
+     "m": " avoir",
+     "d": 569.68,
+     "f": 569.96
+    },
+    {
+     "m": " peur",
+     "d": 569.96,
+     "f": 570.12
+    },
+    {
+     "m": " de",
+     "d": 570.12,
+     "f": 570.36
+    },
+    {
+     "m": " chaque",
+     "d": 570.36,
+     "f": 570.52
+    },
+    {
+     "m": " nouvelle",
+     "d": 570.52,
+     "f": 570.8
+    },
+    {
+     "m": " intelligence",
+     "d": 570.8,
+     "f": 571.24
+    },
+    {
+     "m": " artificielle.",
+     "d": 571.24,
+     "f": 571.9
+    }
+   ]
+  },
+  {
+   "debut": 572.5,
+   "fin": 573.86,
+   "texte": "Cela signifie que les entreprises,",
+   "mots": [
+    {
+     "m": " Cela",
+     "d": 572.5,
+     "f": 572.7
+    },
+    {
+     "m": " signifie",
+     "d": 572.7,
+     "f": 573.06
+    },
+    {
+     "m": " que",
+     "d": 573.06,
+     "f": 573.2
+    },
+    {
+     "m": " les",
+     "d": 573.2,
+     "f": 573.42
+    },
+    {
+     "m": " entreprises,",
+     "d": 573.42,
+     "f": 573.86
+    }
+   ]
+  },
+  {
+   "debut": 574.32,
+   "fin": 575.94,
+   "texte": "les gouvernements et les chercheurs",
+   "mots": [
+    {
+     "m": " les",
+     "d": 574.32,
+     "f": 574.46
+    },
+    {
+     "m": " gouvernements",
+     "d": 574.46,
+     "f": 575.0
+    },
+    {
+     "m": " et",
+     "d": 575.0,
+     "f": 575.16
+    },
+    {
+     "m": " les",
+     "d": 575.16,
+     "f": 575.34
+    },
+    {
+     "m": " chercheurs",
+     "d": 575.34,
+     "f": 575.94
+    }
+   ]
+  },
+  {
+   "debut": 575.94,
+   "fin": 577.68,
+   "texte": "doivent anticiper les risques",
+   "mots": [
+    {
+     "m": " doivent",
+     "d": 575.94,
+     "f": 576.4
+    },
+    {
+     "m": " anticiper",
+     "d": 576.4,
+     "f": 577.08
+    },
+    {
+     "m": " les",
+     "d": 577.08,
+     "f": 577.28
+    },
+    {
+     "m": " risques",
+     "d": 577.28,
+     "f": 577.68
+    }
+   ]
+  },
+  {
+   "debut": 577.68,
+   "fin": 579.46,
+   "texte": "au lieu d'attendre qu'ils deviennent des crises.",
+   "mots": [
+    {
+     "m": " au",
+     "d": 577.68,
+     "f": 577.88
+    },
+    {
+     "m": " lieu",
+     "d": 577.88,
+     "f": 577.98
+    },
+    {
+     "m": " d",
+     "d": 577.98,
+     "f": 578.16
+    },
+    {
+     "m": "'attendre",
+     "d": 578.16,
+     "f": 578.48
+    },
+    {
+     "m": " qu",
+     "d": 578.48,
+     "f": 578.62
+    },
+    {
+     "m": "'ils",
+     "d": 578.62,
+     "f": 578.72
+    },
+    {
+     "m": " deviennent",
+     "d": 578.72,
+     "f": 578.96
+    },
+    {
+     "m": " des",
+     "d": 578.96,
+     "f": 579.22
+    },
+    {
+     "m": " crises.",
+     "d": 579.22,
+     "f": 579.46
+    }
+   ]
+  },
+  {
+   "debut": 580.3,
+   "fin": 581.32,
+   "texte": "L'intelligence artificielle",
+   "mots": [
+    {
+     "m": " L",
+     "d": 580.3,
+     "f": 580.44
+    },
+    {
+     "m": "'intelligence",
+     "d": 580.44,
+     "f": 580.8
+    },
+    {
+     "m": " artificielle",
+     "d": 580.8,
+     "f": 581.32
+    }
+   ]
+  },
+  {
+   "debut": 581.32,
+   "fin": 583.1,
+   "texte": "peut aider à trouver des failles.",
+   "mots": [
+    {
+     "m": " peut",
+     "d": 581.32,
+     "f": 581.5
+    },
+    {
+     "m": " aider",
+     "d": 581.5,
+     "f": 581.76
+    },
+    {
+     "m": " à",
+     "d": 581.76,
+     "f": 582.1
+    },
+    {
+     "m": " trouver",
+     "d": 582.1,
+     "f": 582.34
+    },
+    {
+     "m": " des",
+     "d": 582.34,
+     "f": 582.62
+    },
+    {
+     "m": " failles.",
+     "d": 582.62,
+     "f": 583.1
+    }
+   ]
+  },
+  {
+   "debut": 583.46,
+   "fin": 585.98,
+   "texte": "Elle peut aussi aider à construire de meilleures protections.",
+   "mots": [
+    {
+     "m": " Elle",
+     "d": 583.46,
+     "f": 583.6
+    },
+    {
+     "m": " peut",
+     "d": 583.6,
+     "f": 583.82
+    },
+    {
+     "m": " aussi",
+     "d": 583.82,
+     "f": 584.02
+    },
+    {
+     "m": " aider",
+     "d": 584.02,
+     "f": 584.24
+    },
+    {
+     "m": " à",
+     "d": 584.24,
+     "f": 584.54
+    },
+    {
+     "m": " construire",
+     "d": 584.54,
+     "f": 584.84
+    },
+    {
+     "m": " de",
+     "d": 584.84,
+     "f": 585.18
+    },
+    {
+     "m": " meilleures",
+     "d": 585.18,
+     "f": 585.48
+    },
+    {
+     "m": " protections.",
+     "d": 585.48,
+     "f": 585.98
+    }
+   ]
+  },
+  {
+   "debut": 586.64,
+   "fin": 589.2,
+   "texte": "Tout dépendra des capacités développées,",
+   "mots": [
+    {
+     "m": " Tout",
+     "d": 586.64,
+     "f": 587.06
+    },
+    {
+     "m": " dépendra",
+     "d": 587.06,
+     "f": 587.74
+    },
+    {
+     "m": " des",
+     "d": 587.74,
+     "f": 588.02
+    },
+    {
+     "m": " capacités",
+     "d": 588.02,
+     "f": 588.62
+    },
+    {
+     "m": " développées,",
+     "d": 588.62,
+     "f": 589.2
+    }
+   ]
+  },
+  {
+   "debut": 589.38,
+   "fin": 590.52,
+   "texte": "des règles mises en place",
+   "mots": [
+    {
+     "m": " des",
+     "d": 589.38,
+     "f": 589.52
+    },
+    {
+     "m": " règles",
+     "d": 589.52,
+     "f": 589.84
+    },
+    {
+     "m": " mises",
+     "d": 589.84,
+     "f": 590.16
+    },
+    {
+     "m": " en",
+     "d": 590.16,
+     "f": 590.26
+    },
+    {
+     "m": " place",
+     "d": 590.26,
+     "f": 590.52
+    }
+   ]
+  },
+  {
+   "debut": 590.52,
+   "fin": 592.34,
+   "texte": "et de la manière dont les États",
+   "mots": [
+    {
+     "m": " et",
+     "d": 590.52,
+     "f": 590.86
+    },
+    {
+     "m": " de",
+     "d": 590.86,
+     "f": 591.02
+    },
+    {
+     "m": " la",
+     "d": 591.02,
+     "f": 591.24
+    },
+    {
+     "m": " manière",
+     "d": 591.24,
+     "f": 591.6
+    },
+    {
+     "m": " dont",
+     "d": 591.6,
+     "f": 591.8
+    },
+    {
+     "m": " les",
+     "d": 591.8,
+     "f": 592.1
+    },
+    {
+     "m": " États",
+     "d": 592.1,
+     "f": 592.34
+    }
+   ]
+  },
+  {
+   "debut": 592.34,
+   "fin": 594.74,
+   "texte": "et les entreprises choisiront de les utiliser.",
+   "mots": [
+    {
+     "m": " et",
+     "d": 592.34,
+     "f": 592.62
+    },
+    {
+     "m": " les",
+     "d": 592.62,
+     "f": 592.9
+    },
+    {
+     "m": " entreprises",
+     "d": 592.9,
+     "f": 593.26
+    },
+    {
+     "m": " choisiront",
+     "d": 593.26,
+     "f": 594.0
+    },
+    {
+     "m": " de",
+     "d": 594.0,
+     "f": 594.16
+    },
+    {
+     "m": " les",
+     "d": 594.16,
+     "f": 594.38
+    },
+    {
+     "m": " utiliser.",
+     "d": 594.38,
+     "f": 594.74
+    }
+   ]
+  },
+  {
+   "debut": 595.28,
+   "fin": 596.46,
+   "texte": "Nous entrons dans une période",
+   "mots": [
+    {
+     "m": " Nous",
+     "d": 595.28,
+     "f": 595.5
+    },
+    {
+     "m": " entrons",
+     "d": 595.5,
+     "f": 595.74
+    },
+    {
+     "m": " dans",
+     "d": 595.74,
+     "f": 595.9
+    },
+    {
+     "m": " une",
+     "d": 595.9,
+     "f": 596.12
+    },
+    {
+     "m": " période",
+     "d": 596.12,
+     "f": 596.46
+    }
+   ]
+  },
+  {
+   "debut": 596.46,
+   "fin": 597.96,
+   "texte": "où la puissance technologique",
+   "mots": [
+    {
+     "m": " où",
+     "d": 596.46,
+     "f": 596.72
+    },
+    {
+     "m": " la",
+     "d": 596.72,
+     "f": 596.98
+    },
+    {
+     "m": " puissance",
+     "d": 596.98,
+     "f": 597.44
+    },
+    {
+     "m": " technologique",
+     "d": 597.44,
+     "f": 597.96
+    }
+   ]
+  },
+  {
+   "debut": 597.96,
+   "fin": 599.72,
+   "texte": "ne se mesurera plus uniquement",
+   "mots": [
+    {
+     "m": " ne",
+     "d": 597.96,
+     "f": 598.1
+    },
+    {
+     "m": " se",
+     "d": 598.1,
+     "f": 598.44
+    },
+    {
+     "m": " mesurera",
+     "d": 598.44,
+     "f": 598.82
+    },
+    {
+     "m": " plus",
+     "d": 598.82,
+     "f": 599.2
+    },
+    {
+     "m": " uniquement",
+     "d": 599.2,
+     "f": 599.72
+    }
+   ]
+  },
+  {
+   "debut": 599.72,
+   "fin": 602.54,
+   "texte": "à la capacité de créer les outils les plus performants.",
+   "mots": [
+    {
+     "m": " à",
+     "d": 599.72,
+     "f": 599.9
+    },
+    {
+     "m": " la",
+     "d": 599.9,
+     "f": 600.16
+    },
+    {
+     "m": " capacité",
+     "d": 600.16,
+     "f": 600.58
+    },
+    {
+     "m": " de",
+     "d": 600.58,
+     "f": 600.9
+    },
+    {
+     "m": " créer",
+     "d": 600.9,
+     "f": 601.08
+    },
+    {
+     "m": " les",
+     "d": 601.08,
+     "f": 601.34
+    },
+    {
+     "m": " outils",
+     "d": 601.34,
+     "f": 601.6
+    },
+    {
+     "m": " les",
+     "d": 601.6,
+     "f": 601.78
+    },
+    {
+     "m": " plus",
+     "d": 601.78,
+     "f": 602.0
+    },
+    {
+     "m": " performants.",
+     "d": 602.0,
+     "f": 602.54
+    }
+   ]
+  },
+  {
+   "debut": 602.98,
+   "fin": 604.36,
+   "texte": "Elle se mesurera également",
+   "mots": [
+    {
+     "m": " Elle",
+     "d": 602.98,
+     "f": 603.16
+    },
+    {
+     "m": " se",
+     "d": 603.16,
+     "f": 603.46
+    },
+    {
+     "m": " mesurera",
+     "d": 603.46,
+     "f": 603.88
+    },
+    {
+     "m": " également",
+     "d": 603.88,
+     "f": 604.36
+    }
+   ]
+  },
+  {
+   "debut": 604.36,
+   "fin": 606.32,
+   "texte": "à la capacité de les contrôler",
+   "mots": [
+    {
+     "m": " à",
+     "d": 604.36,
+     "f": 604.58
+    },
+    {
+     "m": " la",
+     "d": 604.58,
+     "f": 604.8
+    },
+    {
+     "m": " capacité",
+     "d": 604.8,
+     "f": 605.24
+    },
+    {
+     "m": " de",
+     "d": 605.24,
+     "f": 605.38
+    },
+    {
+     "m": " les",
+     "d": 605.38,
+     "f": 605.76
+    },
+    {
+     "m": " contrôler",
+     "d": 605.76,
+     "f": 606.32
+    }
+   ]
+  },
+  {
+   "debut": 606.32,
+   "fin": 608.34,
+   "texte": "et de protéger les infrastructures",
+   "mots": [
+    {
+     "m": " et",
+     "d": 606.32,
+     "f": 606.68
+    },
+    {
+     "m": " de",
+     "d": 606.68,
+     "f": 607.1
+    },
+    {
+     "m": " protéger",
+     "d": 607.1,
+     "f": 607.38
+    },
+    {
+     "m": " les",
+     "d": 607.38,
+     "f": 607.7
+    },
+    {
+     "m": " infrastructures",
+     "d": 607.7,
+     "f": 608.34
+    }
+   ]
+  },
+  {
+   "debut": 608.34,
+   "fin": 610.0,
+   "texte": "qui font fonctionner notre société.",
+   "mots": [
+    {
+     "m": " qui",
+     "d": 608.34,
+     "f": 608.6
+    },
+    {
+     "m": " font",
+     "d": 608.6,
+     "f": 608.76
+    },
+    {
+     "m": " fonctionner",
+     "d": 608.76,
+     "f": 609.32
+    },
+    {
+     "m": " notre",
+     "d": 609.32,
+     "f": 609.58
+    },
+    {
+     "m": " société.",
+     "d": 609.58,
+     "f": 610.0
+    }
+   ]
+  },
+  {
+   "debut": 610.78,
+   "fin": 612.84,
+   "texte": "La question n'est donc pas simplement de savoir",
+   "mots": [
+    {
+     "m": " La",
+     "d": 610.78,
+     "f": 610.88
+    },
+    {
+     "m": " question",
+     "d": 610.88,
+     "f": 611.18
+    },
+    {
+     "m": " n",
+     "d": 611.18,
+     "f": 611.28
+    },
+    {
+     "m": "'est",
+     "d": 611.28,
+     "f": 611.32
+    },
+    {
+     "m": " donc",
+     "d": 611.32,
+     "f": 611.54
+    },
+    {
+     "m": " pas",
+     "d": 611.54,
+     "f": 611.84
+    },
+    {
+     "m": " simplement",
+     "d": 611.84,
+     "f": 612.22
+    },
+    {
+     "m": " de",
+     "d": 612.22,
+     "f": 612.5
+    },
+    {
+     "m": " savoir",
+     "d": 612.5,
+     "f": 612.84
+    }
+   ]
+  },
+  {
+   "debut": 612.84,
+   "fin": 614.62,
+   "texte": "si l'intelligence artificielle",
+   "mots": [
+    {
+     "m": " si",
+     "d": 612.84,
+     "f": 613.36
+    },
+    {
+     "m": " l",
+     "d": 613.36,
+     "f": 613.6
+    },
+    {
+     "m": "'intelligence",
+     "d": 613.6,
+     "f": 614.02
+    },
+    {
+     "m": " artificielle",
+     "d": 614.02,
+     "f": 614.62
+    }
+   ]
+  },
+  {
+   "debut": 614.62,
+   "fin": 615.96,
+   "texte": "peut menacer Internet.",
+   "mots": [
+    {
+     "m": " peut",
+     "d": 614.62,
+     "f": 614.96
+    },
+    {
+     "m": " menacer",
+     "d": 614.96,
+     "f": 615.5
+    },
+    {
+     "m": " Internet.",
+     "d": 615.5,
+     "f": 615.96
+    }
+   ]
+  },
+  {
+   "debut": 616.5,
+   "fin": 618.52,
+   "texte": "La véritable question est de savoir",
+   "mots": [
+    {
+     "m": " La",
+     "d": 616.5,
+     "f": 616.84
+    },
+    {
+     "m": " véritable",
+     "d": 616.84,
+     "f": 617.38
+    },
+    {
+     "m": " question",
+     "d": 617.38,
+     "f": 617.82
+    },
+    {
+     "m": " est",
+     "d": 617.82,
+     "f": 618.0
+    },
+    {
+     "m": " de",
+     "d": 618.0,
+     "f": 618.24
+    },
+    {
+     "m": " savoir",
+     "d": 618.24,
+     "f": 618.52
+    }
+   ]
+  },
+  {
+   "debut": 618.52,
+   "fin": 621.72,
+   "texte": "si le monde sera capable de renforcer sa sécurité",
+   "mots": [
+    {
+     "m": " si",
+     "d": 618.52,
+     "f": 618.72
+    },
+    {
+     "m": " le",
+     "d": 618.72,
+     "f": 619.08
+    },
+    {
+     "m": " monde",
+     "d": 619.08,
+     "f": 619.36
+    },
+    {
+     "m": " sera",
+     "d": 619.36,
+     "f": 619.66
+    },
+    {
+     "m": " capable",
+     "d": 619.66,
+     "f": 620.12
+    },
+    {
+     "m": " de",
+     "d": 620.12,
+     "f": 620.48
+    },
+    {
+     "m": " renforcer",
+     "d": 620.48,
+     "f": 621.02
+    },
+    {
+     "m": " sa",
+     "d": 621.02,
+     "f": 621.22
+    },
+    {
+     "m": " sécurité",
+     "d": 621.22,
+     "f": 621.72
+    }
+   ]
+  },
+  {
+   "debut": 621.72,
+   "fin": 624.9,
+   "texte": "aussi rapidement que l'intelligence artificielle progresse.",
+   "mots": [
+    {
+     "m": " aussi",
+     "d": 621.72,
+     "f": 622.3
+    },
+    {
+     "m": " rapidement",
+     "d": 622.3,
+     "f": 622.68
+    },
+    {
+     "m": " que",
+     "d": 622.68,
+     "f": 622.94
+    },
+    {
+     "m": " l",
+     "d": 622.94,
+     "f": 623.12
+    },
+    {
+     "m": "'intelligence",
+     "d": 623.12,
+     "f": 623.56
+    },
+    {
+     "m": " artificielle",
+     "d": 623.56,
+     "f": 624.12
+    },
+    {
+     "m": " progresse.",
+     "d": 624.12,
+     "f": 624.9
+    }
+   ]
+  },
+  {
+   "debut": 625.28,
+   "fin": 626.42,
+   "texte": "Car dans les années à venir,",
+   "mots": [
+    {
+     "m": " Car",
+     "d": 625.28,
+     "f": 625.52
+    },
+    {
+     "m": " dans",
+     "d": 625.52,
+     "f": 625.72
+    },
+    {
+     "m": " les",
+     "d": 625.72,
+     "f": 625.88
+    },
+    {
+     "m": " années",
+     "d": 625.88,
+     "f": 626.06
+    },
+    {
+     "m": " à",
+     "d": 626.06,
+     "f": 626.16
+    },
+    {
+     "m": " venir,",
+     "d": 626.16,
+     "f": 626.42
+    }
+   ]
+  },
+  {
+   "debut": 626.42,
+   "fin": 629.42,
+   "texte": "la confiance numérique pourrait devenir l'un des enjeux",
+   "mots": [
+    {
+     "m": " la",
+     "d": 626.42,
+     "f": 627.1
+    },
+    {
+     "m": " confiance",
+     "d": 627.1,
+     "f": 627.52
+    },
+    {
+     "m": " numérique",
+     "d": 627.52,
+     "f": 628.08
+    },
+    {
+     "m": " pourrait",
+     "d": 628.08,
+     "f": 628.36
+    },
+    {
+     "m": " devenir",
+     "d": 628.36,
+     "f": 628.72
+    },
+    {
+     "m": " l",
+     "d": 628.72,
+     "f": 628.84
+    },
+    {
+     "m": "'un",
+     "d": 628.84,
+     "f": 628.9
+    },
+    {
+     "m": " des",
+     "d": 628.9,
+     "f": 629.14
+    },
+    {
+     "m": " enjeux",
+     "d": 629.14,
+     "f": 629.42
+    }
+   ]
+  },
+  {
+   "debut": 629.42,
+   "fin": 631.36,
+   "texte": "les plus importants de notre économie",
+   "mots": [
+    {
+     "m": " les",
+     "d": 629.42,
+     "f": 629.6
+    },
+    {
+     "m": " plus",
+     "d": 629.6,
+     "f": 629.84
+    },
+    {
+     "m": " importants",
+     "d": 629.84,
+     "f": 630.4
+    },
+    {
+     "m": " de",
+     "d": 630.4,
+     "f": 630.52
+    },
+    {
+     "m": " notre",
+     "d": 630.52,
+     "f": 630.66
+    },
+    {
+     "m": " économie",
+     "d": 630.66,
+     "f": 631.36
+    }
+   ]
+  },
+  {
+   "debut": 631.36,
+   "fin": 632.74,
+   "texte": "et de notre sécurité collective.",
+   "mots": [
+    {
+     "m": " et",
+     "d": 631.36,
+     "f": 631.52
+    },
+    {
+     "m": " de",
+     "d": 631.52,
+     "f": 631.68
+    },
+    {
+     "m": " notre",
+     "d": 631.68,
+     "f": 631.82
+    },
+    {
+     "m": " sécurité",
+     "d": 631.82,
+     "f": 632.3
+    },
+    {
+     "m": " collective.",
+     "d": 632.3,
+     "f": 632.74
+    }
+   ]
+  },
+  {
+   "debut": 633.66,
+   "fin": 635.16,
+   "texte": "Vous regardez Focus Monde,",
+   "mots": [
+    {
+     "m": " Vous",
+     "d": 633.66,
+     "f": 633.76
+    },
+    {
+     "m": " regardez",
+     "d": 633.76,
+     "f": 634.18
+    },
+    {
+     "m": " Focus",
+     "d": 634.18,
+     "f": 634.76
+    },
+    {
+     "m": " Monde,",
+     "d": 634.76,
+     "f": 635.16
+    }
+   ]
+  },
+  {
+   "debut": 635.66,
+   "fin": 637.36,
+   "texte": "l'actualité au-delà des titres.",
+   "mots": [
+    {
+     "m": " l",
+     "d": 635.66,
+     "f": 635.7
+    },
+    {
+     "m": "'actualité",
+     "d": 635.7,
+     "f": 636.26
+    },
+    {
+     "m": " au",
+     "d": 636.26,
+     "f": 636.74
+    },
+    {
+     "m": "-delà",
+     "d": 636.74,
+     "f": 636.94
+    },
+    {
+     "m": " des",
+     "d": 636.94,
+     "f": 637.14
+    },
+    {
+     "m": " titres.",
+     "d": 637.14,
+     "f": 637.36
+    }
+   ]
+  }
+ ]
+}

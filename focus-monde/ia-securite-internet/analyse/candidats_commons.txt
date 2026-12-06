@@ -1,0 +1,467 @@
+=== data center server racks
+4288x2848 | CC0 | File:Technician with laptop working on server rack at NERSC.jpg | Derrick Coetzee from Berkeley, CA, USA | CC0 waiver: To the extent possible under law, I waive all copyright and related or neighboring rights to this 
+2860x4304 | CC0 | File:Rear of rack at NERSC data center - closeup.jpg | Derrick Coetzee from Berkeley, CA, USA | Showing blue LED screens giving MAC address and serial number. White cables are Ethernet cables. Each server f
+2448x3264 | CC BY-SA 3.0 | File:Wikimedia racks ULSFO 2013 06 20 03 servers.jpg | Mutante | racks in Wikimedia's ULSFO caching center in San Francisco during setup on June 20th 2013
+2448x3264 | CC BY-SA 3.0 | File:Wikimedia racks ULSFO 2013 06 20 06 servers.jpg | Mutante | racks in Wikimedia's ULSFO caching center in San Francisco during setup on June 20th 2013
+2448x3264 | CC BY-SA 3.0 | File:Wikimedia racks ULSFO 2013 06 20 05 servers.jpg | Mutante | racks in Wikimedia's ULSFO caching center in San Francisco during setup on June 20th 2013
+6000x4000 | CC BY 2.0 | File:Datacenter Server Racks (22370909788).jpg | Carl Lender from Sunrise, USA | Real Estate
+5346x3559 | CC BY-SA 4.0 | File:Duga-1 radar data center inside empty server racks 2018.jpg | Joël van der Loo | Disclaimer of best intentions 
+Traveling to the Chernobyl exclusion zone 'as a tourist' is often frowned upon 
+6000x4004 | CC BY-SA 4.0 | File:Racks Amravati Data Center.jpg | PiDatacenters | Data Storage Racks at Pi Data Centers
+=== Wikimedia servers data center
+3456x5184 | CC BY-SA 3.0 | File:Wikimedia Foundation Servers-8055 01.jpg | Victorgrigas | Wikimedia Foundation Servers. NetApp filer FAS3240-R5 with 3 x DS4243 disk shelves
+3456x5184 | CC BY-SA 3.0 | File:Wikimedia Foundation Servers-8055 03.jpg | Victorgrigas | Wikimedia Foundation Servers
+4984x3322 | CC BY-SA 3.0 | File:Wikimedia Foundation Servers-8055 12.jpg | Victorgrigas | Wikimedia Foundation Servers
+5184x3456 | CC BY-SA 3.0 | File:Wikimedia Foundation Servers-8055 10.jpg | Victorgrigas | Wikimedia Foundation Servers
+5184x3456 | CC BY-SA 3.0 | File:Wikimedia Foundation Servers-8055 14.jpg | Victorgrigas | Wikimedia Foundation Servers
+5184x2206 | CC BY-SA 3.0 | File:Wikimedia Foundation Servers-8055 13.jpg | Victorgrigas | Wikimedia Foundation Servers
+5115x3410 | CC BY-SA 3.0 | File:Wikimedia Foundation Servers-8055 15.jpg | Victorgrigas | Wikimedia Foundation Servers
+5184x3456 | CC BY-SA 3.0 | File:Wikimedia Foundation Servers-8055 17.jpg | Victorgrigas | Wikimedia Foundation Servers
+5184x3456 | CC BY-SA 3.0 | File:Wikimedia Foundation Servers-8055 16.jpg | Victorgrigas | Wikimedia Foundation Servers
+5184x3456 | CC BY-SA 3.0 | File:Wikimedia Foundation Servers-8055 22.jpg | Victorgrigas | Wikimedia Foundation Servers
+3456x3451 | CC BY-SA 4.0 | File:Wikimedia Foundation Servers-8055 03 square.jpg | Victorgrigas | Wikimedia Foundation Servers
+3455x2490 | CC BY-SA 4.0 | File:Brazil data center of the Wikimedia Foundation.png | Arzhel Younsi | New server in São Paulo to buffer the load of Wikipedia calls.
+=== CERN data centre
+Traceback (most recent call last):
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 47, in <module>
+    for i in search(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 12):
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 42, in search
+    res = [i for i in infos(titles) if i["w"] >= minw and any(l in i["licence"].lower() for l in LIBRES)]
+                      ~~~~~^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 24, in infos
+    r = api(action="query", titles="|".join(titles), prop="imageinfo",
+            iiprop="url|size|extmetadata|mime|sha1", iiurlwidth=width)
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 19, in api
+    raise RuntimeError("429 persistant")
+RuntimeError: 429 persistant
+=== supercomputer racks
+4288x2848 | CC BY 2.0 | File:The supercomputer Fermi in Cineca.jpg | CINECA | The Fermi BlueGene/Q supercomputer racks
+4128x2322 | CC BY 2.0 | File:Galileo supercomputer rack.jpg | CINECA | The Galileo supercomputer rack in Cineca
+5472x3648 | CC BY-SA 4.0 | File:Pico supercomputer rack.jpg | Tukulti65 | Rack od supercomputer Pico in Cineca
+2240x1344 | CC BY-SA 4.0 | File:Pleiades supercomputer racks 1.jpg | Oleg Alexandrov | Pleiades supercomputer racks
+2240x1344 | CC BY-SA 4.0 | File:Pleiades supercomputer racks 2.jpg | Oleg Alexandrov | Pleiades supercomputer racks
+2240x1344 | CC BY-SA 4.0 | File:Pleiades supercomputer racks 3.jpg | Oleg Alexandrov | Pleiades supercomputer racks
+2240x1344 | CC BY-SA 4.0 | File:Pleiades supercomputer racks 4.jpg | Oleg Alexandrov | Pleiades supercomputer racks
+2240x1344 | CC BY-SA 4.0 | File:Pleiades supercomputer racks 6.jpg | Oleg Alexandrov | Pleiades supercomputer racks
+3264x4928 | CC BY-SA 4.0 | File:FugakuSupercomputerSC19.jpg | Raysonho @ Open Grid Scheduler / Scalabl | Fugaku supercomputer at SC19. FUJITSU Supercomputer PRIMEHPC FX1000 Rack [1]
+3000x2000 | CC BY 4.0 | File:JUPITER racks with logos of supporters and partners. Copyright- Forschungszentrum Jülich - Sascha Kreklau.jpg | Forschungszentrum Jülich / Sascha Krekla | Jupiter Booster
+=== OpenAI logo
+5408x2717 | CC BY-SA 4.0 | File:Pioneer Building, San Francisco (2019) -1.jpg | HaeB | This is an image of a place or building that is listed on the National Register of Historic Places in the Unit
+6720x4480 | CC BY 2.0 | File:OpenAI logo with magnifying glass (52916339167).jpg | Jernej Furman from Slovenia | OpenAI logo with magnifying glass
+4000x2667 | CC BY 4.0 | File:Visit of OpenAI representatives to the European Commission - P061880-380830.jpg | European Commission - Photographer: Auro | On 26 September 2023, Věra Jourová, Vice-President of the European Commission in charge of Values and Transpar
+4000x2667 | CC BY 4.0 | File:Visit of OpenAI representatives to the European Commission - P061880-90971.jpg | European Commission - Photographer: Auro | On 26 September 2023, Věra Jourová, Vice-President of the European Commission in charge of Values and Transpar
+4000x2667 | CC BY 4.0 | File:Visit of OpenAI representatives to the European Commission - P061880-498432.jpg | European Commission - Photographer: Auro | On 26 September 2023, Věra Jourová, Vice-President of the European Commission in charge of Values and Transpar
+1536x1024 | Public domain | File:OpenAI brain network visualization.png | ChatGPT | OpenAI Brain Network Visualization
+=== OpenAI headquarters Pioneer Building San Francisco
+5408x2717 | CC BY-SA 4.0 | File:Pioneer Building, San Francisco (2019) -1.jpg | HaeB | This is an image of a place or building that is listed on the National Register of Historic Places in the Unit
+=== Anthropic logo
+4000x2667 | CC BY 2.0 | File:Dario Amodei at TechCrunch Disrupt 2023 01.jpg | TechCrunch | Dario Amodei at TechCrunch Disrupt 2023
+2400x1800 | Public domain | File:Marginalisiertes Wissen Eine Wikipedia fuer alle.png | Claude (Anthropic), used via Claude Desi | Marginalisiertes Wissen Eine Wikipedia fuer alle
+10000x5000 | CC BY 4.0 | File:All-sky ultraviolet map of the Milky Way galaxy (uv-galex-anthropic-bmenard-reproject).jpg | Data: GALEX and Swift-UVOT (NASA), FIMS/ | An all-sky ultraviolet map of the Milky Way galaxy, constructed from data captured by NASA’s GALEX space teles
+10000x5000 | CC BY 4.0 | File:All-sky ultraviolet map of the Milky Way galaxy (uv-galex-anthropic-bmenard-reproject).tiff | Data: GALEX and Swift-UVOT (NASA), FIMS/ | An all-sky ultraviolet map of the Milky Way galaxy, constructed from data captured by NASA’s GALEX space teles
+=== Dario Amodei
+4000x2667 | CC BY 2.0 | File:Dario Amodei at TechCrunch Disrupt 2023 03.jpg | TechCrunch | Dario Amodei at TechCrunch Disrupt 2023
+4000x2667 | CC BY 2.0 | File:Dario Amodei at TechCrunch Disrupt 2023 01.jpg | TechCrunch | Dario Amodei at TechCrunch Disrupt 2023
+2667x4000 | CC BY 2.0 | File:Dario Amodei at TechCrunch Disrupt 2023 02.jpg | TechCrunch | Dario Amodei at TechCrunch Disrupt 2023
+4000x2666 | CC BY 2.0 | File:Dario Amodei at TechCrunch Disrupt 2023 04.jpg | TechCrunch | Dario Amodei at TechCrunch Disrupt 2023
+4000x2667 | CC BY 2.0 | File:Dario Amodei at TechCrunch Disrupt 2023 05.jpg | TechCrunch | Dario Amodei at TechCrunch Disrupt 2023
+4000x2667 | CC BY 2.0 | File:Dario Amodei at TechCrunch Disrupt 2023 06.jpg | TechCrunch | Dario Amodei at TechCrunch Disrupt 2023
+4000x2667 | CC BY 2.0 | File:Dario Amodei at TechCrunch Disrupt 2023 08.jpg | TechCrunch | Dario Amodei at TechCrunch Disrupt 2023
+4000x2666 | CC BY 2.0 | File:Dario Amodei at TechCrunch Disrupt 2023 07.jpg | TechCrunch | Dario Amodei at TechCrunch Disrupt 2023
+1768x2208 | CC BY 2.0 | File:Dario Amodei at TechCrunch Disrupt 2023 02 (cropped).jpg | TechCrunch | Dario Amodei at TechCrunch Disrupt 2023
+=== Sam Altman
+2228x2324 | CC BY 2.0 | File:Sam Altman TechCrunch SF 2019 Day 2 Oct 3 (cropped).jpg | TechCrunch | SAN FRANCISCO, CALIFORNIA - OCTOBER 03: OpenAI Co-Founder &amp; CEO Sam Altman speaks onstage during TechCrunc
+1648x2248 | CC BY 2.0 | File:Sam Altman TechCrunch SF 2019 Day 2 Oct 3 (cropped) (cropped).jpg | TechCrunch | SAN FRANCISCO, CALIFORNIA - OCTOBER 03: OpenAI Co-Founder &amp; CEO Sam Altman speaks onstage during TechCrunc
+1998x1999 | CC BY 2.0 | File:Sam Altman CropEdit James Tamim.jpg | TechCrunch | SAN FRANCISCO, CALIFORNIA - OCTOBER 03: OpenAI Co-Founder &amp; CEO Sam Altman speaks onstage during TechCrunc
+3327x5000 | CC BY 2.0 | File:Sam Altman November 2022.jpg | Village Global | The Grove 2022
+2444x4148 | CC BY 2.0 | File:“Sam Altman” by Village Global (Cropped).jpg | Village Global | Sam Altman at The Grove 2022
+3327x5000 | CC BY 2.0 | File:“Sam Altman” by Village Global.jpg | Village Global | Sam Altman at The Grove 2022
+=== Enigma machine
+5616x3744 | CC BY-SA 2.0 fr | File:Enigma-IMG 0487-black.jpg | Rama | Enigma-K machine of the Swiss Army. Cryptography collection of the Swiss Army headquarters
+
+
+
+
+
+The making of 
+3024x4032 | CC BY-SA 4.0 | File:Enigma Machine A16672 open.agr.jpg | ArnoldReinhold | Enigma Machine A16672. Item on display at the MIT Flea Market, held monthly from April to October on the MIT c
+2806x3024 | CC BY-SA 4.0 | File:Enigma Machine A16672 open close.agr.jpg | ArnoldReinhold | Enigma Machine A16672. Item on display at the MIT Flea Market, held monthly from April to October on the MIT c
+3024x4032 | CC BY-SA 4.0 | File:Enigma Machine A16672 open, letter L pressed.agr.jpg | ArnoldReinhold | Enigma Machine A16672 with cover open. The "L" key is depressed and the "D" light is lit.  Item on display at 
+3590x3024 | CC BY-SA 4.0 | File:Enigma Machine A16672 open plugboard.agr.jpg | ArnoldReinhold | Enigma Machine A16672. Item on display at the MIT Flea Market, held monthly from April to October on the MIT c
+2353x3868 | CC BY-SA 4.0 | File:Enigma Machine A16672 open rt.agr.jpg | ArnoldReinhold | Enigma Machine A16672. Item on display at the MIT Flea Market, held monthly from April to October on the MIT c
+2268x4032 | CC BY-SA 4.0 | File:Enigma machine Luftwaffe.jpg | Carlo Dani | Cifrante Enigma in dotazione alla Luftwaffe, esposta allo International spy museum di Washington
+1536x2048 | CC0 | File:An Enigma machine.jpg | Robert-brook | An Enigma machine
+1944x2592 | CC BY 4.0 | File:SG-41 Enigma Machine on display in Bletchley Park.jpg | Vintage Fan 5678 | SG-41 Enigma Machine on display in Bletchley Park.
+=== encryption padlock
+=== smartphone in hand
+2499x2997 | CC BY-SA 3.0 | File:White smartphone (photo) on a hand adult.jpg | MerveillePédia | The speaker is on the back of the smartphone to take no rain. The absence of edge on 3 sides of 4 reduces the 
+3264x4928 | CC0 | File:Hand-smartphone-technology-calling.jpg | Unknown authorUnknown author | this is an image of a smartphone in contacts.
+5472x3648 | CC0 | File:Hands-coffee-smartphone-technology (23698591814).jpg | www.Pixel.la Free Stock Photos | hands-coffee-smartphone-technology
+2462x1641 | CC0 | File:Smartphone in Hand (Unsplash).jpg | NeONBRAND neonbrand | NeONBRAND Digital Marketing, Las Vegas, United States
+6000x4000 | CC0 | File:Black smartphone in hand (Unsplash).jpg | Dennis Cortés cortes | St. Louis, United States
+5005x3337 | CC0 | File:Smartphone-mobile-hand-technology-internet-finger.jpg | Unknown authorUnknown author | touchphone
+3000x4000 | CC BY-SA 4.0 | File:Hand holding Smartphone.jpg | Mictlancihuatl | A person is holding a smartphone.
+2497x2157 | CC BY-SA 4.0 | File:Instagram app on smartphone (grass background) (cropped).jpg | Santeri Viinamäki (both photo and screen | Instagram app on smartphone.
+4263x2961 | CC BY 2.0 | File:Business and technology concept hand holding smartphone and search bar (52917310335).jpg | Jernej Furman from Slovenia | Business and technology concept hand holding smartphone and search bar
+3000x4000 | CC0 | File:SZ 深圳 Shenzhen Metro passenger hand with smartphone February 2024 R12S 01.jpg | HOWMKAM Tsez Taosp | SZ 深圳 Shenzhen Metro passenger hand with smartphone in February 2024
+4000x3000 | CC0 | File:SZ Shenzhen man in white shirt long sleeve May 2024 R12S human hand holding smartphone.jpg | TANNMY NAISZE Wanguo | SZ Shenzhen man in white shirt long sleeve in May 2024 human hands
+=== mobile phone messaging
+2816x2112 | CC BY 2.5 | File:Mobile Phone Redirected Message.jpg | User:HAH | Meldung auf einem Mobil Telefon
+4000x3000 | Public domain | File:Mobile phone spam Vi.jpg | Phó Nháy | Mobile phone spam in Viet Nam
+2099x3000 | CC BY-SA 4.0 | File:Mobile phone text messages.jpg | BardotD | Mobile phone text messages, mobile queue
+3372x5051 | CC BY 2.0 | File:Close up of woman using mobile smart phone and sending messages.jpg | Shixart1985 | Close up of woman using mobile smart phone and sending messages
+=== online banking laptop
+=== bank building facade
+Traceback (most recent call last):
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 47, in <module>
+    for i in search(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 12):
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 39, in search
+    r = api(action="query", list="search", srsearch=q + " filetype:bitmap", srnamespace=6, srlimit=n)
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 19, in api
+    raise RuntimeError("429 persistant")
+RuntimeError: 429 persistant
+=== hospital corridor
+4280x3209 | CC0 | File:Corridor on the second level - NÄL hospital 1.jpg | W.carter | Corridor on the second level in Norra Älvsborgs Länssjukhus (Northern Älvsborg county hospital) - NÄL, Trollhä
+3283x3283 | CC0 | File:Corridor on the second level - NÄL hospital 2.jpg | W.carter | Corridor on the second level in Norra Älvsborgs Länssjukhus (Northern Älvsborg county hospital) - NÄL, Trollhä
+3211x3211 | CC0 | File:Corridor on the second level - NÄL hospital 3.jpg | W.carter | Corridor on the second level in Norra Älvsborgs Länssjukhus (Northern Älvsborg county hospital) - NÄL, Trollhä
+2250x4000 | CC BY-SA 4.0 | File:Hospital corridor of Sir Ganga Ram Hospital.jpg | Nalbarian | Hospital corridor of Sir Ganga Ram Hospital, New Delhi
+4032x2268 | CC BY-SA 2.0 | File:Corridor, Amersham Hospital - geograph.org.uk - 7628891.jpg | Bryn Holmes | Corridor, Amersham Hospital
+=== hospital computer
+2879x1849 | Public domain | File:Hospital at Scutari 2a.jpg | Day &amp; Son | One of the wards of the hospital at Scutari / W. Simpson del. ; E. Walker lith. ; Day &amp; Son, Lithrs. to th
+2736x3648 | CC BY-SA 3.0 | File:Hospital computer in Colorado, December 2011.jpg | Jmonifi | 
+2592x1944 | CC BY-SA 3.0 | File:Automatic Blood Pressure Meter and Nursing Information Computer at SNU Hospital ward.jpg | U2em | 서울대학교병원 자동혈압측정계
+3970x2609 | CC BY 4.0 | File:'One of the wards in the hospital at Scutari'. Wellcome M0007724 - restoration, cropped.jpg | William Simpson (artist, 1823–1899)
+E. W | Iconographic Collections. Keywords: E. Walker; Florence Nightingale; W.J. Simpson
+1600x1200 | CC BY-SA 4.0 | File:Castle Peak Hospital Computer training workshop 201612.jpg | Wpcpey | Castle Peak Hospital Computer training workshop
+3024x4032 | CC BY-SA 4.0 | File:Princess Alexandra Hospital nurse with mobile computer work station.jpg | Kgbo | Princess Alexandra Hospital
+2048x1536 | CC BY 2.0 | File:Computer Lab (5578418710).jpg | johnrosman | Computer Lab
+4128x2322 | CC BY-SA 4.0 | File:Medico de un hospital de la pandemia Covid-19.jpg | Pablo Jarrín | Pablo Jarrín, Medico de un hospital de la pandemia Covid-19
+2840x1900 | Public domain | File:A technician enters data into a computer at Gorgas Army Hospital - DPLA - 2300987e22c18aeeb904c6c80c26a36e.jpeg | Department of Defense. American Forces I | The original finding aid described this photograph as: Base: Fort Clayton Country: Panama (PAN) Scene Camera O
+1864x2804 | CC BY 2.0 | File:Portable Information station, nurse, computer, hand wipes, 9th floor, Virginia Mason Hospital, Seattle, Washington, USA (4538042093).jpg | Wonderlane from Seattle, USA | Portable Information station, nurse, computer, hand wipes, 9th floor, Virginia Mason Hospital, Seattle, Washin
+4032x3024 | CC BY-SA 4.0 | File:Printouts from the Xerox 1200 Computer Printing System.jpg | Jonathan Schilling | Some examples of use of the Xerox 1200 Computer Printing System at the Mount Sinai Medical Center from 1979 to
+=== stock exchange trading floor
+3442x4319 | Public domain | File:Trading floor, New York Stock Exchange, New York, New York LCCN2011630168.tif | Carol M. Highsmith | Title: Trading floor, New York Stock Exchange, New York, New York
+Physical description: 1 transparency : color
+4793x6106 | Public domain | File:Trading floor of the New York Stock Exchange, New York City LCCN2011632435.tif | Carol M. Highsmith | Title: Trading floor of the New York Stock Exchange, New York City
+Physical description: 1 transparency : colo
+2388x1598 | Public domain | File:New York Stock Exchange trading floor on Wall Street, New York, New York LCCN2011634218.tif | Carol M. Highsmith | Title: New York Stock Exchange trading floor on Wall Street, New York, New York
+Physical description: 1 transp
+6000x4000 | CC BY-SA 4.0 | File:Frankfurt Stock Exchange (Ank Kumar) 01.jpg | Ank Kumar | Frankfurt Stock Exchange  (Ank Kumar)
+6000x4000 | CC BY-SA 4.0 | File:Frankfurt Stock Exchange (Ank Kumar) 02.jpg | Ank Kumar | Frankfurt Stock Exchange  (Ank Kumar)
+6000x4000 | CC BY-SA 4.0 | File:Frankfurt Stock Exchange (Ank Kumar) 04.jpg | Ank Kumar | Frankfurt Stock Exchange  (Ank Kumar)
+6000x4000 | CC BY-SA 4.0 | File:Frankfurt Stock Exchange (Ank Kumar) 05.jpg | Ank Kumar | Frankfurt Stock Exchange  (Ank Kumar)
+6000x4000 | CC BY-SA 4.0 | File:Frankfurt Stock Exchange (Ank Kumar) 03.jpg | Ank Kumar | Frankfurt Stock Exchange  (Ank Kumar)
+6000x4000 | CC BY-SA 4.0 | File:Frankfurt Stock Exchange (Ank Kumar) 07.jpg | Ank Kumar | Frankfurt Stock Exchange  (Ank Kumar)
+6000x4000 | CC BY-SA 4.0 | File:Frankfurt Stock Exchange (Ank Kumar) 08.jpg | Ank Kumar | Frankfurt Stock Exchange  (Ank Kumar)
+2229x2840 | Public domain | File:Standard Stock and Mining Exchange trading floor, Toronto.png | The Financial Post | Two photographs of the trading floor of the Standard Stock and Mining Exchange in Toronto
+3802x2510 | CC BY-SA 4.0 | File:London Stock Exchange 78gf221.jpg | Gillfoto | The London Stock Exchange; trading floor ended in October 1986.
+Photograph taken while at Epsom School of Art 
+=== container port logistics
+3000x1996 | Public domain | File:Floating causeway brings relief aid into Port international de Port-au-Prince 2010-02-08.jpg | LS1 Kelly Chastain | A floating causeway delivers relief aid from Military Sealift Command ships in Port-au-Prince, Haiti, Feb. 8, 
+3957x2826 | Public domain | File:U.S. Navy Boatswain's Mate 1st Class Jason Fullenkamp, with Amphibious Construction Battalion 2, unloads a container via the Joint Logistics Over-the-Shore (JLOTS) system in Port-au-Prince, Haiti 100208-N-HX866-005.jpg | MCC Spike Call | U.S. Navy Boatswain's Mate 1st Class Jason Fullenkamp, with Amphibious Construction Battalion 2, unloads a con
+6016x4016 | CC BY-SA 4.0 | File:Inland Terminal Veghel BV, Van Berkel Logistics - 01.jpg | J187B | Container terminal of Van Berkel Logistics at the Inland Port of Veghel
+2000x1339 | Public domain | File:Joint Logistics Over the Shore 2008 DVIDS106688.jpg | Sgt. Stephen Proctor | Soldiers with the 7th Transportation Group's 331st Tansportation Company, the Army's only floating causeway co
+4032x3016 | CC BY-SA 4.0 | File:Reefer on container chassis.jpg | TrainLearnGrow | Some Reefer (40 feet) container loaded on container chassis in the port of Leixoes, Portugal.
+from https://log
+4032x3024 | CC BY-SA 4.0 | File:Container depot.jpg | TrainLearnGrow | A container depot, near the port of Leixoes, used to store empty containers while they wait for their next tri
+6172x4115 | Public domain | File:Exercise Joint Viking 25- Port Operations (8932369).jpg | U.S. Marine Corps photo by Cpl. Alfonso  | A U.S. Marine with Combat Logistics Battalion 2, Combat Logistics Regiment 2, 2nd Marine Logistics Group, lift
+6211x4141 | Public domain | File:Exercise Joint Viking 25- Port Operations (8932370).jpg | U.S. Marine Corps photo by Cpl. Alfonso  | A U.S. Marine with Combat Logistics Battalion 2, Combat Logistics Regiment 2, 2nd Marine Logistics Group, lift
+5348x3565 | Public domain | File:3rd MLG and ROK POG Coordinate Container Movements at Chinhae Port (8886080).jpg | U.S. Marine Corps photo by Cpl. Abigail  | Lt. Col. James Workman, second to the left, the officer in charge of the Arrival and Assembly Operations Group
+5395x3597 | Public domain | File:CORE 26 - Logistics Marines Conduct Port Operations for Arctic Exercise (9518211).jpg | U.S. Marine Corps photo by Cpl. Apollo W | U.S. Marine Corps quadruple containers are loaded onto a Logistics Vehicle System Replacement during port oper
+6115x4077 | Public domain | File:CORE 26 - Logistics Marines Conduct Port Operations for Arctic Exercise (9518214).jpg | U.S. Marine Corps photo by Cpl. Apollo W | U.S. Marine Corps Cpl. David Andrade, a logistics specialist with Combat Logistics Battalion 6, Combat Logisti
+=== IBM Q System One quantum computer
+2299x1725 | CC BY-SA 2.0 | File:PhotonQ-Demis Hassabis on Artificial Playful Intelligence (15366514658) (2).jpg | PhOtOnQuAnTiQuE from Earth France | The next big frontier is the mind and brain
+"When we were kids, we felt like the space age was imminent," says
+1667x2500 | Public domain | File:IBM Q system (27274387309).jpg | IBM España | IBM Q Network ofrece a las organizaciones recursos y conocimientos, así como acceso a los ordenadores cuántico
+5166x3584 | CC BY 2.0 | File:IBM Q system (Fraunhofer 2).jpg | IBM Research | IBM Quantum System One in Ehningen, Germany.
+5472x3648 | CC BY 2.0 | File:IBM Q System One (Fraunhofer) installation.jpg | IBM Research | IBM engineers in Germany working on the IBM Quantum System One in Ehningen, Germany.
+4016x6014 | CC BY 4.0 | File:IBM Quantum System One on display at O'Hare International Airport.jpg | Brainandforce | The IBM Quantum System One on display at Terminal 1 of Chicago O'Hare International Airport, in collaboration 
+=== quantum computer dilution refrigerator
+7680x7680 | CC BY 4.0 | File:XLD Pulse-Tube-Type Large Frame Dilution Refrigerator Cryostat.png | OJB Quantum | A milliKelvin range, cryogen free cryostat. Bare wiring chassis is shown with a minimal configuration. Made wi
+6144x8160 | CC BY 4.0 | File:IBM Quantum System One.jpg | OJB Quantum | Photo of an IBM Quantum System One, taken at the ThinkLab of IBM's TJ Watson Research Center in Yorktown Heigh
+3840x7680 | CC BY 4.0 | File:Dilution Fridge 009 8K.png | OJB Quantum | A millikelvin range large frame dilution refrigerator, with high bandwidth ribbon-like cables installed and th
+7860x7860 | CC BY 4.0 | File:Dilution Fridge with Quantum Processors Enclosed 008 8K.png | OJB Quantum | A high bandwidth millikelvin range large frame dilution refrigerator, with high bandwidth ribbon-like cables i
+3840x3840 | CC BY 4.0 | File:Quantum Computer with Dispersive Background 002.png | OJB Quantum | Rendering of a dilution refrigerator with dispersive dark background art.
+7680x4320 | CC BY 4.0 | File:Cryogenic Flex Cables and Coaxial Cables.png | OJB Quantum | Rendering of cryogenic flex cables and coaxial cables typically used in dilution refrigerators and quantum com
+5120x2880 | CC BY 4.0 | File:Cryogenic Coaxial Cables and Cryogenic Flex Cables with Dispersive Background.png | OJB Quantum | Render of a cryogenic cable array used in dilution refrigerators and quantum measurement systems, such as thos
+7680x4320 | CC BY 4.0 | File:Cryogenic Coaxial Cables and Cryogenic Flex Cables with Dispersive Reflections.png | OJB Quantum | Render of a cryogenic cable array used in dilution refrigerators and quantum measurement systems, such as thos
+=== Sycamore quantum processor
+1920x1080 | CC BY 3.0 | File:Google Sycamore Chip 001.png | Google (https://www.youtube.com/channel/ | Screenshots from a video by Google showing the Sycamore quantum computer processor.
+=== quantum computer chip
+Traceback (most recent call last):
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 47, in <module>
+    for i in search(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 12):
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 42, in search
+    res = [i for i in infos(titles) if i["w"] >= minw and any(l in i["licence"].lower() for l in LIBRES)]
+                      ~~~~~^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 24, in infos
+    r = api(action="query", titles="|".join(titles), prop="imageinfo",
+            iiprop="url|size|extmetadata|mime|sha1", iiurlwidth=width)
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 19, in api
+    raise RuntimeError("429 persistant")
+RuntimeError: 429 persistant
+=== NIST headquarters Gaithersburg
+6068x4599 | Public domain | File:Cryogenics 025.jpg | National Institute of Standards and Tech | The main Radio Building (foreground) was headquarters for the newly reorganized Central Radio Propogation Labo
+2100x1500 | Public domain | File:MOU with Netherlands Forensic Institute (8267242329).jpg | National Institute of Standards and Tech | NIST Associate Director for Laboratory Programs Willie May watches as Tjark Tjin-A-Tsoi, Chief Executive Offic
+=== National Institute of Standards and Technology laboratory
+4551x5816 | Public domain | File:Dynamometer measuring apparent flame velocity in an engine cylinder in the Dynamometer Laboratory at NBS.jpg | National Institute of Standards and Tech | One of the dynamometers for the testing of an automotive engine in the Dynamometer Laboratory of the Bureau of
+6027x4912 | Public domain | File:Rayleigh differential refractometer at the Automotive Laboratory of the National Bureau of Standards.jpg | National Institute of Standards and Tech | A Rayleigh differential refractometer (interferometer) at the Automotive Laboratory at NBS utilizes interferen
+8129x10165 | Public domain | File:New method of making pottery. Washington, D.C., June 17. Receiving end of the new electrically heated 45 foot tunnel kiln at the National Bureau of Standards. This kiln makes it possible to LCCN2016877952.jpg | Harris &amp; Ewing, photographer | Title: New method of making pottery. Washington, D.C., June 17. Receiving end of the new electrically heated 4
+2208x1568 | No restrictions | File:Laboratory facility attributed to U.S. Bureau of Standards - DPLA - 6f36152f912b32da4202ccc2388d8d42.jpg |  | General view of an unidentified laboratory facility looking toward the chief's office from the perspective of 
+2160x1556 | No restrictions | File:Laboratory facility attributed to U.S. Bureau of Standards - DPLA - a9cb99ff897de88b65142764275bfefe.jpg |  | General view of an unidentified laboratory facility looking toward the supply store from the perspective of th
+2048x1372 | No restrictions | File:Laboratory assistant at mixed acid work bench - DPLA - ac212d825cfb8296b6eb36b53d87e182.jpg |  | General view of a laboratory assistant, identified as "Mac May," posed at a work bench for mixed acid material
+=== United States Capitol
+Traceback (most recent call last):
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 47, in <module>
+    for i in search(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 12):
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 42, in search
+    res = [i for i in infos(titles) if i["w"] >= minw and any(l in i["licence"].lower() for l in LIBRES)]
+                      ~~~~~^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 24, in infos
+    r = api(action="query", titles="|".join(titles), prop="imageinfo",
+            iiprop="url|size|extmetadata|mime|sha1", iiurlwidth=width)
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 19, in api
+    raise RuntimeError("429 persistant")
+RuntimeError: 429 persistant
+=== White House
+Traceback (most recent call last):
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 47, in <module>
+    for i in search(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 12):
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 39, in search
+    r = api(action="query", list="search", srsearch=q + " filetype:bitmap", srnamespace=6, srlimit=n)
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 19, in api
+    raise RuntimeError("429 persistant")
+RuntimeError: 429 persistant
+=== Shanghai Pudong skyline night
+3456x1957 | CC BY-SA 3.0 | File:Shanghai-pudong night.jpg | Wechselberger | View at Shanghai Pudong from the Eton Hotel
+5953x2768 | CC BY 3.0 | File:Shanghai Pudong Skyline - panoramio.jpg | Diarrhea | Shanghai Pudong Skyline
+2832x1800 | CC BY-SA 4.0 | File:Shanghai Skyline from a tour boat (Pudong).jpg | Peter K Burian | Tourism is a major industry in Shanghai
+10200x5100 | CC BY-SA 4.0 | File:Pudong Shanghai November 2017 HDR panorama.jpg | King of Hearts | HDR panorama of Pudong, Shanghai, China. Stitched from 12 individual images (4 vertical segments x 3 exposures
+3872x2592 | CC BY 2.0 | File:Pudong at Night (10274142876).jpg | Gonzalo Pineda Zuniga from Calgary, AB,  | Shanghai, China
+3872x2592 | CC BY 2.0 | File:Pudong at Night (10274037574).jpg | Gonzalo Pineda Zuniga from Calgary, AB,  | Shanghai, China
+18756x8588 | CC BY-SA 2.0 | File:Pudong night skyline viewed from the Bund in Shanghai (41199899084).jpg | David Zhang from Canada | Panorama stitches with 18756x8588 pixels
+
+(IMG_13428-Pano-Edit-2)
+6272x4158 | CC BY-SA 2.0 | File:Pudong CBD viewed from the North Bund in Shanghai.jpg | David Zhang from Canada | Pudong CBD viewed from the North Bund in Shanghai
+5337x3558 | CC BY-SA 4.0 | File:Pudong skyline at dusk.jpg | Lloyd Tudor | The skyline of Pudong at dusk
+5703x3802 | CC BY-SA 4.0 | File:The skyline of Pudong at night.jpg | Lloyd Tudor | The skyline of Pudong at night, with buildings lit up.
+=== Shenzhen skyline
+25408x6304 | CC BY-SA 4.0 | File:Skyline of Shenzhen from Hong Kong.jpg | Sparktour | Skyline of Shenzhen from Hong Kong
+8192x5464 | CC BY-SA 4.0 | File:TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE (33).jpg | Dinkun Chen | TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE
+8192x5464 | CC BY-SA 4.0 | File:TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE (35).jpg | Dinkun Chen | TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE
+8192x5464 | CC BY-SA 4.0 | File:TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE (10).jpg | Dinkun Chen | TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE
+8192x5464 | CC BY-SA 4.0 | File:TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE (13).jpg | Dinkun Chen | TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE
+8192x5464 | CC BY-SA 4.0 | File:TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE (14).jpg | Dinkun Chen | TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE
+5464x8192 | CC BY-SA 4.0 | File:TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE (17).jpg | Dinkun Chen | TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE
+8192x5464 | CC BY-SA 4.0 | File:TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE (19).jpg | Dinkun Chen | TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE
+8192x5464 | CC BY-SA 4.0 | File:TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE (24).jpg | Dinkun Chen | TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE
+8192x5464 | CC BY-SA 4.0 | File:TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE (25).jpg | Dinkun Chen | TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE
+8192x5464 | CC BY-SA 4.0 | File:TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE (26).jpg | Dinkun Chen | TOP OF THE DIWANG BUILDING SEE SHENZHEN SKYLINE
+4608x3456 | CC0 | File:Skyline in Shenzhen (20250327).jpg | Fumikas Sagisavas | Skyline in Shenzhen
+=== European Parliament Strasbourg
+Traceback (most recent call last):
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 47, in <module>
+    for i in search(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 12):
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 39, in search
+    r = api(action="query", list="search", srsearch=q + " filetype:bitmap", srnamespace=6, srlimit=n)
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 19, in api
+    raise RuntimeError("429 persistant")
+RuntimeError: 429 persistant
+=== Berlaymont European Commission flags
+Traceback (most recent call last):
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 47, in <module>
+    for i in search(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 12):
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 39, in search
+    r = api(action="query", list="search", srsearch=q + " filetype:bitmap", srnamespace=6, srlimit=n)
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 19, in api
+    raise RuntimeError("429 persistant")
+RuntimeError: 429 persistant
+=== silicon wafer
+2000x2000 | CC BY-SA 3.0 | File:12-inch silicon wafer.jpg | Peellden | A 12-inch silicon wafer
+2343x2343 | CC BY-SA 4.0 | File:Unmetallised Silicon Heterojunction solar cell precursor.jpg | Radiotrefoil | A Silicon Heterojunction solar cell precursor composed of a M6 sized monocrystalline silicon wafer sputtered w
+3286x2041 | CC BY-SA 4.0 | File:Multicrystalline silicon wafer with thin film iridescence.jpg | Radiotrefoil | A multicrystalline silicon wafer which has had a thin film of silicon nitride (on the order of 100 nanometres 
+1535x1157 | CC BY-SA 2.0 | File:Wafer 20110212.jpg | Sangitiana Fararano | A wafer is a thin slice of semiconductor material , such as a silicon crystal , used in the fabrication of int
+6028x4012 | CC BY-SA 2.0 | File:Silicon Wafer 20190210.jpg | Enrique Jiménez | View of a silicon wafer with color gradients.
+6720x4480 | CC BY 2.0 | File:5C2A5953R - 49913961083 – Silicon Wafer 20200519.jpg | Rob Bulmahn | View of a silicon wafer with color gradients.
+6720x4480 | CC BY 2.0 | File:5C2A5960R – Silicon Wafer 20200519.jpg | Rob Bulmahn | View of a silicon wafer with color gradients.
+3888x2592 | CC BY 2.0 | File:IMaGe 31072R – Silicon Wafer 20120926.jpg | Rob Bulmahn | View of a silicon wafer with color gradients.
+5760x3840 | Public domain | File:Silicon wafer researcher.jpg | U.S. Department of Energy | LAWRENCE LIVERMORE NATIONAL LABORATORY RESEARCHER WILL FABRICATE NEUTRAL INTERFACES ON THIS FINISHED SILICON W
+=== semiconductor fab cleanroom
+1530x2224 | CC BY 2.0 | File:Leak Detection Machine.jpg | Intel Free Press | In the early days, there were no “bunny suits” or gowns and masks that today’s fab technicians wear in state-o
+=== TSMC
+Traceback (most recent call last):
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 47, in <module>
+    for i in search(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 12):
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 39, in search
+    r = api(action="query", list="search", srsearch=q + " filetype:bitmap", srnamespace=6, srlimit=n)
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 19, in api
+    raise RuntimeError("429 persistant")
+RuntimeError: 429 persistant
+=== M-Pesa agent
+6000x4000 | CC BY-SA 2.0 | File:M-PESA mobile money and Equity agent, Nairobi, Kenya.jpg | Fiona Graham | M-PESA mobile money and Equity agent in Nairobi, Kenya.
+3347x4463 | CC BY-SA 4.0 | File:Ugo Chiti - Forte Belvedere - Firenze - settembre 2023 - J.bucciantini.jpg | J.bucciantini | Uno scatto di Ugo Chiti, presso il Forte Belvedere a Firenze, durante le riprese di un documentario su Carlo M
+5020x4480 | CC BY-SA 3.0 | File:Via vincenzo monti 10-12, villino giusti, di ugo chiti, 1909, balcone 03 mensola.JPG | sailko | Via vincenzo monti 10-12, villino giusti, di ugo chiti, 1909, balcone 03 mensola.JPG
+5130x5012 | CC BY-SA 3.0 | File:Via vincenzo monti 10-12, villino giusti, di ugo chiti, 1909, 01.jpg | sailko | Via vincenzo monti 10-12, villino giusti, di ugo chiti, 1909, 01.jpg
+5779x4307 | CC BY-SA 4.0 | File:Via vincenzo monti 10-12, villino giusti, di ugo chiti, 1909, balcone 01.jpg | Francesco Bini | Via Vincenzo Monti (Florence)
+5598x3732 | CC BY-SA 4.0 | File:Via vincenzo monti 10-12, villino giusti, di ugo chiti, 1909, balcone 02 grata.jpg | Francesco Bini | Via Vincenzo Monti (Florence)
+4000x6720 | CC BY-SA 4.0 | File:Via vincenzo monti 10-12, villino giusti, di ugo chiti, 1909, portale 02.jpg | Francesco Bini | Via Vincenzo Monti (Florence)
+4032x2268 | CC0 | File:Commercial street scene in Arusha city centre, showing M-Pesa and NMB Wakala agents.jpg | Brayan Tesha | A commercial street in Arusha city centre. Visible signage includes M-Pesa, NMB Wakala, CRB Wakala, Equity Ban
+=== mobile money Kenya
+2560x1679 | Public domain | File:Japanese destroyer Momo 1944.jpg | maybe Maizuru Naval Arsenal. | Momo(II), Matsu class destroyer of the Imperial Japanese Navy, on trial run off Miyazu.
+2048x1368 | CC BY-SA 4.0 | File:Opera Momo, Cassiopeia, Gigi, Momo and Beppo.jpg | Mplungjan | Photo from Momo and the Time Thieves
+2048x1317 | CC BY-SA 4.0 | File:Opera Momo, Momo and the Grey Gentlemen.jpg | Mplungjan | Photo from Momo and the Time Thieves
+6000x4000 | CC BY-SA 2.0 | File:M-PESA mobile money and Equity agent, Nairobi, Kenya.jpg | Fiona Graham | M-PESA mobile money and Equity agent in Nairobi, Kenya.
+2560x1920 | CC BY-SA 4.0 | File:MOMO TERRACE.jpg | Tokumeigakarinoaoshima | MOMOテラスを撮影。
+2560x1920 | CC BY-SA 4.0 | File:MOMO Terrace.jpg | Tokumeigakarinoaoshima | MOMOテラスを撮影。
+3024x4032 | CC BY-SA 4.0 | File:Buff Momo 5.jpg | Gaurav Dhwaj Khadka | Buff Momo.
+3024x4032 | CC BY-SA 4.0 | File:Buff Momo 8.jpg | Gaurav Dhwaj Khadka | Buff Momo.
+3024x4032 | CC BY-SA 4.0 | File:Buff Momo 10.jpg | Gaurav Dhwaj Khadka | Buff Momo.
+5184x3888 | CC BY-SA 4.0 | File:Lucía León and Momo Hayashi.jpg | JaumeBG | Lucía León of the Wellington Phoenix and Momo Hayashi of Brisbane Roar playing on 10 May 2026.
+=== Kinshasa skyline
+Traceback (most recent call last):
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 47, in <module>
+    for i in search(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 12):
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 39, in search
+    r = api(action="query", list="search", srsearch=q + " filetype:bitmap", srnamespace=6, srlimit=n)
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 19, in api
+    raise RuntimeError("429 persistant")
+RuntimeError: 429 persistant
+=== Kinshasa boulevard du 30 juin
+5616x3744 | CC BY-SA 2.0 | File:Boulevard du 30 juin, Kinshasa.jpg | MONUSCO/Myriam Asmani | A view of downtown Kinshasa, the capital of the Democratic Republic of Congo. The photo shows the Boulevard of
+3872x2592 | CC BY 2.0 | File:2013 Boulevard du 30 juin Kinshasa 8756681993.jpg | Antoine Moens de Hase | Boulevard du 30 juin, Kinshasa, République Démocratique du Congo - 2013
+2110x1581 | CC BY 2.0 | File:2010 Boulevard du 30 juin Kinshasa 4428895979.jpg | Radio Okapi | Boulevard du 30 juin, Kinshasa, 2010
+2560x1920 | CC BY 2.0 | File:2010 boulevard du 30 juin Kinshasa 4428896245.jpg | Radio Okapi | Nuage de poussières. Lot quotidien des usagers du boulevard du 30 juin lorsqu'il n'est pas arrosé.
+
+2010
+1948x1462 | CC BY 2.0 | File:2010 boulevard du 30 juin Kinshasa 4429661264.jpg | Radio Okapi | All the trees that lined the boulevard were cut. There is no more shelter against heat and all kinds of weathe
+3872x2592 | CC BY 2.0 | File:2013 Boulevard du 30 Juin Kinshasa 8756682965.jpg | Antoine Moens de Hase | Boulevard du 30 Juin, Kinshasa - République Démocratique du Congo - 2013
+2800x400 | CC BY 2.0 | File:2013 Boulevard du 30 Juin Kinshasa 8756682965 (cropped).jpg | Antoine Moens de Hase | Boulevard du 30 Juin, Kinshasa - République Démocratique du Congo - 2013
+=== Kinshasa aerial
+5760x3840 | CC BY-SA 2.0 | File:Shores of lake Tanganyika - Uvira (21062605105).jpg | MONUSCO Photos, Abel Kavanagh | Uvira, Rep. Congo
+5346x3407 | CC BY-SA 2.0 | File:26 novembre 2014. Kinshasa, RD Congo. Le fleuve Congo (4 700 km de longueur et un débit de 41 000 m³-s). (16964181555).jpg | MONUSCO Photos | 26 novembre 2014. Kinshasa, RD Congo. Le fleuve Congo (4 700 km de longueur et un débit de 41 000 m³/s). Une v
+5760x3840 | CC BY-SA 2.0 | File:Uvira, Sud Kivu, RD Congo - Vue aérienne de la ville d'Uvira depuis un hélicoptère Puma de la MONUSCO. (24887739354).jpg | MONUSCO Photos | Uvira, Sud Kivu, RD Congo : Vue aérienne de la ville d'Uvira depuis un hélicoptère Puma de la MONUSCO. Photo M
+2656x2028 | Public domain | File:Central Market, Kinshasa, ZNTO.jpg | Zaire National Tourism Office | Central Market, Kinshasa, Zaire
+2672x1928 | Public domain | File:View of Kinshasa, with Pool de Malebo on the Congo River in the background.jpg | Zaire National Tourism Office | View of Kinshasa, with Pool de Malebo on the Congo River in the background
+1592x1284 | CC BY-SA 4.0 | File:Kinshasa city from above, 2020.jpg | EdwinAlden.1995 | Kinshasa, Democratic Republic of the Congo (DRC). The sight of towering buildings, well-paved roads, lush gree
+1940x1322 | Attribution | File:Bahá'í House of Worship, Kinshasa.jpg | Bahá'í International Community | Bahá'í House of Worship in Kinshasa, DR Congo
+1737x1402 | CC BY-SA 4.0 | File:Kinshasa city from above, 2020 leveled.jpg | EdwinAlden.1995 | Kinshasa, Democratic Republic of the Congo (DRC). The sight of towering buildings, well-paved roads, lush gree
+=== telecommunication tower Africa
+1511x2031 | CC BY-SA 3.0 | File:Voorstedelike telekommunikasietorings, Moreleta Park, a.jpg | JMK | Suburban telecommunication towers in Moreleta Park, Pretoria
+4950x3304 | CC BY 2.0 | File:Forum Session - Leapfrogging to 5G (29651586707).jpg | ITU Pictures from Geneva, Switzerland | From left to right Mr. Peter Zimri, Councillor, Independent Communications Authority of South Africa (ICASA) a
+5322x3553 | CC BY 2.0 | File:Forum Session - Leapfrogging to 5G (42779433350).jpg | ITU Pictures from Geneva, Switzerland | From left to right Mr. Mario Maniewicz, Deputy Director, Radiocommunication Bureau, International Telecommunic
+5397x3603 | CC BY 2.0 | File:Forum Session - Leapfrogging to 5G (29651592137).jpg | ITU Pictures from Geneva, Switzerland | From left to right Mr. Mario Maniewicz, Deputy Director, Radiocommunication Bureau, International Telecommunic
+5370x3585 | CC BY 2.0 | File:Forum Session - Leapfrogging to 5G (29651599617).jpg | ITU Pictures from Geneva, Switzerland | From left to right Mr. Abdoulkarim Soumaila, Secretary-General, African Telecommunications Union; Mr. Mario Ma
+3495x2509 | CC BY-SA 4.0 | File:Water- en kommunikasietoring in Witbank, a.jpg | JMK | A water tower in Witbank, Mpumalanga, used besides for various telecommunication antennas and dishes.
+1944x2592 | CC BY-SA 4.0 | File:Telecommunication mast Rotimi8.jpg | Rotimi8 | This is an image with the theme "Home + Habitat in Africa" from:
+=== mobile phone Africa woman
+3464x2309 | CC BY-SA 4.0 | File:Interférence Tunisia, Lights at the Medina.jpg | Amira Guebsi | This photo was taken at the first international light art project in Africa showing a tunisian young woman cap
+5184x3456 | CC BY-SA 4.0 | File:Riding with calling.jpg | Kelvin Mwanasoko | Now days even women are free and confident to ride and move around the city or town with their motorcycles for
+2592x4608 | CC BY-SA 4.0 | File:Virino fotanta per movtelefono sciuron en Gilova bosko.jpg | RG72 | Virino fotanta per movtelefono sciuron en Gilova bosko. Tjumeno, Rusio.
+2592x4608 | CC BY-SA 4.0 | File:Palaco de Geedziĝo (Tjumeno) 04.jpg | RG72 | Palaco de Geedziĝo. Tjumeno, Rusio.
+2432x4318 | CC BY-SA 4.0 | File:Kandelfesta katedralo (Jalutorovsko) 02.jpg | RG72 | La Kandelfesta katedralo. Jalutorovsko, Tjumena provinco, Rusio.
+2592x4608 | CC BY-SA 4.0 | File:Amuzejo Jalutorovska fortikaĵo 05.jpg | RG72 | Amuzejo Jalutorovska fortikaĵo. Jalutorovsko, Tjumena provinco, Rusio.
+4608x2592 | CC BY-SA 4.0 | File:Aleo en la Kandelfesta placo (Jalutorovsko) 01.jpg | RG72 | Aleo en la Kandelfesta placo. Jalutorovsko, Tjumena provinco, Rusio.
+3024x4032 | CC BY-SA 4.0 | File:Baby Care.jpg | WomanON | Baby care with love from the best Nanny
+=== Lagos skyline
+Traceback (most recent call last):
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 47, in <module>
+    for i in search(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 12):
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 42, in search
+    res = [i for i in infos(titles) if i["w"] >= minw and any(l in i["licence"].lower() for l in LIBRES)]
+                      ~~~~~^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 24, in infos
+    r = api(action="query", titles="|".join(titles), prop="imageinfo",
+            iiprop="url|size|extmetadata|mime|sha1", iiurlwidth=width)
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 19, in api
+    raise RuntimeError("429 persistant")
+RuntimeError: 429 persistant
+=== Nairobi skyline
+5202x3468 | CC BY-SA 4.0 | File:Buffalo Nairobi Skyline Savannah Kenya May19 R1600769.jpg | This Photo was taken by Timothy A. Gonsa | Buffalo and Nairobi skyline, Nairobi National Park, Kenya
+5314x2989 | CC BY-SA 4.0 | File:Nairobi Skyline Savannah Kenya May19 R1600687.jpg | This Photo was taken by Timothy A. Gonsa | Nairboi skyline from the savannah of Nairobi National Park, Kenya
+6000x4000 | CC BY 4.0 | File:Male maasai Ostrich facing the Nairobi Skyline from the Nairobi National park.jpg | Shadychiri | Male Maasai Ostrich facing the Nairobi Skyline from the Nairobi National park
+6000x4000 | CC BY 4.0 | File:A clash of worlds - Nairobi skyline from the Nairobi National park.jpg | Shadychiri | a clash of worlds - Nairobi skyline from the Nairobi National park
+4000x3000 | CC BY 4.0 | File:Skyline of Nairobi 03.jpg | Cynthia Omondi | An elevated panoramic view of Nairobi, Kenya, taken from the rooftop helipad of the Kenyatta International Con
+4000x3000 | CC BY 4.0 | File:Skyline of Nairobi 04.jpg | Cynthia Omondi | An elevated panoramic view of Nairobi, Kenya, taken from the rooftop helipad of the Kenyatta International Con
+4000x3000 | CC BY 4.0 | File:Skyline of Nairobi 02.jpg | Cynthia Omondi | An elevated panoramic view of Nairobi, Kenya, taken from the rooftop helipad of the Kenyatta International Con
+4000x3000 | CC BY 4.0 | File:Skyline of Nairobi 05.jpg | Cynthia Omondi | An elevated panoramic view of Nairobi, Kenya, taken from the rooftop helipad of the Kenyatta International Con
+4000x3000 | CC BY 4.0 | File:Skyline of Nairobi 07.jpg | Cynthia Omondi | An elevated panoramic view of Nairobi, Kenya, taken from the rooftop helipad of the Kenyatta International Con
+4000x3000 | CC BY 4.0 | File:Skyline of Nairobi 06.jpg | Cynthia Omondi | An elevated panoramic view of Nairobi, Kenya, taken from the rooftop helipad of the Kenyatta International Con
+4000x3000 | CC BY 4.0 | File:Skyline of Nairobi 08.jpg | Cynthia Omondi | An elevated panoramic view of Nairobi, Kenya, taken from the rooftop helipad of the Kenyatta International Con
+6960x4640 | CC BY 4.0 | File:Nairobi skyline featuring Nyayo House, Teleposta Towers, and I&M Bank Tower.jpg | They were provided by spartan photograph | Panoramic skyline view of central Nairobi showing Nyayo House (left), Teleposta Towers with its telecommunicat
+=== submarine cable landing
+2144x1424 | CC BY-SA 3.0 | File:Submarine Cable Landing House.jpg | Fayhoo | ​海底电缆登陆局房 逸仙路3901号
+3264x2448 | CC0 | File:Landing of the submarine cable, Port Darwin, 7 November 1871(GN01968).jpg | State Government Photographer | This image shows a momentous event in Australian history: the landing of the submarine telegraph cable from Lo
+3220x2062 | CC BY-SA 4.0 | File:Submarine Cable - Ifriqiya.jpg | TunContent2024 | Landing of the Ifriqya submarine cable at the Ain Meriem area of Bizerte, Tunisia
+1944x1547 | CC0 | File:CAM-1 – Submarine cable between Sesimbra and Porto Novo, Madeira (schematic map).png | Projecto Clio (map) · Natural Earth (pub | Schematic map of the CAM-1 telephone cable between Sesimbra and Porto Novo on Madeira Island. The coaxial cabl
+1930x1666 | CC0 | File:ATLANTIS-1 – Submarine cable between Burgau, Dakar and Recife (schematic map).png | Projecto Clio (map) · Natural Earth (pub | Bilingual schematic map of the ATLANTIS-1 submarine telephone cable system, which entered service in 1982. Sec
+2062x1584 | CC0 | File:ATLAS – Submarine cable between Burgau and Asilah (schematic map).png | Projecto Clio (map) · Natural Earth (pub | Bilingual schematic map of the ATLAS coaxial submarine telephone cable between Burgau, Portugal, and Asilah, M
+2292x1608 | CC0 | File:EURAFRICA – Four landing points of the 1992 submarine cable system.png | Projecto Clio (map) · Natural Earth (pub | Bilingual map of the four approximate landing points of the EURAFRICA fibre-optic submarine system of 1992. It
+2197x1747 | CC0 | File:SAT-2 – Landing stations and cable branches (1993 fibre-optic system).png | Projecto Clio (map) · Natural Earth (pub | Bilingual map of the SAT-2 fibre-optic submarine system, which entered service in 1993. It marks the approxima
+=== bitcoin coin
+Traceback (most recent call last):
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 47, in <module>
+    for i in search(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 12):
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 42, in search
+    res = [i for i in infos(titles) if i["w"] >= minw and any(l in i["licence"].lower() for l in LIBRES)]
+                      ~~~~~^^^^^^^^
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 24, in infos
+    r = api(action="query", titles="|".join(titles), prop="imageinfo",
+            iiprop="url|size|extmetadata|mime|sha1", iiurlwidth=width)
+  File "/home/user/lukoji-media-engine/focus-monde/ia-securite-internet/scripts/commons.py", line 19, in api
+    raise RuntimeError("429 persistant")
+RuntimeError: 429 persistant
+=== cryptocurrency trading screen
+=== researchers laboratory computer
+1800x2700 | Public domain | File:Computer laboratory.jpg | Linda Bartlett (Photographer) | Title Computer Laboratory
+Description A computer laboratory with rows of machinery. The female technician aids
+3872x2592 | CC BY-SA 2.0 | File:Magnetic tapes of the SDS Sigma 7 mainframe computer - UCLA Boelter 3420 laboratory - 2011.jpg | Andrew "FastLizard4" Adams | These are tapes for the SDS Sigma 7 computer used by the UCLA Boelter 3420 lab, the birthplace of the Internet
+4853x6214 | Public domain | File:HTHP FACILITY COMPUTER NO. 5 IN THE INSTRUMENT RESEARCH LABORATORY IRL ROOM 224 - NARA - 17472770.jpg | Unknown authorUnknown author or not prov | Scope and content:  The original finding aid described this as:
+Capture Date: 7/24/1979
+Photographer: DONALD H
+4241x3455 | Public domain | File:IBM 1800 computer at Exxon Research and Engineering Company laboratory 1971.jpg | Courtesy of Science History Institute,   | View of the IBM 1800 Data Acquisition and Control System computer used to accept and process data from a mass 
+2048x1536 | Public domain | File:NACA Computer at the Lewis Flight Propulsion Laboratory (GRC-1951-C-27174).jpg | NASA Glenn Research Center | A female computer at the National Advisory Committee for Aeronautics (NACA) Lewis Flight Propulsion Laboratory
+2048x1536 | Public domain | File:Computer Plotting Data Points in the Engine Research Building (GRC-1956-C-42046).jpg | NASA Glenn Research Center | A female computer plotting compressor data in the Engine Research Building at the NACA’s Lewis Flight Propulsi
+6287x4191 | CC BY 4.0 | File:MIT Computer Science and Artificial Intelligence Laboratory (CSAIL) (54960889464).jpg | ajay_suresh | Cambridge, MA
+1536x1024 | Public domain | File:Brain–Computer Interface Research Laboratory.png | ChatGPT (OpenAI) | ntegration of brain–computer interface technology, artificial intelligence and robotic systems to interpret hu
+=== programmer coding screen
+5616x3744 | CC BY-SA 3.0 | File:Coding Shots Annual Plan high res-5.jpg | Matthew (WMF) | Trevor Parscal coding in the Wikimedia Foundation offices. The image shows the back of a bearded brunette cauc
+1568x635 | CC BY-SA 4.0 | File:Batch upload user script on Wikimedia Commons, first screen.png | Wilfredo Rodríguez (Wilfredor) | Screenshot of the Batch upload user script on Wikimedia Commons, version 216, before any file is added: the bo
+=== network switch cables
+3008x2000 | CC BY-SA 3.0 | File:Network switches.jpg | ShakataGaNai | Two network switches and CAT5 cables.
+3072x2304 | CC BY-SA 2.5 | File:Switch-and-nest.jpg | The original uploader was J.smith at Eng | A gigabit en:HP-en:ProCurve en:network switch in a nest of Cat5 cables.
+4928x3264 | CC BY-SA 3.0 | File:Netgear Gigabit Switch 5-port.jpg | Simon A. Eugster | A 5-port gigabit ethernet switch by Netgear. The LED above the red plug indicates an existing link (i.e. it is
+1500x1000 | CC BY 2.0 | File:Kabelgewirr (10564703354).jpg | Dirk Vorderstraße | Cisco-Switch mit Netzwerkkabeln, Datum/Uhrzeit: 17.04.2009 10:07:33
+3920x2204 | CC BY-SA 3.0 | File:Network cables and switch.jpg | ProjectManhattan | network cables and switch
+5568x3712 | CC BY-SA 4.0 | File:Poe Switch 8 Port, Power Up Your Network with Ease.jpg | Bkvrova | Are you looking for an efficient and reliable way to power up your network devices? Look no further than a PoE
+5496x3654 | CC0 | File:Raspberry Pi 4 on a network switch.jpg | RAIL P (RAIL.PHOTOGRAPHY) | Raspberry Pi 4 model B sitting on top of a TP-Link TL-SG108E managed network switch
+=== network operations center
+1800x1350 | CC BY 2.0 | File:NOC-IUPUI.jpg | Alan Levine from United States | Iupui
+2560x1920 | CC BY 2.0 | File:NOC-Architel.jpg | Mike Reyher | Technicians in Architel NOC. Technicians in Architel Network Operations Center.
+2592x1944 | Public domain | File:TOC-01.jpg | Mastman49631 at English Wikipedia | View of the ATHOC Technology Operations Center during the ATHENS 2004 Olympic Games.
+2784x1856 | CC BY-SA 3.0 | File:Batelco Network Operations Centre (NOC).JPG | Masdestructive | Batelco's Network Operations Center
+2448x2990 | Public domain | File:7.11.2014 Commissioner O’Rielly visits Iridium’s Satellite Network Operations Center (14467254200).jpg | Federal Communications Commission | Commissioner O’Rielly visits Iridium’s Satellite Network Operations Center, July 11, 2014
+3456x2304 | CC BY 2.0 | File:Emergency Operations Center in Vietnam (36374809624).jpg | CDC Global | In Vietnam, CDC helped develop a network of national EOCs that act as nerve centers for epidemic intelligence.
+4288x2848 | Public domain | File:U.S. Ambassador and Power Information Technology Company CEO Commemorate Opening of Network Operations Center in Lahore (15239289378).jpg | USAID Pakistan | Lahore, October 2, 2014 -- Ambassador Richard Olson and Power Information Technology Company CEO, Hassan Bukha
+2790x2178 | Public domain | File:Space Flight Operations Center in Building 125 316-89ac.jpg | NASA | In October 1962, modifications had just been completed in JPL's Space Flight Operations Center, located in Bui
+8272x6200 | Public domain | File:Watching Over the Deep Space Network Before Artemis II Signal Acquisition.jpg | NASA/JPL-Caltech | Blanca Renteria, Artemis Deep Space Network (DSN) operations chief, monitors data at the Space Flight Operatio
+=== (recherches initiales, relevées depuis la console)
+3000x3002 | Public domain | File:The Blue Marble (remastered).jpg | NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans | Full disk view of the Earth taken on December 7, 1972, by the crew of the Apollo 17 spacecraft
+43200x21600 | Public domain | File:BlackMarble20161km.jpg | NASA Earth Observatory images by Joshua Stevens, using Suomi NPP VIIRS data from Miguel Román, NASA's Goddard Space Flight Center | This composite image shows Earth's night lights as observed in 2016.
+6646x4430 | Public domain | File:City Lights of the United States 2012.jpg | NASA Earth Observatory | This image of the United States of America at night is a composite (2012)
+4960x4000 | Public domain | File:City Lights of Asia and Middle East 2016.png | NASA Earth Observatory | This image shows Earth's night lights as observed in 2016
+11500x11500 | Public domain | File:Africa from low orbiting satellite Suomi NPP.jpg | NASA/NOAA | The image is a composite of six separate orbits taken on January 23, 2012 by the Suomi National Polar-orbiting Partnership satellite
+3888x2592 | CC BY-SA 4.0 | File:Macro circuit board.JPG | Ingo Dierking | Close up of a circuit board with capacitors, transistors and resistors
+3480x4640 | CC0 | File:Ingenico iPP350 payment terminal.jpg | User:Daylon124 | An Ingenico iPP350 credit/debit card terminal in use. This photo was taken in the United Kingdom.
+1873x2667 | CC BY 4.0 | File:P059743-237708.jpg | European Commission | A person making a contactless bank card transaction
+4032x2688 | CC BY 4.0 | File:Koh Chang, Thailand, ATM.jpg | Vyacheslav Argenberg | Bank ATM. Receiving cash. Koh Chang, Thailand.

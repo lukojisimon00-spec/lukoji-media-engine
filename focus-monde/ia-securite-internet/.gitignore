@@ -1,0 +1,10 @@
+# fichiers intermédiaires de rendu
+rendu/
+# séquence NASA complète (1,6 Go) : seuls les extraits utilisés sont versionnés
+ressources/videos/nasa_earth_views_iss.mp4
+# pistes audio régénérables (musique et effets versionnés en FLAC ; le mixage se refait avec src/audio.py)
+audio/musique_originale.wav
+audio/effets.wav
+audio/mixage_final.wav
+audio/_premix.wav
+__pycache__/
