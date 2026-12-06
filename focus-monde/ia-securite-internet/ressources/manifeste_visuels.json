@@ -358,5 +358,41 @@
   "description": "Dario Amodei at TechCrunch Disrupt 2023",
   "source": "Wikimedia Commons",
   "date_telechargement": "2026-12-06"
+ },
+ "openai_commission": {
+  "id": "openai_commission",
+  "titre": "File:Visit of OpenAI representatives to the European Commission - P061880-380830.jpg",
+  "fichier": "ressources/images/openai_commission.jpg",
+  "usage": "Règles mises en place",
+  "url_page": "https://commons.wikimedia.org/wiki/File%3AVisit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg",
+  "url_original": "https://upload.wikimedia.org/wikipedia/commons/8/83/Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg",
+  "url_telechargee": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg/3840px-Visit_of_OpenAI_representatives_to_the_European_Commission_-_P061880-380830.jpg",
+  "w_original": 4000,
+  "h_original": 2667,
+  "w_fichier": 3840,
+  "h_fichier": 2560,
+  "licence": "CC BY 4.0",
+  "auteur": "European Commission - Photographer: Auro",
+  "description": "On 26 September 2023, Věra Jourová, Vice-President of the European Commission in charge of Values and Transpar",
+  "source": "Wikimedia Commons",
+  "date_telechargement": "2026-12-06"
+ },
+ "enigma": {
+  "id": "enigma",
+  "titre": "File:Enigma-IMG 0487-black.jpg",
+  "fichier": "ressources/images/enigma.jpg",
+  "usage": "La cryptographie",
+  "url_page": "https://commons.wikimedia.org/wiki/File%3AEnigma-IMG_0487-black.jpg",
+  "url_original": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Enigma-IMG_0487-black.jpg",
+  "url_telechargee": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Enigma-IMG_0487-black.jpg/1920px-Enigma-IMG_0487-black.jpg",
+  "w_original": 5616,
+  "h_original": 3744,
+  "w_fichier": 1920,
+  "h_fichier": 1280,
+  "licence": "CC BY-SA 2.0 fr",
+  "auteur": "Rama",
+  "description": "Enigma-K machine of the Swiss Army. Cryptography collection of the Swiss Army headquarters",
+  "source": "Wikimedia Commons",
+  "date_telechargement": "2026-12-06"
  }
 }
