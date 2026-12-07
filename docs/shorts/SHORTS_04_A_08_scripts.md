@@ -143,3 +143,13 @@ s'enchaînent comme un livre d'images ; schéma QUELQU'UN → PROBLÈME → SOLU
 - Scènes : nuit + badge « employé du mois » ; vidéo sur téléphone ; vendeur qui court entre boutique, marché, téléphone et WhatsApp ; « SI. » + 4 mini-vidéos ; téléphone + cartes questions/réponses (prix affiché, tous formats, livraison à domicile — aucun prix inventé) ; batterie 100 % et compteur ×1000 ; clap et jours LUN–DIM ; horloge 23:58 → 00:00, notification « Nouveau client », « QUI LUI PARLE ? » ; CTA LUKOJI.
 - Rendu : `rendu/SHORT05_vendeur_de_nuit.mp4`, 1080×1920, 30 i/s, 54,4 s avec la carte slogan, −16,3 LUFS intégrés (voix d'origine à −15,9 LUFS), crête −0,1 dBFS.
 - Droits : produits de la banque commune (marques réelles visibles, dont Lay's) — à vérifier avant publication.
+
+## Montage du Short n° 6 (07/12/2026)
+
+- Modèle motion design : combinaison des deux références de l'utilisateur — Kolize (1600.agency : fond crème, titres
+  mot à mot, mot-clé en pastille, écrans flash, frise 1-2-3 qui se coche) et la mise à jour du Programme Partenaire
+  YouTube (pastilles noires à icône, astérisque rouge, pastille date, pièce en relief, bouton + curseur, scène noire).
+- Page Facebook reconstituée (mode sombre) d'après les captures de la page LUKOJI ; « avant » = page abandonnée fictive
+  « Ma Boutique » ; « après » = page LUKOJI avec les vraies publications de la page. Numéro de téléphone masqué.
+- Voix off : `research/production/shorts/SHORT_06/_clips/voix_off.wav` (47,74 s), non modifiée.
+- Rendu : `rendu/SHORT06_page_vitrine.mp4`, 1080×1920, 30 i/s, 54,1 s avec la carte slogan, −19,0 LUFS, crête −0,5 dBFS.

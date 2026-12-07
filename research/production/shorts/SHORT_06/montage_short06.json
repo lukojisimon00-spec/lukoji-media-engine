@@ -1,0 +1,47 @@
+{
+  "projet": "SHORT_06",
+  "titre_de_travail": "Votre page Facebook, c'est votre vitrine",
+  "modele_motion_design": "combinaison Kolize (1600.agency) + Programme Partenaire YouTube (références de l'utilisateur)",
+  "medias": "captures de la page Facebook LUKOJI (publications), logo Facebook, symbole LUKOJI",
+  "format": "1080x1920, 30 i/s",
+  "duree_voix_s": 47.74,
+  "duree_animation_s": 48.6,
+  "duree_totale_s": 54.1,
+  "voix_off": "posée telle quelle à t = 0 (ni coupe, ni vitesse, ni gain)",
+  "animation": "anim_short06.js, rendu image par image",
+  "marque": {
+    "filigrane": "brand/animations/filigrane_anime_fond_vert_720x240.mp4",
+    "fonds_sombres_filigrane_blanc": [
+      [
+        5.95,
+        9.4
+      ]
+    ],
+    "carte_finale": "brand/animations/intro_slogan_vertical_1080x1920.mp4"
+  },
+  "effets_sonores": {
+    "origine": "research/production/shorts/son_shorts.py (synthèse)",
+    "nombre": 101,
+    "par_type": {
+      "whoosh_court": 14,
+      "whoosh": 16,
+      "texte": 7,
+      "glitch": 6,
+      "boom": 8,
+      "riser": 3,
+      "pop": 17,
+      "bloop_bas": 6,
+      "notif": 3,
+      "bloop": 4,
+      "scintille": 5,
+      "clic": 7,
+      "caisse": 4,
+      "compteur": 1
+    },
+    "crete_dbfs": -12.0
+  },
+  "musique": {
+    "origine": "research/production/shorts/son_shorts.py (composition originale, 116 BPM, mi mineur)",
+    "niveau_lufs_avant_attenuation": -28.0
+  }
+}
