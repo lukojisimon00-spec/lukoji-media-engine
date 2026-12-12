@@ -14,7 +14,7 @@ musique, cinéma, sport, réseaux sociaux). Je ne comprends pas l'anglais : rép
 3. Style : CHAINE = "vedettes-maintenant" — showbiz : rose / magenta et blanc, police Anton, entrées en flash
    blanc, paillettes, cadres polaroïd, rebonds, « CHAPITRE 1, 2… », étiquettes « EXCLU / CARRIÈRE / FORTUNE »
    (modèle etiquette), cartes claires avec le trajet de la star (ville natale → villes du succès) et des
-   étoiles, carton de fin « LES VEDETTES MAINTENANT ». PAS le style or et noir de LES PRÉSIDENTS, ni le style
+   étoiles, carton de fin « LES VEDETTES MAINTENANT. Les stars, leur histoire, maintenant. ». PAS le style or et noir de LES PRÉSIDENTS, ni le style
    bleu de FOCUS MONDE.
 4. Je t'envoie la voix off et son texte. Tu fais TOUT : transcription ; plan à me faire valider ; recherche et
    téléchargement de vidéos libres (au moins 80 % de vidéos, plans de 1 à 2 s, zooms alternés, glissements,
