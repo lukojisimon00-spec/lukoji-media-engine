@@ -57,7 +57,8 @@ M.titre = (o)=>{
     voile.style.opacity=eOut(p(t,0,.35))*(1-sortie);
     if(o.compte){ // texte = préfixe + nombre animé + suffixe, recalculé à chaque image
       const q=eExpo(p(t,.1,1.3)); const v=o.compte.de+(o.compte.a-o.compte.de)*q;
-      t1.textContent=(o.compte.pre||'')+fr(v,o.compte.dec||0)+(o.compte.suf||'');
+      const an=!(o.compte.dec)&&o.compte.a>=1000&&o.compte.a<=2100; // une année s'écrit sans espace : 1957, pas 1 957
+      t1.textContent=(o.compte.pre||'')+(an?String(Math.round(v)):fr(v,o.compte.dec||0))+(o.compte.suf||'');
       t1.style.transform=`scale(${.85+.15*eBack(p(t,0,.5))})`; t1.style.opacity=p(t,0,.2)*(1-sortie);
       t1.style.filter=`drop-shadow(0 5px 14px rgba(0,0,0,.7)) blur(${(1-p(t,0,.3))*10+sortie*12}px)`;
     } else {
@@ -138,17 +139,19 @@ M.liste = (o)=>{
   };
 };
 
-// Question finale : 4 choix qui apparaissent un par un quand la voix les dit.
+// Question finale : 2 à 5 choix qui apparaissent un par un quand la voix les dit.
 M.choix = (o)=>{
   const g = el('div','abs',{left:0,top:0,width:'1920px',height:'1080px'}); S().appendChild(g);
   const voile = el('div','abs',{left:0,top:0,width:'1920px',height:'1080px',background:'rgba(6,8,12,.6)'}); g.appendChild(voile);
   const q = el('div','abs osw ombre',{left:0,width:'1920px',top:'150px',textAlign:'center',fontSize:'84px',color:'#fff',letterSpacing:'2px'},o.question); g.appendChild(q);
+  const N=o.items.length, H=N>4?170:200, Y0=N>4?320:380, DY=N>4?200:250;
   const cartes = o.items.map((it,i)=>{
-    const x = 210+(i%2)*780, y = 380+Math.floor(i/2)*250;
-    const c = el('div','abs',{left:x+'px',top:y+'px',width:'720px',height:'200px',borderRadius:'14px',
+    const seul = N%2===1 && i===N-1;                       // dernier choix seul sur sa ligne : centré
+    const x = seul?600:210+(i%2)*780, y = Y0+Math.floor(i/2)*DY;
+    const c = el('div','abs',{left:x+'px',top:y+'px',width:'720px',height:H+'px',borderRadius:'14px',
       background:'linear-gradient(135deg,rgba(28,32,40,.92),rgba(14,16,22,.92))',boxShadow:'0 14px 40px rgba(0,0,0,.5)',border:'2px solid rgba(214,170,70,.35)'}); g.appendChild(c);
-    const n = el('div','abs osw',{left:'34px',top:'40px',fontSize:'100px',lineHeight:'1',color:'var(--or)'},String(i+1)); c.appendChild(n);
-    const tx = el('div','abs osw',{left:'130px',top:'0',height:'200px',width:'560px',display:'flex',alignItems:'center',fontSize:'50px',lineHeight:'1.05',color:'#fff'},it.txt); c.appendChild(tx);
+    const n = el('div','abs osw',{left:'34px',top:((H-100)/2)+'px',fontSize:'100px',lineHeight:'1',color:'var(--or)'},String(i+1)); c.appendChild(n);
+    const tx = el('div','abs osw',{left:'130px',top:'0',height:H+'px',width:'560px',display:'flex',alignItems:'center',fontSize:(N>4?'46px':'50px'),lineHeight:'1.05',color:'#fff'},it.txt); c.appendChild(tx);
     return {c,it};
   });
   T.draw=(t)=>{const D=o.duree, sortie=eIn(cl((t-(D-.4))/.4));

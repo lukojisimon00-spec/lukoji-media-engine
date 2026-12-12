@@ -85,9 +85,16 @@ class Reserve:
             ex = EXCL.get(fid, [])
             starts = []
             duree = lst[-1][1] if lst else 0
-            for a, b in lst:
-                if any(not (b <= x or a >= y) for x, y in ex): continue
-                a, b = max(a, DEBUT), min(b, duree - QUEUE)
+            self.fin = getattr(self, "fin", {}); self.fin[fid] = duree - .3 - 2.4   # dernier départ possible (plan + fondu)
+            morceaux = []
+            for a, b in lst:                                      # on retire les zones exclues (le reste du plan est gardé)
+                parts = [(a, b)]
+                for x, y in ex:
+                    parts = [q for u, v in parts for q in ((u, min(v, x)), (max(u, y), v)) if q[1] - q[0] > 0]
+                morceaux += parts
+            for a, b in morceaux:
+                d0, q0 = (DEBUT, QUEUE) if duree > 15 else (.3, .3)   # clips très courts : on garde presque tout
+                a, b = max(a, d0), min(b, duree - q0)
                 if b - a < 1.5: continue
                 cands = [a + .2]
                 if b - a > 5:                                       # plan long : plusieurs passages espacés
@@ -113,7 +120,7 @@ class Reserve:
                     return ("v", f, ss, CROP.get(fid, FULL))
             if self.passe.get(fid, 0) >= 3 or not self.orig[fid]: return None
             self.passe[fid] = self.passe.get(fid, 0) + 1          # réserve vide : nouveau passage décalé
-            lst.extend(x + 1.5 * self.passe[fid] for x in self.orig[fid])
+            lst.extend(min(x + 1.5 * self.passe[fid], max(x, self.fin[fid])) for x in self.orig[fid])   # jamais après la fin du clip
 
 
 def decoupage():
