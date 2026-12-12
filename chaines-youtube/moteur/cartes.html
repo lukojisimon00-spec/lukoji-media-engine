@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Oswald;src:url(../polices/Oswald.ttf)}
+@font-face{font-family:Inter;src:url(../polices/Inter.ttf)}
+@font-face{font-family:Bebas;src:url(../polices/BebasNeue-Regular.ttf)}
+@font-face{font-family:Anton;src:url(../polices/Anton-Regular.ttf)}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:#05080c}
+canvas{position:absolute;left:0;top:0}
+</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const Q=new URLSearchParams(location.search), THEME=Q.get('theme')||'les-presidents';
+document.write(`<script src="donnees/${Q.get('donnees')||'monde'}.js"><\/script>`);
+</script>
+<script>
+// Palettes des chaînes : fond (océan), terres, frontières, couleur de mise en avant, police et couleur des textes.
+const PALETTES={
+ 'les-presidents':{ocean:['#0a1824','#03060a'],terre:'#26303c',frontiere:'rgba(150,170,190,.5)',grille:'rgba(120,160,200,.07)',
+   accent:'214,170,70',trait:'255,236,190',lacs:'#0b1823',police:'600 {} Oswald',texte:'#fff',ombre:'rgba(0,0,0,.85)',titre:'#EADFC6',
+   vignette:.65,grain:.05,marque:'point'},
+ 'focus-monde':{ocean:['#0a2350','#020814'],terre:'#10284d',frontiere:'rgba(39,211,255,.55)',grille:'rgba(39,211,255,.10)',
+   accent:'39,211,255',trait:'200,245,255',lacs:'#071a3a',police:'400 {} Bebas',texte:'#fff',ombre:'rgba(0,10,40,.9)',titre:'#BFD6FF',
+   vignette:.55,grain:.03,marque:'carre',lueur:true},
+ 'vedettes-maintenant':{ocean:['#fff1f7','#f6cfe2'],terre:'#ffffff',frontiere:'rgba(255,45,138,.45)',grille:'rgba(255,45,138,.10)',
+   accent:'255,45,138',trait:'255,45,138',lacs:'#f9dbe9',police:'400 {} Anton',texte:'#2A0A22',ombre:'rgba(255,255,255,.9)',titre:'#7a1d52',
+   vignette:.12,grain:.0,marque:'etoile'}};
+const PAL=PALETTES[THEME]||PALETTES['les-presidents'];
+const police=(taille)=>PAL.police.replace('{}',taille);
+</script>
+<script>
+// Cartes animées (données Natural Earth, domaine public). Une caméra (lon, lat, échelle) interpolée entre des clés,
+// des pays qui s'allument, des villes qui pulsent, des trajets qui se tracent, des étiquettes qui apparaissent.
+const C=document.getElementById('c'), X=C.getContext('2d'), W=1920, H=1080;
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), p=(t,a,d)=>cl((t-a)/d);
+const eOut=x=>1-Math.pow(1-x,3), eIO=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eBack=x=>{const c=1.70158,c3=c+1;return 1+c3*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const OR=PAL.accent;
+let O=null, cam={lon:0,lat:0,k:10}, grain=null;
+
+function camAt(t){
+  const ks=O.camera; if(t<=ks[0].t) return ks[0];
+  for(let i=0;i<ks.length-1;i++){const a=ks[i],b=ks[i+1]; if(t<=b.t){const q=eIO((t-a.t)/(b.t-a.t));
+    return {lon:a.lon+(b.lon-a.lon)*q, lat:a.lat+(b.lat-a.lat)*q, k:Math.exp(Math.log(a.k)+(Math.log(b.k)-Math.log(a.k))*q)}}}
+  const z=ks[ks.length-1]; const dt=t-z.t; return {lon:z.lon, lat:z.lat, k:z.k*(1+0.012*dt)}; // léger avancement continu
+}
+const proj=(lon,lat)=>{const c=Math.cos(cam.lat*Math.PI/180);return [W/2+(lon-cam.lon)*cam.k*c, H/2-(lat-cam.lat)*cam.k]};
+function trace(geo){
+  const polys = geo.type==='Polygon'?[geo.coordinates]:geo.coordinates;
+  X.beginPath();
+  for(const poly of polys) for(const ring of poly){ring.forEach((pt,i)=>{const [x,y]=proj(pt[0],pt[1]); i?X.lineTo(x,y):X.moveTo(x,y)}); X.closePath()}
+}
+const PAYS={}; GEO.pays.forEach(f=>PAYS[f.id]=f); GEO.lacs=GEO.lacs||[];
+
+function texte(s,x,y,o){X.save();X.font=o.font;X.textAlign=o.align||'center';X.textBaseline='middle';
+  if(o.ls) X.letterSpacing=o.ls+'px';
+  X.globalAlpha=o.a; X.shadowColor=PAL.ombre; X.shadowBlur=12; X.fillStyle=o.col||PAL.texte; X.fillText(s,x,y); X.restore()}
+function etoile(x,y,r,col,a){X.save();X.globalAlpha=a;X.translate(x,y);X.beginPath();for(let i=0;i<10;i++){const k=i%2?r*.45:r,an=-Math.PI/2+i*Math.PI/5;X.lineTo(Math.cos(an)*k,Math.sin(an)*k)}
+  X.closePath();X.fillStyle=col;X.shadowColor=col;X.shadowBlur=18;X.fill();X.restore()}
+// globe (projection orthographique) pour l'ouverture « FOCUS MONDE » : la Terre tourne puis on plonge vers la cible
+function globe(t){const g=O.globe, q=eIO(p(t,0,g.fin)), lon0=g.lon0+(O.camera[0].lon-g.lon0)*q, lat0=(g.lat0??10)+(O.camera[0].lat-(g.lat0??10))*q;
+  const R=360*(1+q*1.6), cx=W/2, cy=H/2, f=Math.PI/180, c0=Math.cos(lat0*f), s0=Math.sin(lat0*f);
+  const pr=(lo,la)=>{const c=Math.cos(la*f), x=c*Math.sin((lo-lon0)*f), y=c0*Math.sin(la*f)-s0*c*Math.cos((lo-lon0)*f), z=s0*Math.sin(la*f)+c0*c*Math.cos((lo-lon0)*f);return [cx+R*x,cy-R*y,z]};
+  const gr=X.createRadialGradient(cx-R*.3,cy-R*.3,R*.1,cx,cy,R); gr.addColorStop(0,'#123a7a'); gr.addColorStop(1,'#061633');
+  X.beginPath(); X.arc(cx,cy,R,0,7); X.fillStyle=gr; X.shadowColor=`rgba(${OR},.6)`; X.shadowBlur=60; X.fill(); X.shadowBlur=0;
+  for(const pf of GEO.pays){const polys=pf.geo.type==='Polygon'?[pf.geo.coordinates]:pf.geo.coordinates;
+    X.beginPath(); for(const poly of polys) for(const ring of poly){let on=false; for(const pt of ring){const [x,y,z]=pr(pt[0],pt[1]); if(z<0){on=false;continue} on?X.lineTo(x,y):X.moveTo(x,y); on=true}}
+    X.fillStyle=PAL.terre; X.fill(); X.strokeStyle=PAL.frontiere; X.lineWidth=1; X.stroke()}
+  X.beginPath(); X.arc(cx,cy,R,0,7); X.strokeStyle=`rgba(${OR},.8)`; X.lineWidth=3; X.stroke();}
+
+function dessiner(t){
+  cam=camAt(t);
+  // fond : océan sombre + dégradé
+  const g=X.createRadialGradient(W/2,H/2,100,W/2,H/2,1200); g.addColorStop(0,PAL.ocean[0]); g.addColorStop(1,PAL.ocean[1]);
+  X.fillStyle=g; X.fillRect(0,0,W,H);
+  if(O.globe && t<O.globe.fin){globe(t); return}
+  // graticule discret
+  X.strokeStyle=PAL.grille; X.lineWidth=1; const pg=cam.k>60?5:10;
+  for(let lo=-180;lo<=180;lo+=pg){X.beginPath();const a=proj(lo,-80),b=proj(lo,80);X.moveTo(a[0],a[1]);X.lineTo(b[0],b[1]);X.stroke()}
+  for(let la=-80;la<=80;la+=pg){X.beginPath();const a=proj(-180,la),b=proj(180,la);X.moveTo(a[0],a[1]);X.lineTo(b[0],b[1]);X.stroke()}
+  // terres
+  const lw=Math.max(.6,Math.min(2.2,cam.k/40));
+  for(const f of GEO.pays){trace(f.geo); X.fillStyle=PAL.terre; X.fill();}
+  // relief discret : ombre interne via un léger dégradé sur les terres
+  X.save(); X.globalCompositeOperation='source-atop'; X.restore();
+  for(const f of GEO.pays){trace(f.geo); X.strokeStyle=PAL.frontiere; X.lineWidth=lw; if(PAL.lueur){X.shadowColor=`rgba(${OR},.6)`;X.shadowBlur=8} X.stroke(); X.shadowBlur=0}
+  // pays mis en avant
+  for(const h of (O.pays||[])){
+    const a=eOut(p(t,h.t,h.d||.8))*(h.fin!=null?1-p(t,h.fin,.5):1); if(a<=0) continue; const f=PAYS[h.id]; if(!f) continue;
+    const col=h.col||OR, al=h.alpha||.85;
+    X.save(); trace(f.geo); X.shadowColor=`rgba(${col},${.9*a})`; X.shadowBlur=40*a; X.fillStyle=`rgba(${col},${al*a})`; X.fill(); X.restore();
+    trace(f.geo); X.strokeStyle=`rgba(${h.trait||PAL.trait},${a})`; X.lineWidth=lw*1.6; X.stroke();
+    if(h.clignote){const k=.5+.5*Math.sin((t-h.t)*7); trace(f.geo); X.strokeStyle=`rgba(255,90,70,${a*k})`; X.lineWidth=lw*3; X.stroke()}
+  }
+  // provinces (contours pointillés)
+  for(const pr of (O.provinces||[])){const a=eOut(p(t,pr.t,.8)); if(a<=0) continue; const f=(GEO.provinces||[]).find(x=>x.nom===pr.nom); if(!f) continue;
+    X.save(); trace(f.geo); X.fillStyle=`rgba(${pr.col||'230,120,80'},${.28*a})`; X.fill(); X.setLineDash([10,7]); X.strokeStyle=`rgba(255,200,170,${.9*a})`; X.lineWidth=2.2; X.stroke(); X.restore()}
+  // lacs
+  for(const l of GEO.lacs){trace(l.geo); X.fillStyle=PAL.lacs; X.fill(); X.strokeStyle='rgba(110,160,210,.35)'; X.lineWidth=1; X.stroke()}
+  // trajets
+  for(const r of (O.trajets||[])){
+    const q=eIO(p(t,r.t,r.d||1.5)); if(q<=0) continue;
+    const pts=r.pts.map(x=>proj(x[0],x[1])); let L=0; const seg=[]; for(let i=1;i<pts.length;i++){const d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);seg.push(d);L+=d}
+    let rest=L*q; X.save(); X.beginPath(); X.moveTo(pts[0][0],pts[0][1]); let hx=pts[0][0],hy=pts[0][1];
+    for(let i=1;i<pts.length&&rest>0;i++){const d=seg[i-1], f=Math.min(1,rest/d); hx=pts[i-1][0]+(pts[i][0]-pts[i-1][0])*f; hy=pts[i-1][1]+(pts[i][1]-pts[i-1][1])*f; X.lineTo(hx,hy); rest-=d}
+    X.setLineDash(r.tirets?[14,10]:[]); X.lineDashOffset=-t*40; X.strokeStyle=`rgba(${r.col||OR},1)`; X.lineWidth=r.ep||5; X.shadowColor=`rgba(${r.col||OR},.9)`; X.shadowBlur=18; X.stroke(); X.restore();
+    if(PAL.marque==='etoile') etoile(hx,hy,14,'#FFD86B',1); else {X.beginPath(); X.arc(hx,hy,8,0,7); X.fillStyle='#fff'; X.shadowBlur=0; X.fill();}
+    if(r.label&&q>.98){const a=eOut(p(t,r.t+(r.d||1.5),.5)); const m=pts[r.mi??Math.floor(pts.length/2)]; texte(r.label,m[0]+(r.dx||0),m[1]+(r.dy||-34),{font:'600 32px Inter',a,col:PAL.titre})}
+  }
+  // villes
+  for(const v of (O.villes||[])){
+    const a=eOut(p(t,v.t,.4)); if(a<=0) continue; const [x,y]=proj(v.lon,v.lat);
+    if(v.pulse!==false) for(let k=0;k<2;k++){const ph=((t-v.t)*0.8+k*.5)%1; X.beginPath(); X.arc(x,y,10+ph*60,0,7); X.strokeStyle=`rgba(${v.col||OR},${(1-ph)*.8*a})`; X.lineWidth=3; X.stroke()}
+    const rr=(v.r||9)*eBack(p(t,v.t,.4));
+    if(PAL.marque==='etoile') etoile(x,y,rr*2.4,`rgb(${v.col||OR})`,a);
+    else if(PAL.marque==='carre'){X.save();X.translate(x,y);X.rotate(Math.PI/4);X.fillStyle=v.capitale?'#fff':`rgba(${v.col||OR},1)`;X.shadowColor=`rgba(${OR},.9)`;X.shadowBlur=16;X.fillRect(-rr,-rr,2*rr,2*rr);X.restore()}
+    else {X.beginPath(); X.arc(x,y,rr,0,7); X.fillStyle=v.capitale?'#fff':`rgba(${v.col||OR},1)`; X.shadowColor='rgba(0,0,0,.6)'; X.fill();}
+    if(v.capitale){X.beginPath(); X.arc(x,y,(v.r||9)+5,0,7); X.strokeStyle=`rgba(${OR},${a})`; X.lineWidth=3; X.stroke()}
+    if(v.nom) texte(v.nom,x+(v.dx??0),y+(v.dy??-38),{font:(v.taille||'600 34px')+' Inter',a:eOut(p(t,v.t+.2,.5)),align:v.align});
+    if(v.etoile) etoile(x+(v.dx??0)+(v.align==='right'?16:-16)*0, y+(v.dy??-38)-40, 16, '#FFD86B', eOut(p(t,v.t+.3,.4)));
+  }
+  // étiquettes (noms de pays, régions)
+  for(const e of (O.etiquettes||[])){
+    const a=eOut(p(t,e.t,.6))*(e.fin!=null?1-p(t,e.fin,.4):1); if(a<=0) continue; const [x,y]=proj(e.lon,e.lat);
+    const s=e.txt, n=Math.round(s.length*eOut(p(t,e.t,.6+s.length*.02)));
+    texte(s.slice(0,Math.max(n,1)),x,y+(1-a)*14,{font:police((e.taille||'600 64px').split(' ').pop()),a,col:e.col||PAL.texte,ls:e.ls??6});
+  }
+  // vignette + grain
+  const v=X.createRadialGradient(W/2,H/2,500,W/2,H/2,1150); v.addColorStop(0,'rgba(0,0,0,0)'); v.addColorStop(1,`rgba(0,0,0,${PAL.vignette})`);
+  X.fillStyle=v; X.fillRect(0,0,W,H);
+  X.globalAlpha=PAL.grain; if(PAL.grain) X.drawImage(grain,(Math.floor(t*30)*137)%256-256,(Math.floor(t*30)*71)%256-256); X.globalAlpha=1;
+  // titre de carte (haut gauche)
+  if(O.titre){const a=eOut(p(t,.2,.6))*(1-p(t,O.duree-.4,.4));
+    X.save(); X.globalAlpha=a; X.fillStyle=`rgb(${OR})`; X.fillRect(80,92,6*eOut(p(t,.2,.4)),74); X.restore();
+    texte(O.titre,104,114,{font:police('46px'),a,align:'left',ls:5});
+    if(O.sous) texte(O.sous,106,152,{font:'500 26px Inter',a:a*.9,align:'left',col:PAL.titre,ls:2});}
+  // fondu d'entrée / sortie
+}
+function faireGrain(){const g=document.createElement('canvas'); g.width=g.height=2304; const x=g.getContext('2d'); const im=x.createImageData(2304,2304);
+  let s=12345; for(let i=0;i<im.data.length;i+=4){s=(s*1103515245+12345)&0x7fffffff; const v=s%255; im.data[i]=im.data[i+1]=im.data[i+2]=v; im.data[i+3]=255}
+  x.putImageData(im,0,0); return g}
+window.prepare=(o)=>{O=o; if(!grain) grain=faireGrain(); return Promise.resolve(true)};
+Promise.all(['Oswald','Inter','Bebas','Anton'].map(f=>document.fonts.load(`40px ${f}`))).then(()=>{window.pret=true});
+window.frame=(t)=>dessiner(t);
+</script></body></html>

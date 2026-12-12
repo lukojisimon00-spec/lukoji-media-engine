@@ -1,0 +1,304 @@
+"""Montage complet sur la voix off, d'après plan.py (toutes les chaînes).
+
+Plans de 1 à 2 s coupés sur les mots, zoom avant / arrière alternés, glissements aux changements de partie (GLISSE),
+flashs à la couleur de la chaîne, priorité aux VIDÉOS (réserve par source : scenes/segments.json, jamais deux fois le
+même passage), photos jamais répétées dans une partie, cartes animées (renders/cartes/*.mp4) en plans pleins,
+textes en motion design (renders/motion/*.mov transparents) posés par-dessus.
+Usage : python3 monter.py PROJET [--planche]
+  --planche : seulement les planches de contrôle renders/planche_N.jpg (une image par plan) — À REGARDER avant le rendu.
+Sortie : renders/film_muet.mp4 + scenes/decoupage.md
+"""
+import hashlib, json, math, os, random, subprocess, sys
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+from kit import projet, opt, FULL, F
+from motion import fichier as fichier_motion
+
+P, PLAN, CH = projet()
+SRC, PH = P / "assets" / "videos" / "src", P / "assets" / "photos"
+OUT = P / "renders" / "plans"; OUT.mkdir(parents=True, exist_ok=True)
+FPS, W, H = 30, 1920, 1080
+FIN = PLAN.FIN
+CIBLE = opt(PLAN, "CIBLE", 1.25)                 # durée visée d'un plan (s) ; bornes 1,0–1,9 s
+CROP = opt(PLAN, "CROP", {})
+EXCL = opt(PLAN, "EXCL", {})
+DEBUT, QUEUE = opt(PLAN, "DEBUT", 3.0), opt(PLAN, "QUEUE", 6.0)   # on évite le début (titres) et la fin (génériques)
+PARTIES = PLAN.PARTIES
+GLISSE = opt(PLAN, "GLISSE", {})
+MOTION = opt(PLAN, "MOTION", [])
+FLASH = CH["flash"]
+
+
+def gl(t):
+    """Transition glissée qui commence à t (tolérance d'une image)."""
+    if t is None: return None
+    for k, v in GLISSE.items():
+        if abs(k - t) < .06: return v
+    return None
+
+
+def mots():
+    seg = json.load(open(P / "scenes" / "transcription.json"))
+    return sorted({round(w["s"], 2) for s in seg for w in s.get("words", [])})
+
+
+def bornes(a, b, n, ws):
+    """n plans entre a et b, coupes calées sur le début d'un mot quand c'est possible."""
+    random.seed(int(a * 10))
+    base = [(b - a) / n * (1 + random.uniform(-.2, .2)) for _ in range(n)]
+    s = sum(base); base = [x * (b - a) / s for x in base]
+    t, out = a, [a]
+    for x in base[:-1]:
+        t += x
+        cand = [w for w in ws if abs(w - t) <= .2 and 0.9 <= w - out[-1] <= 1.9]
+        out.append(min(cand, key=lambda w: abs(w - t)) if cand else t)
+    out.append(b)
+    return out
+
+
+_LUMA = None
+def lisible(f, t):
+    """Image assez claire et pas uniforme (écarte écrans noirs, cartons unis)."""
+    global _LUMA
+    J = P / "scenes" / "luma.json"
+    if _LUMA is None: _LUMA = json.load(open(J)) if J.exists() else {}
+    k = f"{f}@{t:.1f}"
+    if k not in _LUMA:
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{t:.2f}", "-i", str(SRC / f), "-frames:v", "1",
+                              "-vf", "scale=64:36,format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout
+        if len(raw) < 64 * 36: _LUMA[k] = [0, 0]
+        else:
+            v = [x / 255 for x in raw[:64 * 36]]; m = sum(v) / len(v)
+            _LUMA[k] = [round(m, 3), round((sum((x - m) ** 2 for x in v) / len(v)) ** .5, 3)]
+        json.dump(_LUMA, open(J, "w"))
+    m, sd = _LUMA[k]
+    return m > 0.16 and sd > 0.07
+
+
+class Reserve:
+    """Passages disponibles par source vidéo, pris dans un ordre étalé, jamais deux fois."""
+    def __init__(self):
+        seg = json.load(open(P / "scenes" / "segments.json"))
+        self.q = {}
+        for f, lst in seg.items():
+            fid = f.split(".")[0]
+            ex = EXCL.get(fid, [])
+            starts = []
+            duree = lst[-1][1] if lst else 0
+            for a, b in lst:
+                if any(not (b <= x or a >= y) for x, y in ex): continue
+                a, b = max(a, DEBUT), min(b, duree - QUEUE)
+                if b - a < 1.5: continue
+                cands = [a + .2]
+                if b - a > 5:                                       # plan long : plusieurs passages espacés
+                    pas_l = 3.0
+                    cands += [a + .2 + k * pas_l for k in range(1, int((b - a - 2) // pas_l) + 1)]
+                starts += [c for c in cands if lisible(f, c + .6)]
+            # ordre étalé : on parcourt la vidéo par sauts pour varier les images d'une partie à l'autre
+            n = len(starts); pas = max(1, round(n / 7))
+            ordre = [starts[j] for k in range(pas) for j in range(k, n, pas)]
+            self.q[fid] = (f, ordre)
+        self.orig = {k: list(v[1]) for k, v in self.q.items()}
+        self.passe = {}
+        self.utilise = set()
+
+    def prendre(self, fid):
+        f, lst = self.q.get(fid, (None, []))
+        if f is None: return None
+        while True:
+            while lst:
+                ss = lst.pop(0)
+                if (fid, round(ss, 1)) not in self.utilise:
+                    self.utilise.add((fid, round(ss, 1)))
+                    return ("v", f, ss, CROP.get(fid, FULL))
+            if self.passe.get(fid, 0) >= 3 or not self.orig[fid]: return None
+            self.passe[fid] = self.passe.get(fid, 0) + 1          # réserve vide : nouveau passage décalé
+            lst.extend(x + 1.5 * self.passe[fid] for x in self.orig[fid])
+
+
+def decoupage():
+    ws, plans, res = mots(), [], Reserve()
+    photos_vues = set()
+    for a, b, nom, pool in PARTIES:
+        if isinstance(pool[0], tuple) and pool[0][0] == "c":
+            plans.append((round(a * FPS) / FPS, round(b * FPS) / FPS, nom, pool[0])); continue
+        n = max(1, round((b - a) / CIBLE))
+        while (b - a) / n > 1.9: n += 1
+        while n > 1 and (b - a) / n < 1.0: n -= 1
+        bb = [round(x * FPS) / FPS for x in bornes(a, b, n, ws)]
+        if all(isinstance(x, tuple) for x in pool):            # liste explicite
+            for i in range(n): plans.append((bb[i], bb[i + 1], nom, pool[i % len(pool)]))
+            continue
+        k, prec = 0, None
+        for i in range(n):
+            pl = None
+            for essai in range(len(pool) * 3):
+                cle = pool[(k + essai) % len(pool)]
+                if cle == prec and len(pool) > 1: continue
+                if isinstance(cle, tuple):
+                    if (cle, a) in photos_vues and essai < len(pool) * 2: continue
+                    pl = cle; photos_vues.add((cle, a))
+                elif cle[0] == "v" and cle[1:].isdigit(): pl = res.prendre(cle)
+                elif (cle, a) not in photos_vues or essai >= len(pool) * 2:
+                    pl = F(cle, .5, .42, 1.12); photos_vues.add((cle, a))
+                if pl:
+                    k += essai + 1; prec = cle; break
+            if pl is None:
+                print("MANQUE", nom, i, "→ ajoute des sources à cette partie")
+                pl = F(sorted(PH.glob("*.jpg"))[i % max(1, len(list(PH.glob("*.jpg"))))].stem)
+            plans.append((bb[i], bb[i + 1], nom, pl))
+    return plans
+
+
+def txt(t):
+    d = OUT / "textes"; d.mkdir(exist_ok=True)
+    f = d / (hashlib.md5(t.encode()).hexdigest()[:12] + ".txt")
+    if not f.exists(): f.write_text(t)
+    return f
+
+
+def ffm(*a):
+    subprocess.run(["ffmpeg", "-v", "error", "-y", *a], check=True)
+
+
+def zoom(nf, k, sens):
+    z0, z1 = (1.0, k) if sens > 0 else (k, 1.0)
+    return f"{z0}+({z1}-{z0})*on/{max(nf - 1, 1)}"
+
+
+def nom_plan(*cle):
+    return OUT / ("p" + hashlib.md5(repr(cle).encode()).hexdigest()[:14] + ".mp4")
+
+
+def rendre(arg):
+    i, a, b, nom, pl, ext, flash_in, flash_out = arg
+    nf = round((b - a) * FPS) + round(ext * FPS)
+    sens = 1 if i % 2 else -1                                   # zoom avant / arrière alternés
+    o = nom_plan(a, b, pl, ext, flash_in, flash_out, sens)
+    if o.exists() and o.stat().st_size > 0 and not os.environ.get("TOUT"): return o
+    fin_f = []
+    if flash_in: fin_f.append(f"fade=in:st=0:d=0.17:color={FLASH}")
+    if flash_out: fin_f.append(f"fade=out:st={(nf - 3) / FPS:.3f}:d=0.1:color={FLASH}")
+    post = ",".join(["format=yuv420p"] + fin_f)
+    enc = ["-c:v", "libx264", "-preset", "medium", "-crf", "18", "-r", "30", "-pix_fmt", "yuv420p", "-an",
+           "-frames:v", str(nf), str(o)]
+    if pl[0] == "v":
+        _, src, ss, (x, y, l, h) = pl
+        vf = (f"scale=iw*sar:ih,setsar=1,crop=iw*{l}:ih*{h}:iw*{x}:ih*{y},fps=30,"
+              f"scale=2304:1296:force_original_aspect_ratio=increase,crop=2304:1296,"
+              f"zoompan=z='{zoom(nf, 1.08, sens)}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps=30,"
+              f"eq=contrast=1.04:saturation=1.05,{post}")
+        ffm("-ss", f"{ss:.3f}", "-i", str(SRC / src), "-vf", vf, *enc)
+    elif pl[0] == "p":
+        _, pid, fx, fy, k = pl
+        img = PH / f"{pid}.jpg"
+        w0, h0 = map(int, subprocess.run(["identify", "-format", "%w %h", str(img) + "[0]"], capture_output=True,
+                                          text=True).stdout.split())
+        Wb, Hb = 3840, 2160
+        if w0 / h0 >= 1.3:
+            pre = f"scale={Wb}:{Hb}:force_original_aspect_ratio=increase,crop={Wb}:{Hb}"
+            cx, cy = f"min(max(iw*{fx}-iw/zoom/2,0),iw-iw/zoom)", f"min(max(ih*{fy}-ih/zoom/2,0),ih-ih/zoom)"
+            fond = ""
+        else:  # image verticale : au centre, sur un fond flouté de la même image
+            pre = (f"split[a][b];[a]scale={Wb}:{Hb}:force_original_aspect_ratio=increase,crop={Wb}:{Hb},"
+                   f"boxblur=40:3,eq=brightness=-0.18[f];[b]scale=-2:{Hb}[c];[f][c]overlay=(W-w)/2:0")
+            cx, cy = "iw/2-iw/zoom/2", "ih/2-ih/zoom/2"
+        vf = (f"{pre},zoompan=z='{zoom(nf, k, sens)}':x='{cx}':y='{cy}':d={nf}:s={W}x{H}:fps=30,"
+              f"eq=contrast=1.03:saturation=1.04,{post}")
+        ffm("-loop", "1", "-i", str(img), "-filter_complex", vf, *enc)
+    else:  # carte animée : rendue d'avance, jouée telle quelle (sa propre caméra)
+        src = P / "renders" / "cartes" / f"{pl[1]}.mp4"
+        ffm("-i", str(src), "-vf", f"tpad=stop_mode=clone:stop_duration=1,{post}", *enc)
+    return o
+
+
+def planche(plans):
+    """Une image (milieu du plan) par plan, numérotée : contrôle avant rendu."""
+    d = P / "renders" / "planche"; d.mkdir(parents=True, exist_ok=True)
+    def img(arg):
+        i, (a, b, nom, pl) = arg
+        o = d / f"{i:03d}.jpg"
+        lab = f"{i} {a:.1f} {pl[1][:3]}" + (f"@{pl[2]:.0f}" if pl[0] == "v" else "")
+        if pl[0] == "v":
+            x, y, l, h = pl[3]
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{pl[2] + (b - a) / 2:.2f}", "-i", str(SRC / pl[1]),
+                            "-frames:v", "1", "-vf", f"scale=iw*sar:ih,setsar=1,crop=iw*{l}:ih*{h}:iw*{x}:ih*{y},"
+                            f"scale=320:180:force_original_aspect_ratio=increase,crop=320:180", str(o)])
+        elif pl[0] == "p":
+            subprocess.run(["convert", str(PH / f"{pl[1]}.jpg[0]"), "-resize", "320x180^", "-gravity", "center",
+                            "-extent", "320x180", str(o)])
+        else:
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{(b - a) * .8:.2f}", "-i",
+                            str(P / "renders" / "cartes" / f"{pl[1]}.mp4"), "-frames:v", "1", "-vf", "scale=320:180", str(o)])
+        subprocess.run(["mogrify", "-gravity", "northwest", "-fill", "yellow", "-undercolor", "black",
+                        "-pointsize", "16", "-annotate", "+2+2", lab, str(o)])
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(8) as ex: list(ex.map(img, enumerate(plans)))
+    fs = sorted(d.glob("*.jpg"))
+    for k in range(0, len(fs), 60):
+        subprocess.run(["montage", *map(str, fs[k:k + 60]), "-tile", "10x", "-geometry", "+2+2",
+                        "-background", "#111", str(P / "renders" / f"planche_{k // 60 + 1}.jpg")])
+
+
+def habillage():
+    """Textes en motion design (.mov transparents) posés à leur temps sur le film entier."""
+    entrees, fc, prev = [], [], "0:v"
+    for k, (a, b, m, prm) in enumerate(MOTION):
+        f = fichier_motion(P, PLAN.CHAINE, a, b, m, prm)
+        entrees += ["-i", str(f)]
+        fc.append(f"[{k + 1}:v]format=rgba,setpts=PTS-STARTPTS+{a:.3f}/TB[m{k}]")
+        fc.append(f"[{prev}][m{k}]overlay=0:0:eof_action=pass:repeatlast=0:enable='between(t,{a:.3f},{b:.3f})'[o{k}]")
+        prev = f"o{k}"
+    fc.append(f"[{prev}]format=yuv420p[fin]")
+    return entrees, ";".join(fc)
+
+
+def main():
+    plans = decoupage()
+    if "--planche" in sys.argv:
+        planche(plans); nv = sum(p[3][0] == "v" for p in plans)
+        print(len(plans), "plans", nv, f"vidéos ({100 * nv / len(plans):.0f} %)", sum(p[3][0] == "p" for p in plans), "photos",
+              sum(p[3][0] == "c" for p in plans), "cartes"); return
+    taches, D = [], 0.4
+    for i, (a, b, nom, pl) in enumerate(plans):
+        nxt = plans[i + 1][0] if i + 1 < len(plans) else None
+        ext = D if nxt is not None and gl(nxt) else 0.0
+        flash_in = i % 7 == 3 and not gl(a) and pl[0] == "v"
+        flash_out = (i + 1) % 7 == 3 and nxt is not None and not gl(nxt) and pl[0] == "v"
+        taches.append((i, a, b, nom, pl, ext, flash_in, flash_out))
+    with ProcessPoolExecutor(4) as ex:
+        fich = list(ex.map(rendre, taches))
+    segs, i = [], 0
+    while i < len(plans):
+        nxt = plans[i + 1][0] if i + 1 < len(plans) else None
+        if nxt is not None and gl(nxt):
+            a, b = plans[i][0], plans[i][1]
+            o = OUT / f"x{i:03d}.mp4"
+            off = round((b - a) * FPS) / FPS
+            ffm("-i", str(fich[i]), "-i", str(fich[i + 1]), "-filter_complex",
+                f"[0][1]xfade=transition={gl(nxt)}:duration={D}:offset={off:.4f},format=yuv420p",
+                "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-r", "30", "-an", str(o))
+            segs.append(o); i += 2
+        else:
+            segs.append(fich[i]); i += 1
+    lst = OUT / "liste.txt"
+    lst.write_text("".join(f"file '{s}'\n" for s in segs))
+    brut = P / "renders" / "film_brut.mp4"
+    ffm("-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(brut))
+    entrees, fc = habillage()
+    if not MOTION: fc = "[0:v]format=yuv420p[fin]"
+    ffm("-i", str(brut), *entrees, "-filter_complex", fc, "-map", "[fin]", "-c:v", "libx264", "-preset", "medium",
+        "-crf", "18", "-r", "30", "-pix_fmt", "yuv420p", "-an", "-t", f"{FIN:.3f}", str(P / "renders" / "film_muet.mp4"))
+    with open(P / "scenes" / "decoupage.md", "w") as f:
+        nv = sum(p[3][0] == "v" for p in plans)
+        f.write(f"# Découpage — {CH['nom']}, {PLAN.TITRE}\n\n{len(plans)} plans : {nv} vidéos, "
+                f"{sum(p[3][0] == 'p' for p in plans)} photos, {sum(p[3][0] == 'c' for p in plans)} cartes animées.\n\n| # | début | fin | durée | partie | plan |\n|---|---|---|---|---|---|\n")
+        for i, (a, b, nom, pl) in enumerate(plans):
+            desc = (f"vidéo {pl[1]} @ {pl[2]:.1f} s" if pl[0] == "v" else f"photo {pl[1]}" if pl[0] == "p"
+                    else f"carte animée {pl[1]}")
+            f.write(f"| {i + 1} | {a:.2f} | {b:.2f} | {b - a:.2f} | {nom} | {desc} |\n")
+    print(len(plans), "plans")
+
+
+if __name__ == "__main__":
+    main()

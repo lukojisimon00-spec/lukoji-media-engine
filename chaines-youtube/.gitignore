@@ -1,0 +1,12 @@
+# Médias, rendus et exports : jamais dans Git (trop lourds, re-téléchargeables).
+# Restent dans Git : plan.py de chaque projet et les petits drapeaux des démos.
+projets/*/assets/voix/
+projets/*/assets/videos/
+projets/*/assets/photos/
+projets/*/assets/*.csv
+projets/*/renders/
+projets/*/scenes/
+projets/*/exports/
+projets/*/documentation/
+projets/*/*.log
+__pycache__/

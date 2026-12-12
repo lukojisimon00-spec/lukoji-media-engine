@@ -1,0 +1,40 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Oswald;src:url(../polices/Oswald.ttf)}
+@font-face{font-family:Inter;src:url(../polices/Inter.ttf)}
+@font-face{font-family:Bebas;src:url(../polices/BebasNeue-Regular.ttf)}
+@font-face{font-family:Anton;src:url(../polices/Anton-Regular.ttf)}
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:var(--fond)}
+.abs{position:absolute}
+#fond{left:0;top:0;width:1280px;height:720px;background-size:cover;background-position:center;filter:blur(6px) brightness(.55) saturate(1.1);transform:scale(1.06)}
+#teinte{left:0;top:0;width:1280px;height:720px;background:radial-gradient(ellipse at 78% 45%,var(--halo),transparent 60%)}
+#perso{filter:contrast(1.08) saturate(1.05)}
+#fondu{left:0;top:0;width:960px;height:720px;background:linear-gradient(90deg,var(--f85) 0px,transparent 70px,transparent 430px,var(--f92) 560px,var(--fond) 640px,transparent 960px)}
+.t{font-family:var(--police);font-weight:700;text-transform:uppercase;line-height:1.2;white-space:nowrap;-webkit-text-stroke:4px var(--bord);paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.85)}
+#l1{left:650px;top:70px;font-size:118px;color:#fff}
+#l2{left:640px;top:205px;font-size:128px;color:var(--accent)}
+#l3{left:650px;top:390px;font-size:108px;color:#fff}
+#barre{left:655px;top:552px;width:420px;height:6px;background:linear-gradient(90deg,var(--accent),transparent)}
+#drap{left:1100px;top:530px;width:92px;height:92px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.8))}
+#marque{right:34px;bottom:26px;font-family:var(--police);font-size:26px;letter-spacing:4px;color:rgba(255,255,255,.9);text-shadow:0 2px 8px #000}
+</style></head><body>
+<div id="fond" class="abs"></div><div id="teinte" class="abs"></div>
+<img id="perso" class="abs">
+<div id="fondu" class="abs"></div>
+<div id="l1" class="abs t"></div><div id="l2" class="abs t"></div><div id="l3" class="abs t"></div>
+<div id="barre" class="abs"></div><img id="drap" class="abs"><div id="marque" class="abs"></div>
+<script>
+// Miniature YouTube 1280×720 : VRAIE photo libre à gauche, fond flouté à droite, 3 lignes de texte au style de la chaîne.
+const Q=new URLSearchParams(location.search), $=id=>document.getElementById(id);
+const TH={'les-presidents':{police:'Oswald',accent:'#f5c23a',bord:'#000',fond:'#05080c',halo:'rgba(214,170,70,.18)',marque:'LES PRÉSIDENTS'},
+ 'focus-monde':{police:'Bebas',accent:'#27D3FF',bord:'#07142B',fond:'#04102a',halo:'rgba(31,107,255,.25)',marque:'FOCUS MONDE'},
+ 'vedettes-maintenant':{police:'Anton',accent:'#FF2D8A',bord:'#fff',fond:'#2A0A22',halo:'rgba(255,45,138,.3)',marque:'LES VEDETTES MAINTENANT'}}[Q.get('theme')||'les-presidents'];
+const r=document.documentElement.style; r.setProperty('--police',TH.police); r.setProperty('--accent',TH.accent); r.setProperty('--bord',TH.bord);
+r.setProperty('--fond',TH.fond); r.setProperty('--halo',TH.halo);
+const hx=TH.fond; r.setProperty('--f85',hx+'d9'); r.setProperty('--f92',hx+'eb');
+if(Q.get('theme')==='vedettes-maintenant'){$('l2').style.textShadow='6px 6px 0 #2A0A22'}
+$('fond').style.backgroundImage=`url(file://${Q.get('fond')})`;
+const P=$('perso'); P.src='file://'+Q.get('photo'); P.style.left=(Q.get('x')||-130)+'px'; P.style.top=(Q.get('y')||-160)+'px'; P.style.width=(Q.get('w')||800)+'px';
+const L=(Q.get('texte')||'TOI,|PRÉSIDENT|?').split('|'); ['l1','l2','l3'].forEach((k,i)=>$(k).textContent=L[i]||'');
+if(Q.get('drapeau')) $('drap').src='file://'+Q.get('drapeau'); else $('drap').remove();
+$('marque').textContent=TH.marque;
+</script></body></html>
