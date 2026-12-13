@@ -123,37 +123,78 @@ class Reserve:
             lst.extend(min(x + 1.5 * self.passe[fid], max(x, self.fin[fid])) for x in self.orig[fid])   # jamais après la fin du clip
 
 
+ECART = getattr(PLAN, "ECART", 6)       # une même source ne revient pas avant ECART autres plans
+PAR_PARTIE = 2                          # au plus 2 passages d'une même source dans une partie
+PLAN_MAX = 2.5                          # si les sources manquent : plans plus longs plutôt que répétés
+
+
+def source(pl):
+    """Identifiant de la source d'un plan (v12, photo e03…) pour repérer les répétitions."""
+    if pl[0] == "v": return pl[1].split(".")[0]
+    return pl[1]
+
+
+def repetitions(plans):
+    """Liste (i, source, écart) des plans dont la source est revenue après moins de ECART plans."""
+    out, vu = [], {}
+    for i, (a, b, nom, pl) in enumerate(plans):
+        if pl[0] == "c": continue
+        s = source(pl)
+        if s in vu and i - vu[s] <= ECART: out.append((i, nom, s, i - vu[s] - 1))
+        vu[s] = i
+    return out
+
+
 def decoupage():
     ws, plans, res = mots(), [], Reserve()
-    photos_vues = set()
+    photos_vues, dernier = set(), {}     # dernier[source] = n° du dernier plan qui l'a utilisée
     for a, b, nom, pool in PARTIES:
         if isinstance(pool[0], tuple) and pool[0][0] == "c":
             plans.append((round(a * FPS) / FPS, round(b * FPS) / FPS, nom, pool[0])); continue
         n = max(1, round((b - a) / CIBLE))
         while (b - a) / n > 1.9: n += 1
         while n > 1 and (b - a) / n < 1.0: n -= 1
+        if all(isinstance(x, tuple) for x in pool):            # liste explicite : un plan par élément, pas de doublon collé
+            n = min(n, len(pool))
+        else:                                                  # peu de sources : plans plus longs (≤ 2,5 s)
+            m = len(set(map(str, pool)))
+            while n > m and (b - a) / (n - 1) <= PLAN_MAX: n -= 1
         bb = [round(x * FPS) / FPS for x in bornes(a, b, n, ws)]
         if all(isinstance(x, tuple) for x in pool):            # liste explicite
-            for i in range(n): plans.append((bb[i], bb[i + 1], nom, pool[i % len(pool)]))
+            for i in range(n):
+                plans.append((bb[i], bb[i + 1], nom, pool[i % len(pool)])); dernier[source(plans[-1][3])] = len(plans) - 1
             continue
-        k, prec = 0, None
+        k, compte = 0, {}
+        cles = lambda c: source(c) if isinstance(c, tuple) else c
         for i in range(n):
-            pl = None
-            for essai in range(len(pool) * 3):
-                cle = pool[(k + essai) % len(pool)]
-                if cle == prec and len(pool) > 1: continue
+            pos, pl = len(plans), None
+            def essayer(cle, force=False):
                 if isinstance(cle, tuple):
-                    if (cle, a) in photos_vues and essai < len(pool) * 2: continue
-                    pl = cle; photos_vues.add((cle, a))
-                elif cle[0] == "v" and cle[1:].isdigit(): pl = res.prendre(cle)
-                elif (cle, a) not in photos_vues or essai >= len(pool) * 2:
-                    pl = F(cle, .5, .42, 1.12); photos_vues.add((cle, a))
-                if pl:
-                    k += essai + 1; prec = cle; break
+                    if (cle, a) in photos_vues and not force: return None
+                    photos_vues.add((cle, a)); return cle
+                if cle[0] == "v" and cle[1:].isdigit(): return res.prendre(cle)
+                if (cle, a) in photos_vues and not force: return None
+                photos_vues.add((cle, a)); return F(cle, .5, .42, 1.12)
+            # 1) dans l'ordre de la liste : source pas vue depuis ECART plans et pas encore 2 fois dans la partie
+            for essai in range(len(pool)):
+                cle = pool[(k + essai) % len(pool)]; c = cles(cle)
+                if pos - dernier.get(c, -99) <= ECART or compte.get(c, 0) >= PAR_PARTIE: continue
+                pl = essayer(cle)
+                if pl: k += essai + 1; break
+            # 2) sinon : la source utilisée le plus loin en arrière (réutilisation éloignée, jamais collée)
+            if pl is None:
+                for cle in sorted(dict.fromkeys(pool, None), key=lambda c: (dernier.get(cles(c), -99), compte.get(cles(c), 0))):
+                    if pos - dernier.get(cles(cle), -99) <= 1: continue
+                    pl = essayer(cle, force=True)
+                    if pl: break
             if pl is None:
                 print("MANQUE", nom, i, "→ ajoute des sources à cette partie")
                 pl = F(sorted(PH.glob("*.jpg"))[i % max(1, len(list(PH.glob("*.jpg"))))].stem)
+            s = source(pl); dernier[s] = pos; compte[s] = compte.get(s, 0) + 1
             plans.append((bb[i], bb[i + 1], nom, pl))
+    rep = repetitions(plans)
+    for i, nom, s, e in rep: print(f"RÉPÉTITION {nom} : {s} revient après {e} plan(s) (plan {i})")
+    print(f"Répétitions rapprochées (< {ECART} plans) : {len(rep)}")
     return plans
 
 
@@ -299,7 +340,8 @@ def main():
     with open(P / "scenes" / "decoupage.md", "w") as f:
         nv = sum(p[3][0] == "v" for p in plans)
         f.write(f"# Découpage — {CH['nom']}, {PLAN.TITRE}\n\n{len(plans)} plans : {nv} vidéos, "
-                f"{sum(p[3][0] == 'p' for p in plans)} photos, {sum(p[3][0] == 'c' for p in plans)} cartes animées.\n\n| # | début | fin | durée | partie | plan |\n|---|---|---|---|---|---|\n")
+                f"{sum(p[3][0] == 'p' for p in plans)} photos, {sum(p[3][0] == 'c' for p in plans)} cartes animées.\n"
+                f"Répétitions rapprochées : {len(repetitions(plans))}\n\n| # | début | fin | durée | partie | plan |\n|---|---|---|---|---|---|\n")
         for i, (a, b, nom, pl) in enumerate(plans):
             desc = (f"vidéo {pl[1]} @ {pl[2]:.1f} s" if pl[0] == "v" else f"photo {pl[1]}" if pl[0] == "p"
                     else f"carte animée {pl[1]}")

@@ -29,7 +29,7 @@ mus = R / "musique.wav"
 ffm(*entrees, "-filter_complex", ";".join(fc), "-map", "[m]", str(mus))
 mix = R / "mix.wav"
 ffm("-i", str(voix), "-i", str(mus), "-filter_complex",
-    "[0:a]aresample=48000,aformat=channel_layouts=stereo,asplit=2[v][sc];"
+    f"[0:a]aresample=48000,aformat=channel_layouts=stereo,apad=whole_dur={DUREE},asplit=2[v][sc];"   # voix prolongée en silence jusqu'à FIN (carton de fin)
     "[1:a]volume=-15dB[m0];[m0][sc]sidechaincompress=threshold=0.03:ratio=6:attack=30:release=400[m];"
     f"[v][m]amix=inputs=2:duration=longest:normalize=0,atrim=0:{DUREE},loudnorm=I=-14:TP=-1.5:LRA=11[o]",
     "-map", "[o]", "-ar", "48000", str(mix))

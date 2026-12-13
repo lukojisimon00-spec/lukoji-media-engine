@@ -16,6 +16,8 @@ print(f"Durée     : {d:.2f} s (voix off {PLAN.FIN:.2f} s) {'OK' if abs(d - PLAN
 print(f"Noirs     : {noirs} {'OK' if noirs == 0 else 'PROBLÈME → regarder blackdetect'}")
 print(f"Volume    : {lufs[-1] if lufs else '?'} LUFS (attendu -14 à -15)")
 if m:
+    r = re.search(r"Répétitions rapprochées : (\d+)", dec)
+    if r: print(f"Répétitions : {r[1]} vidéo(s) revenue(s) trop tôt {'OK' if r[1] == '0' else '→ À CORRIGER (sources à ajouter ou plans à déplacer)'}")
     n, v = int(m[1]), int(m[2]); print(f"Plans     : {n} dont {v} vidéos ({100 * v / n:.0f} %), {m[3]} photos, {m[4]} cartes {'OK' if v / n >= .8 else '(< 80 % de vidéos)'}")
 # images clés : début de chaque texte animé + milieu de chaque carte
 ts = sorted({round(a + min(1.2, (b - a) * .6), 2) for a, b, *_ in opt(PLAN, "MOTION", [])} |
