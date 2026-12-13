@@ -235,7 +235,7 @@ def rendre(arg):
         vf = (f"scale=iw*sar:ih,setsar=1,crop=iw*{l}:ih*{h}:iw*{x}:ih*{y},fps=30,"
               f"scale=2304:1296:force_original_aspect_ratio=increase,crop=2304:1296,"
               f"zoompan=z='{zoom(nf, 1.08, sens)}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s={W}x{H}:fps=30,"
-              f"eq=contrast=1.04:saturation=1.05,{post}")
+              f"eq=contrast=1.04:saturation=1.05,tpad=stop_mode=clone:stop_duration=4,{post}")   # extrait trop court : dernière image tenue
         ffm("-ss", f"{ss:.3f}", "-i", str(SRC / src), "-vf", vf, *enc)
     elif pl[0] == "p":
         _, pid, fx, fy, k = pl
