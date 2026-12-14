@@ -24,6 +24,9 @@ CHAINES = {
     "vedettes-maintenant": dict(nom="LES VEDETTES MAINTENANT", slogan="Les stars, leur histoire, maintenant.",
                                 flash="0xFFE3F1", musique=[("undaunted.mp3", 212), ("stay-the-course.mp3", 270), ("impact-moderato.ogg", 75)],
                                 etiquette="CHAPITRE "),
+    "le-vedettes": dict(nom="LE VEDETTES", slogan="Les stars, leur histoire, maintenant.",
+                        flash="0xFFE3F1", musique=[("undaunted.mp3", 212), ("stay-the-course.mp3", 270), ("impact-moderato.ogg", 75)],
+                        etiquette="DUEL N° "),
 }
 
 FULL = (0, 0, 1, 1)

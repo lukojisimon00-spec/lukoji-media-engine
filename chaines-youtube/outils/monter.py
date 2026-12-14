@@ -3,7 +3,7 @@
 Plans de 1 à 2 s coupés sur les mots, zoom avant / arrière alternés, glissements aux changements de partie (GLISSE),
 flashs à la couleur de la chaîne, priorité aux VIDÉOS (réserve par source : scenes/segments.json, jamais deux fois le
 même passage), photos jamais répétées dans une partie, cartes animées (renders/cartes/*.mp4) en plans pleins,
-textes en motion design (renders/motion/*.mov transparents) posés par-dessus.
+textes en motion design (renders/motion/*.webm transparents) posés par-dessus.
 Usage : python3 monter.py PROJET [--planche]
   --planche : seulement les planches de contrôle renders/planche_N.jpg (une image par plan) — À REGARDER avant le rendu.
 Sortie : renders/film_muet.mp4 + scenes/decoupage.md
@@ -25,6 +25,7 @@ EXCL = opt(PLAN, "EXCL", {})
 DEBUT, QUEUE = opt(PLAN, "DEBUT", 3.0), opt(PLAN, "QUEUE", 6.0)   # on évite le début (titres) et la fin (génériques)
 PARTIES = PLAN.PARTIES
 GLISSE = opt(PLAN, "GLISSE", {})
+CADRAGE = opt(PLAN, "CADRAGE", {})               # {id photo: (fx, fy)} centre du cadrage (ex. visage en haut d'une photo verticale)
 MOTION = opt(PLAN, "MOTION", [])
 FLASH = CH["flash"]
 
@@ -174,7 +175,7 @@ def decoupage():
                     photos_vues.add((cle, a)); return cle
                 if cle[0] == "v" and cle[1:].isdigit(): return res.prendre(cle)
                 if (cle, a) in photos_vues and not force: return None
-                photos_vues.add((cle, a)); return F(cle, .5, .42, 1.12)
+                photos_vues.add((cle, a)); return F(cle, *CADRAGE.get(cle, (.5, .42)), 1.12)
             # 1) dans l'ordre de la liste : source pas vue depuis ECART plans et pas encore 2 fois dans la partie
             for essai in range(len(pool)):
                 cle = pool[(k + essai) % len(pool)]; c = cles(cle)
@@ -273,8 +274,14 @@ def planche(plans):
                             "-frames:v", "1", "-vf", f"scale=iw*sar:ih,setsar=1,crop=iw*{l}:ih*{h}:iw*{x}:ih*{y},"
                             f"scale=320:180:force_original_aspect_ratio=increase,crop=320:180", str(o)])
         elif pl[0] == "p":
-            subprocess.run(["convert", str(PH / f"{pl[1]}.jpg[0]"), "-resize", "320x180^", "-gravity", "center",
-                            "-extent", "320x180", str(o)])
+            w0, h0 = map(int, subprocess.run(["identify", "-format", "%w %h", str(PH / f"{pl[1]}.jpg") + "[0]"],
+                                             capture_output=True, text=True).stdout.split())
+            if w0 / h0 >= 1.3:   # comme au rendu : paysage plein cadre, verticale entière au centre
+                subprocess.run(["convert", str(PH / f"{pl[1]}.jpg[0]"), "-resize", "320x180^", "-gravity", "center",
+                                "-extent", "320x180", str(o)])
+            else:
+                subprocess.run(["convert", str(PH / f"{pl[1]}.jpg[0]"), "-resize", "320x180", "-background", "#333",
+                                "-gravity", "center", "-extent", "320x180", str(o)])
         else:
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{(b - a) * .8:.2f}", "-i",
                             str(P / "renders" / "cartes" / f"{pl[1]}.mp4"), "-frames:v", "1", "-vf", "scale=320:180", str(o)])
@@ -288,12 +295,35 @@ def planche(plans):
                         "-background", "#111", str(P / "renders" / f"planche_{k // 60 + 1}.jpg")])
 
 
-def habillage():
-    """Textes en motion design (.mov transparents) posés à leur temps sur le film entier."""
+def motion_complet(plans):
+    """MOTION du plan + (si ILLUSTRATION_AUTO = True) l'étiquette « IMAGES D'ILLUSTRATION » posée sur CHAQUE plan vidéo
+    (vidéos qui ne montrent pas le sujet : ville, foule, concerts…), sauf là où une étiquette est déjà affichée."""
+    m = list(MOTION)
+    if not opt(PLAN, "ILLUSTRATION_AUTO", False): return m
+    txt = opt(PLAN, "ILLUSTRATION_TEXTE", "IMAGES D'ILLUSTRATION")
+    spans = []
+    for a, b, _, pl in plans:
+        if pl[0] != "v": continue
+        if spans and a - spans[-1][1] < .05: spans[-1][1] = b
+        else: spans.append([a, b])
+    deja = [(a, b) for a, b, mm, _ in MOTION if mm in ("etiquette", "vs", "fiche", "verdict", "choix", "fin")]   # déjà une étiquette ou plein écran
+    for a, b in spans:
+        libres, x = [], a                              # morceaux du plan vidéo non couverts par une étiquette existante
+        for da, db in sorted(deja):
+            if db <= x or da >= b: continue
+            if da > x: libres.append((x, da))
+            x = max(x, db)
+        if x < b: libres.append((x, b))
+        m += [(round(p, 2), round(q, 2), "etiquette", dict(l1=txt)) for p, q in libres if q - p >= .5]
+    return m
+
+
+def habillage(motions):
+    """Textes en motion design (.webm transparents) posés à leur temps sur le film entier."""
     entrees, fc, prev = [], [], "0:v"
-    for k, (a, b, m, prm) in enumerate(MOTION):
+    for k, (a, b, m, prm) in enumerate(motions):
         f = fichier_motion(P, PLAN.CHAINE, a, b, m, prm)
-        entrees += ["-i", str(f)]
+        entrees += (["-c:v", "libvpx-vp9"] if f.suffix == ".webm" else []) + ["-i", str(f)]   # décodeur qui garde la transparence
         fc.append(f"[{k + 1}:v]format=rgba,setpts=PTS-STARTPTS+{a:.3f}/TB[m{k}]")
         fc.append(f"[{prev}][m{k}]overlay=0:0:eof_action=pass:repeatlast=0:enable='between(t,{a:.3f},{b:.3f})'[o{k}]")
         prev = f"o{k}"
@@ -333,10 +363,17 @@ def main():
     lst.write_text("".join(f"file '{s}'\n" for s in segs))
     brut = P / "renders" / "film_brut.mp4"
     ffm("-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(brut))
-    entrees, fc = habillage()
-    if not MOTION: fc = "[0:v]format=yuv420p[fin]"
-    ffm("-i", str(brut), *entrees, "-filter_complex", fc, "-map", "[fin]", "-c:v", "libx264", "-preset", "medium",
-        "-crf", "18", "-r", "30", "-pix_fmt", "yuv420p", "-an", "-t", f"{FIN:.3f}", str(P / "renders" / "film_muet.mp4"))
+    mo = sorted(motion_complet(plans), key=lambda x: x[0])
+    lots = [mo[k:k + 45] for k in range(0, len(mo), 45)] or [[]]   # par lots de 45 textes (mémoire de ffmpeg)
+    src = brut
+    for j, lot in enumerate(lots):
+        sortie = P / "renders" / ("film_muet.mp4" if j == len(lots) - 1 else f"film_habille_{j}.mp4")
+        entrees, fc = habillage(lot)
+        if not lot: fc = "[0:v]format=yuv420p[fin]"
+        ffm("-i", str(src), *entrees, "-filter_complex", fc, "-map", "[fin]", "-c:v", "libx264", "-preset", "medium",
+            "-crf", "18" if j == len(lots) - 1 else "14", "-r", "30", "-pix_fmt", "yuv420p", "-an", "-t", f"{FIN:.3f}", str(sortie))
+        if src != brut: src.unlink()
+        src = sortie
     with open(P / "scenes" / "decoupage.md", "w") as f:
         nv = sum(p[3][0] == "v" for p in plans)
         f.write(f"# Découpage — {CH['nom']}, {PLAN.TITRE}\n\n{len(plans)} plans : {nv} vidéos, "

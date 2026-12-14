@@ -14,7 +14,10 @@ const fs = require('fs');
     await page.evaluate(o => window.prepare(o), t);   // attend polices + données
     const nf = Math.round(t.duree * 30);
     const args = ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', '30', '-i', '-'];
-    if (t.alpha) args.push('-c:v', 'qtrle', '-pix_fmt', 'argb', t.sortie);
+    if (t.alpha && t.sortie.endsWith('.webm'))   // VP9 avec transparence : ~50 fois plus léger que qtrle
+      args.push('-c:v', 'libvpx-vp9', '-pix_fmt', 'yuva420p', '-b:v', '0', '-crf', '28', '-deadline', 'realtime', '-cpu-used', '8',
+                '-row-mt', '1', '-auto-alt-ref', '0', t.sortie);
+    else if (t.alpha) args.push('-c:v', 'qtrle', '-pix_fmt', 'argb', t.sortie);
     else args.push('-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', t.sortie);
     const ff = spawn('ffmpeg', args, { stdio: ['pipe', 'inherit', 'inherit'] });
     for (let i = 0; i < nf; i++) {

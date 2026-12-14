@@ -62,7 +62,7 @@ python3 outils/transcrire.py $P        # → scenes/transcription.txt (temps de 
 ```
 
 Dans `plan.py`, renseigne d'abord :
-- `CHAINE` : `les-presidents`, `focus-monde` ou `vedettes-maintenant` ;
+- `CHAINE` : `les-presidents`, `focus-monde`, `vedettes-maintenant` ou `le-vedettes` ;
 - `TITRE` ;
 - `SLUG` ;
 - `FIN` : la durée affichée par `transcrire.py`.
@@ -144,7 +144,14 @@ Copie le modèle de `projets/exemple-kagame/plan.py` : c'est une vraie vidéo de
 | `choix` | `question`, `items=[dict(t, fin, txt)]` | Question finale à 4 choix |
 | `etiquette` | `l1` | Petite étiquette : EXCLU, ESTIMATION, ARCHIVES… |
 | `fin` | rien (nom et slogan de la chaîne) | Carton de fin (4 à 5 dernières secondes) |
+| `vs` | `photo_g`, `photo_d` (id de photo), `l_g`, `l_d`, `question` | **le-vedettes** : écran partagé « A VS B » (vraies photos) |
+| `fiche` | `photo`, `titre`, `lignes=[[clé, valeur], …]` | **le-vedettes** : fiche d'identité (seulement ce que dit la voix) |
+| `verdict` | `l_g`, `l_d`, `gagnant='g'/'d'/'='`, `titre`, `l2` | **le-vedettes** : verdict d'un duel, sans chiffre inventé |
+| `disque` | `l1` titre, `l2` artiste, `position='g'/'d'` | **le-vedettes** : titre de morceau ou d'album (sans pochette) |
 
+- `ILLUSTRATION_AUTO = True` dans plan.py : l'étiquette « IMAGES D'ILLUSTRATION » se pose toute seule sur chaque plan vidéo
+  (à utiliser quand aucune vidéo ne montre le sujet). `CADRAGE = {"id": (fx, fy)}` : centre du cadrage d'une photo.
+- Les textes animés sont rendus en `.webm` VP9 transparent (léger) ; monter.py les pose par lots de 45.
 - Pas plus de 7 mots par texte.
 - Deux textes ne se chevauchent jamais, sauf l'étiquette.
 - Écris les chiffres à la française : « 9,4 % », « 213 milliards $ ».
@@ -239,6 +246,7 @@ S'il faut corriger un plan : modifie `plan.py`, puis relance `monter.py` (les pl
 |---|---|---|---|
 | `les-presidents` | Or et noir, Oswald. Lettres qui glissent avec un flou, filets dorés, « DÉFI N° » | Fond sombre, pays en or, villes qui pulsent | LES PRÉSIDENTS — *Derrière chaque pouvoir, une histoire.* |
 | `focus-monde` | Info / données : blanc, bleu électrique, rouge, Bebas Neue. Bandeaux qui glissent, crochets autour des chiffres, « PARTIE » | Bleu nuit, frontières cyan lumineuses, globe qui tourne à l'ouverture, villes en losange | FOCUS MONDE — *Derrière chaque grande fortune, une histoire.* |
+| `le-vedettes` | Même style que vedettes-maintenant + modèles duel (`vs`, `fiche`, `verdict`, `disque`), « DUEL N° » | Comme vedettes-maintenant | LE VEDETTES — *Les stars, leur histoire, maintenant.* |
 | `vedettes-maintenant` | Showbiz : rose/magenta et blanc, Anton. Éclairs blancs, paillettes, cartes polaroïd, rebonds, « CHAPITRE » | Carte claire rose et blanc, trajets roses avec une étoile en tête, villes en étoiles | LES VEDETTES MAINTENANT — *Les stars, leur histoire, maintenant.* |
 
 Pour voir un style : `python3 outils/apercu.py projets/demo-focus-monde`.
